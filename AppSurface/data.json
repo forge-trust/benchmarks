@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796457150656,
+  "lastUpdated": 1796460781413,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -129595,6 +129595,531 @@
             "value": 76403.5760345459,
             "unit": "ns",
             "range": "± 208.46619654258788",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "2a6e1f33a14de95cf09a6e17bb3097fa9621583b",
+          "message": "feat(evidence): scope patch coverage to a declared project and source subset (#930) (#953)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-05T08:31:34Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/2a6e1f33a14de95cf09a6e17bb3097fa9621583b"
+        },
+        "date": 1796460781413,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 293941628.63,
+            "unit": "ns",
+            "range": "± 3799202.9272766453",
+            "bytesAllocated": 1976864
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 307889833.26,
+            "unit": "ns",
+            "range": "± 4219003.675804966",
+            "bytesAllocated": 1963400
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "2a6e1f33a14de95cf09a6e17bb3097fa9621583b",
+          "message": "feat(evidence): scope patch coverage to a declared project and source subset (#930) (#953)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-05T08:31:34Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/2a6e1f33a14de95cf09a6e17bb3097fa9621583b"
+        },
+        "date": 1796460781413,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 1098.1887826919556,
+            "unit": "ns",
+            "range": "± 4.047315144440793",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1245.573941230774,
+            "unit": "ns",
+            "range": "± 5.51818280778397",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 1068.0048582894462,
+            "unit": "ns",
+            "range": "± 7.783017557381169",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 9464.415323257446,
+            "unit": "ns",
+            "range": "± 43.306552329659596",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 11219.178546905518,
+            "unit": "ns",
+            "range": "± 76.23324588120528",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 9225.926642281669,
+            "unit": "ns",
+            "range": "± 29.395317257809687",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 93288.66221618652,
+            "unit": "ns",
+            "range": "± 499.3427454611951",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 108862.70317077637,
+            "unit": "ns",
+            "range": "± 775.5063172592628",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 90781.52816772461,
+            "unit": "ns",
+            "range": "± 411.5972059543655",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "2a6e1f33a14de95cf09a6e17bb3097fa9621583b",
+          "message": "feat(evidence): scope patch coverage to a declared project and source subset (#930) (#953)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-05T08:31:34Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/2a6e1f33a14de95cf09a6e17bb3097fa9621583b"
+        },
+        "date": 1796460781413,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.3690795401732125,
+            "unit": "ns",
+            "range": "± 0.004651544871221038",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 1063.1705718040466,
+            "unit": "ns",
+            "range": "± 8.66763290201109",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 38.649140196187155,
+            "unit": "ns",
+            "range": "± 0.04533338566026006",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 9455.747307913643,
+            "unit": "ns",
+            "range": "± 22.93328537282453",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 318.8240582602365,
+            "unit": "ns",
+            "range": "± 0.27716404588184007",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 92381.55196126302,
+            "unit": "ns",
+            "range": "± 419.7535770381611",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "2a6e1f33a14de95cf09a6e17bb3097fa9621583b",
+          "message": "feat(evidence): scope patch coverage to a declared project and source subset (#930) (#953)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-05T08:31:34Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/2a6e1f33a14de95cf09a6e17bb3097fa9621583b"
+        },
+        "date": 1796460781413,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 106.86379759013653,
+            "unit": "ns",
+            "range": "± 0.6740500105653426",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 112.83332206308842,
+            "unit": "ns",
+            "range": "± 0.45307398264253923",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1026.259627205985,
+            "unit": "ns",
+            "range": "± 8.37544627822667",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1000.383150100708,
+            "unit": "ns",
+            "range": "± 9.854683127570897",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9947.129867553711,
+            "unit": "ns",
+            "range": "± 138.0208079558495",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10204.135245186942,
+            "unit": "ns",
+            "range": "± 74.60703273270843",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "2a6e1f33a14de95cf09a6e17bb3097fa9621583b",
+          "message": "feat(evidence): scope patch coverage to a declared project and source subset (#930) (#953)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-05T08:31:34Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/2a6e1f33a14de95cf09a6e17bb3097fa9621583b"
+        },
+        "date": 1796460781413,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 421543945.67,
+            "unit": "ns",
+            "range": "± 6518646.059990774",
+            "bytesAllocated": 2626648
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 348516751.33,
+            "unit": "ns",
+            "range": "± 5251759.26898792",
+            "bytesAllocated": 2458536
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 283684851.28,
+            "unit": "ns",
+            "range": "± 3979660.7125939885",
+            "bytesAllocated": 1267784
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 421694975.57,
+            "unit": "ns",
+            "range": "± 4930730.334616904",
+            "bytesAllocated": 2650448
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 349122004.54,
+            "unit": "ns",
+            "range": "± 8548402.812638154",
+            "bytesAllocated": 2358024
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 284631176.14,
+            "unit": "ns",
+            "range": "± 3846269.472615829",
+            "bytesAllocated": 1306688
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 537788281.53,
+            "unit": "ns",
+            "range": "± 5615709.169035697",
+            "bytesAllocated": 4717480
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 465835454.41,
+            "unit": "ns",
+            "range": "± 6547837.349182152",
+            "bytesAllocated": 4429520
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 405247289.24,
+            "unit": "ns",
+            "range": "± 6406611.174694496",
+            "bytesAllocated": 3372704
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 369398634.42,
+            "unit": "ns",
+            "range": "± 6387054.166061419",
+            "bytesAllocated": 2193648
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 296734627.78,
+            "unit": "ns",
+            "range": "± 4517683.954584651",
+            "bytesAllocated": 1969144
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 268851061.71,
+            "unit": "ns",
+            "range": "± 3504805.907756694",
+            "bytesAllocated": 1315288
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 233941766.97,
+            "unit": "ns",
+            "range": "± 2225431.7856776672",
+            "bytesAllocated": 859616
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "2a6e1f33a14de95cf09a6e17bb3097fa9621583b",
+          "message": "feat(evidence): scope patch coverage to a declared project and source subset (#930) (#953)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-05T08:31:34Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/2a6e1f33a14de95cf09a6e17bb3097fa9621583b"
+        },
+        "date": 1796460781413,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 97.51374751329422,
+            "unit": "ns",
+            "range": "± 0.3485618789777788",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 115.79686966538429,
+            "unit": "ns",
+            "range": "± 1.0045757982356114",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 928.8109624385834,
+            "unit": "ns",
+            "range": "± 6.606153720136963",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1089.4963574409485,
+            "unit": "ns",
+            "range": "± 12.041746356209106",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9205.887718200684,
+            "unit": "ns",
+            "range": "± 63.40811307792168",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 10858.715887887138,
+            "unit": "ns",
+            "range": "± 43.34177242314479",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "2a6e1f33a14de95cf09a6e17bb3097fa9621583b",
+          "message": "feat(evidence): scope patch coverage to a declared project and source subset (#930) (#953)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-05T08:31:34Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/2a6e1f33a14de95cf09a6e17bb3097fa9621583b"
+        },
+        "date": 1796460781413,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1425.4805870056152,
+            "unit": "ns",
+            "range": "± 4.974427988558644",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 12453.350048065186,
+            "unit": "ns",
+            "range": "± 96.27542633091295",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 123400.15463256836,
+            "unit": "ns",
+            "range": "± 846.7400788590846",
             "bytesAllocated": 232376
           }
         ]
