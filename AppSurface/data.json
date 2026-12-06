@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796579444680,
+  "lastUpdated": 1796586074005,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -130646,6 +130646,531 @@
             "unit": "ns",
             "range": "± 172.4050692321256",
             "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "e7218043b97d92a736bddbb092631c9f29328fe2",
+          "message": "fix(docs): drain harvest runtimes during host shutdown (#963)",
+          "timestamp": "2026-12-06T19:19:39Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/e7218043b97d92a736bddbb092631c9f29328fe2"
+        },
+        "date": 1796586074005,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 299700198.55,
+            "unit": "ns",
+            "range": "± 6315546.916077158",
+            "bytesAllocated": 1877568
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 311420432.13,
+            "unit": "ns",
+            "range": "± 5397196.38151704",
+            "bytesAllocated": 1975944
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "e7218043b97d92a736bddbb092631c9f29328fe2",
+          "message": "fix(docs): drain harvest runtimes during host shutdown (#963)",
+          "timestamp": "2026-12-06T19:19:39Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/e7218043b97d92a736bddbb092631c9f29328fe2"
+        },
+        "date": 1796586074005,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 422388854.12,
+            "unit": "ns",
+            "range": "± 5908381.100807092",
+            "bytesAllocated": 2626576
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 349215085.53,
+            "unit": "ns",
+            "range": "± 5633294.665802108",
+            "bytesAllocated": 2346104
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 286985570.78,
+            "unit": "ns",
+            "range": "± 5140665.714944055",
+            "bytesAllocated": 1289152
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 422015376.25,
+            "unit": "ns",
+            "range": "± 5882412.936396877",
+            "bytesAllocated": 2632088
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 358992290.48,
+            "unit": "ns",
+            "range": "± 6012794.8594768355",
+            "bytesAllocated": 2351392
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 287562302.04,
+            "unit": "ns",
+            "range": "± 5243561.895716528",
+            "bytesAllocated": 1306544
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 544108672.19,
+            "unit": "ns",
+            "range": "± 9822309.202362109",
+            "bytesAllocated": 4741104
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 472651960.88,
+            "unit": "ns",
+            "range": "± 7428605.666233246",
+            "bytesAllocated": 4451608
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 410127526.68,
+            "unit": "ns",
+            "range": "± 7328723.902035664",
+            "bytesAllocated": 3396224
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 376658374.7,
+            "unit": "ns",
+            "range": "± 7055904.733112213",
+            "bytesAllocated": 2203880
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 299104187.92,
+            "unit": "ns",
+            "range": "± 4152259.3458740213",
+            "bytesAllocated": 1862968
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 269912913.87,
+            "unit": "ns",
+            "range": "± 5227136.024808739",
+            "bytesAllocated": 1440416
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 236267231.22,
+            "unit": "ns",
+            "range": "± 4701117.497635976",
+            "bytesAllocated": 870632
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "e7218043b97d92a736bddbb092631c9f29328fe2",
+          "message": "fix(docs): drain harvest runtimes during host shutdown (#963)",
+          "timestamp": "2026-12-06T19:19:39Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/e7218043b97d92a736bddbb092631c9f29328fe2"
+        },
+        "date": 1796586074005,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.328829873353243,
+            "unit": "ns",
+            "range": "± 0.04715280547166496",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 1064.2434270381927,
+            "unit": "ns",
+            "range": "± 8.56490541590021",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 38.8364047780633,
+            "unit": "ns",
+            "range": "± 0.31476422640737883",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 9532.96385383606,
+            "unit": "ns",
+            "range": "± 144.62885488257726",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 318.8351680636406,
+            "unit": "ns",
+            "range": "± 0.47650286211254456",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 92852.08769880023,
+            "unit": "ns",
+            "range": "± 394.8075798326148",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "e7218043b97d92a736bddbb092631c9f29328fe2",
+          "message": "fix(docs): drain harvest runtimes during host shutdown (#963)",
+          "timestamp": "2026-12-06T19:19:39Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/e7218043b97d92a736bddbb092631c9f29328fe2"
+        },
+        "date": 1796586074005,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 105.41369281709194,
+            "unit": "ns",
+            "range": "± 0.6781983976040777",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 113.31169009208679,
+            "unit": "ns",
+            "range": "± 1.666376131430652",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1041.951414823532,
+            "unit": "ns",
+            "range": "± 32.71134645800802",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1046.0969352722168,
+            "unit": "ns",
+            "range": "± 15.215292852874272",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9867.314346313477,
+            "unit": "ns",
+            "range": "± 99.5116881741552",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 11136.464292526245,
+            "unit": "ns",
+            "range": "± 115.18108591284019",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "e7218043b97d92a736bddbb092631c9f29328fe2",
+          "message": "fix(docs): drain harvest runtimes during host shutdown (#963)",
+          "timestamp": "2026-12-06T19:19:39Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/e7218043b97d92a736bddbb092631c9f29328fe2"
+        },
+        "date": 1796586074005,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 96.69011542201042,
+            "unit": "ns",
+            "range": "± 1.4402222199280637",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 112.17619103193283,
+            "unit": "ns",
+            "range": "± 1.8946034988316445",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 917.6079256534576,
+            "unit": "ns",
+            "range": "± 6.822706610208095",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1077.8102865219116,
+            "unit": "ns",
+            "range": "± 7.319629147699685",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9148.06003189087,
+            "unit": "ns",
+            "range": "± 76.43758679672291",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 10789.453227996826,
+            "unit": "ns",
+            "range": "± 112.6719766256172",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "e7218043b97d92a736bddbb092631c9f29328fe2",
+          "message": "fix(docs): drain harvest runtimes during host shutdown (#963)",
+          "timestamp": "2026-12-06T19:19:39Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/e7218043b97d92a736bddbb092631c9f29328fe2"
+        },
+        "date": 1796586074005,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 1074.4111630916595,
+            "unit": "ns",
+            "range": "± 8.482926019791446",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1209.0979565211705,
+            "unit": "ns",
+            "range": "± 4.497927423996929",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 1045.5346977710724,
+            "unit": "ns",
+            "range": "± 12.150886565314538",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 9264.142433166504,
+            "unit": "ns",
+            "range": "± 47.709396955651776",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 13434.389598301479,
+            "unit": "ns",
+            "range": "± 71.3173138177386",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 9680.87497166225,
+            "unit": "ns",
+            "range": "± 51.786840016088206",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 91447.71501813616,
+            "unit": "ns",
+            "range": "± 677.7840584119489",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 115495.33331298828,
+            "unit": "ns",
+            "range": "± 869.1811959077352",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 90233.86891174316,
+            "unit": "ns",
+            "range": "± 1146.5630605019323",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "e7218043b97d92a736bddbb092631c9f29328fe2",
+          "message": "fix(docs): drain harvest runtimes during host shutdown (#963)",
+          "timestamp": "2026-12-06T19:19:39Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/e7218043b97d92a736bddbb092631c9f29328fe2"
+        },
+        "date": 1796586074005,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1487.2772850990295,
+            "unit": "ns",
+            "range": "± 8.152149945823481",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 12234.346825735909,
+            "unit": "ns",
+            "range": "± 75.6226010622059",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 121627.54467773438,
+            "unit": "ns",
+            "range": "± 916.0292270141895",
+            "bytesAllocated": 232376
           }
         ]
       }
