@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796701182294,
+  "lastUpdated": 1796977875885,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -132221,6 +132221,531 @@
             "unit": "ns",
             "range": "± 57.87978431446027",
             "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1524e4ae28fd19d8a27d9f4411ffa4bc0d91abdd",
+          "message": "fix(ci): restore package inputs for hosted path policy (#973)",
+          "timestamp": "2026-12-11T08:16:45Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1524e4ae28fd19d8a27d9f4411ffa4bc0d91abdd"
+        },
+        "date": 1796977875885,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 164077671.92,
+            "unit": "ns",
+            "range": "± 3197249.529628908",
+            "bytesAllocated": 1890824
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 176425969.26,
+            "unit": "ns",
+            "range": "± 5094762.924061761",
+            "bytesAllocated": 1975760
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1524e4ae28fd19d8a27d9f4411ffa4bc0d91abdd",
+          "message": "fix(ci): restore package inputs for hosted path policy (#973)",
+          "timestamp": "2026-12-11T08:16:45Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1524e4ae28fd19d8a27d9f4411ffa4bc0d91abdd"
+        },
+        "date": 1796977875885,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 1.386908716056496,
+            "unit": "ns",
+            "range": "± 0.009777834782970906",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 474.73781502246857,
+            "unit": "ns",
+            "range": "± 0.7812780911726042",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 22.857776008546352,
+            "unit": "ns",
+            "range": "± 0.37280371437887544",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 4179.1887457711355,
+            "unit": "ns",
+            "range": "± 3.374349729138088",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 229.58746906689234,
+            "unit": "ns",
+            "range": "± 0.09487648482433936",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 41582.012687683105,
+            "unit": "ns",
+            "range": "± 183.84009278238324",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1524e4ae28fd19d8a27d9f4411ffa4bc0d91abdd",
+          "message": "fix(ci): restore package inputs for hosted path policy (#973)",
+          "timestamp": "2026-12-11T08:16:45Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1524e4ae28fd19d8a27d9f4411ffa4bc0d91abdd"
+        },
+        "date": 1796977875885,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 491.7691915035248,
+            "unit": "ns",
+            "range": "± 5.300769834194387",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 553.6540271043777,
+            "unit": "ns",
+            "range": "± 3.6630436663555317",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 483.84433448314667,
+            "unit": "ns",
+            "range": "± 1.847602038096359",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 4112.422016143799,
+            "unit": "ns",
+            "range": "± 30.09134274596638",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 4856.142010688782,
+            "unit": "ns",
+            "range": "± 5.444261749261149",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 4169.672980308533,
+            "unit": "ns",
+            "range": "± 10.083699488847236",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 40381.87021636963,
+            "unit": "ns",
+            "range": "± 237.53830122981287",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 47459.39783586775,
+            "unit": "ns",
+            "range": "± 39.24659829156049",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 41726.28567504883,
+            "unit": "ns",
+            "range": "± 196.73499463027863",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1524e4ae28fd19d8a27d9f4411ffa4bc0d91abdd",
+          "message": "fix(ci): restore package inputs for hosted path policy (#973)",
+          "timestamp": "2026-12-11T08:16:45Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1524e4ae28fd19d8a27d9f4411ffa4bc0d91abdd"
+        },
+        "date": 1796977875885,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 55.894776463508606,
+            "unit": "ns",
+            "range": "± 0.10755810336131127",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 60.82908491790295,
+            "unit": "ns",
+            "range": "± 0.27482214723933734",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 535.6345738002232,
+            "unit": "ns",
+            "range": "± 2.4599879944179324",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 547.0983254568918,
+            "unit": "ns",
+            "range": "± 8.425129517397895",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 5243.71359034947,
+            "unit": "ns",
+            "range": "± 8.779262835283514",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 5484.275503976004,
+            "unit": "ns",
+            "range": "± 33.978115181400504",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1524e4ae28fd19d8a27d9f4411ffa4bc0d91abdd",
+          "message": "fix(ci): restore package inputs for hosted path policy (#973)",
+          "timestamp": "2026-12-11T08:16:45Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1524e4ae28fd19d8a27d9f4411ffa4bc0d91abdd"
+        },
+        "date": 1796977875885,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 234548022.49,
+            "unit": "ns",
+            "range": "± 3411118.4686740036",
+            "bytesAllocated": 2627672
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 196009220.51,
+            "unit": "ns",
+            "range": "± 2926591.328275926",
+            "bytesAllocated": 2363912
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 158576659.62,
+            "unit": "ns",
+            "range": "± 2217654.586489883",
+            "bytesAllocated": 1288736
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 235654525.46,
+            "unit": "ns",
+            "range": "± 3406227.7669785153",
+            "bytesAllocated": 2648736
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 199076468.22,
+            "unit": "ns",
+            "range": "± 4595227.199527538",
+            "bytesAllocated": 2367768
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 160045809.44,
+            "unit": "ns",
+            "range": "± 3544348.1597958705",
+            "bytesAllocated": 1371480
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 306799257.54,
+            "unit": "ns",
+            "range": "± 4902476.52383659",
+            "bytesAllocated": 4714024
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 268460280.38,
+            "unit": "ns",
+            "range": "± 5250190.4677476315",
+            "bytesAllocated": 4437888
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 238147327.71,
+            "unit": "ns",
+            "range": "± 6719929.892438797",
+            "bytesAllocated": 3368312
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 205863878.02,
+            "unit": "ns",
+            "range": "± 2328289.8347767848",
+            "bytesAllocated": 2220776
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 165326555.33,
+            "unit": "ns",
+            "range": "± 6680971.546371191",
+            "bytesAllocated": 1868144
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 158286184.48,
+            "unit": "ns",
+            "range": "± 2776070.9701138004",
+            "bytesAllocated": 1443520
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 137562724.66,
+            "unit": "ns",
+            "range": "± 3695854.1672667325",
+            "bytesAllocated": 862984
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1524e4ae28fd19d8a27d9f4411ffa4bc0d91abdd",
+          "message": "fix(ci): restore package inputs for hosted path policy (#973)",
+          "timestamp": "2026-12-11T08:16:45Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1524e4ae28fd19d8a27d9f4411ffa4bc0d91abdd"
+        },
+        "date": 1796977875885,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 54.318008814539226,
+            "unit": "ns",
+            "range": "± 0.14861688292524908",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 61.88276847771236,
+            "unit": "ns",
+            "range": "± 0.12703145353952927",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 529.2676565647125,
+            "unit": "ns",
+            "range": "± 11.051609471807913",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 572.1055395943778,
+            "unit": "ns",
+            "range": "± 2.0886011742030486",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 5256.650399344308,
+            "unit": "ns",
+            "range": "± 63.511351570810824",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 5615.334466934204,
+            "unit": "ns",
+            "range": "± 15.955231736534133",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1524e4ae28fd19d8a27d9f4411ffa4bc0d91abdd",
+          "message": "fix(ci): restore package inputs for hosted path policy (#973)",
+          "timestamp": "2026-12-11T08:16:45Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1524e4ae28fd19d8a27d9f4411ffa4bc0d91abdd"
+        },
+        "date": 1796977875885,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 615.3815813064575,
+            "unit": "ns",
+            "range": "± 2.7263577101142937",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 5360.441612243652,
+            "unit": "ns",
+            "range": "± 9.205959739835633",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 53479.05986785889,
+            "unit": "ns",
+            "range": "± 358.0803124976858",
+            "bytesAllocated": 232376
           }
         ]
       }
