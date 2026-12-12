@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797099395512,
+  "lastUpdated": 1797103181705,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -134321,6 +134321,531 @@
             "unit": "ns",
             "range": "± 1794379.4459594106",
             "bytesAllocated": 841016
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "318465cb3a54de2f4975364b0a3767021730e92b",
+          "message": "ci(coverage): reuse solution collection for Linux native evidence (#981)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T19:05:18Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/318465cb3a54de2f4975364b0a3767021730e92b"
+        },
+        "date": 1797103181705,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 165267486.22,
+            "unit": "ns",
+            "range": "± 2493897.902306549",
+            "bytesAllocated": 1877672
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 172135368.41,
+            "unit": "ns",
+            "range": "± 1990027.5370625437",
+            "bytesAllocated": 2060504
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "318465cb3a54de2f4975364b0a3767021730e92b",
+          "message": "ci(coverage): reuse solution collection for Linux native evidence (#981)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T19:05:18Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/318465cb3a54de2f4975364b0a3767021730e92b"
+        },
+        "date": 1797103181705,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 478.6473699808121,
+            "unit": "ns",
+            "range": "± 3.569421594819543",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 561.6038078580584,
+            "unit": "ns",
+            "range": "± 3.205230344185426",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 521.2692345380783,
+            "unit": "ns",
+            "range": "± 6.194144907391849",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 4336.2535400390625,
+            "unit": "ns",
+            "range": "± 37.491882994622756",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 4832.39508165632,
+            "unit": "ns",
+            "range": "± 13.596134373518915",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 4324.96812915802,
+            "unit": "ns",
+            "range": "± 56.31906981139642",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 40559.83966936384,
+            "unit": "ns",
+            "range": "± 170.2445847696635",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 47253.309544154574,
+            "unit": "ns",
+            "range": "± 69.37973264769607",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 42823.799713134766,
+            "unit": "ns",
+            "range": "± 214.22352684517438",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "318465cb3a54de2f4975364b0a3767021730e92b",
+          "message": "ci(coverage): reuse solution collection for Linux native evidence (#981)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T19:05:18Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/318465cb3a54de2f4975364b0a3767021730e92b"
+        },
+        "date": 1797103181705,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 1.3635784229263663,
+            "unit": "ns",
+            "range": "± 0.08376257688823557",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 487.9582471847534,
+            "unit": "ns",
+            "range": "± 1.9462410586275936",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 22.963361777365208,
+            "unit": "ns",
+            "range": "± 0.1531190468231982",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 4285.221710205078,
+            "unit": "ns",
+            "range": "± 37.4384730589088",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 232.84508341550827,
+            "unit": "ns",
+            "range": "± 2.742159866556332",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 41148.89644622803,
+            "unit": "ns",
+            "range": "± 402.248694861423",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "318465cb3a54de2f4975364b0a3767021730e92b",
+          "message": "ci(coverage): reuse solution collection for Linux native evidence (#981)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T19:05:18Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/318465cb3a54de2f4975364b0a3767021730e92b"
+        },
+        "date": 1797103181705,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 56.18979575484991,
+            "unit": "ns",
+            "range": "± 0.5674748496770131",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 60.6097172498703,
+            "unit": "ns",
+            "range": "± 0.3356888777559733",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 536.5268292427063,
+            "unit": "ns",
+            "range": "± 3.7232840160789475",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 541.9141969680786,
+            "unit": "ns",
+            "range": "± 1.7075790009553802",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 5278.897330284119,
+            "unit": "ns",
+            "range": "± 27.717754935420633",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 5435.222415379116,
+            "unit": "ns",
+            "range": "± 18.607040666846473",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "318465cb3a54de2f4975364b0a3767021730e92b",
+          "message": "ci(coverage): reuse solution collection for Linux native evidence (#981)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T19:05:18Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/318465cb3a54de2f4975364b0a3767021730e92b"
+        },
+        "date": 1797103181705,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 57.32360731065273,
+            "unit": "ns",
+            "range": "± 1.5963229515152941",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 63.92669946806772,
+            "unit": "ns",
+            "range": "± 1.6831774701651177",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 547.688619852066,
+            "unit": "ns",
+            "range": "± 6.002692992996898",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 599.3096972703934,
+            "unit": "ns",
+            "range": "± 2.7874231166798062",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 5474.90514087677,
+            "unit": "ns",
+            "range": "± 101.16058244639122",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 5643.739174979074,
+            "unit": "ns",
+            "range": "± 47.71758786780713",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "318465cb3a54de2f4975364b0a3767021730e92b",
+          "message": "ci(coverage): reuse solution collection for Linux native evidence (#981)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T19:05:18Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/318465cb3a54de2f4975364b0a3767021730e92b"
+        },
+        "date": 1797103181705,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 237300632.54,
+            "unit": "ns",
+            "range": "± 3516324.9400067804",
+            "bytesAllocated": 2639504
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 199164536.82,
+            "unit": "ns",
+            "range": "± 2531148.44586161",
+            "bytesAllocated": 2359240
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 161221933.5,
+            "unit": "ns",
+            "range": "± 1959538.2278389756",
+            "bytesAllocated": 1286864
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 237524491.76,
+            "unit": "ns",
+            "range": "± 3070291.62712531",
+            "bytesAllocated": 2667944
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 200041843.55,
+            "unit": "ns",
+            "range": "± 3418438.5092403335",
+            "bytesAllocated": 2374960
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 160958526.54,
+            "unit": "ns",
+            "range": "± 2770807.904736419",
+            "bytesAllocated": 1293000
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 312227134.91,
+            "unit": "ns",
+            "range": "± 5641421.622430605",
+            "bytesAllocated": 4711312
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 271770229.65,
+            "unit": "ns",
+            "range": "± 3915807.88028475",
+            "bytesAllocated": 4427680
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 236391344.44,
+            "unit": "ns",
+            "range": "± 3081974.1623330154",
+            "bytesAllocated": 3373576
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 209886892.53,
+            "unit": "ns",
+            "range": "± 4692158.103659941",
+            "bytesAllocated": 2215416
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 165060771.49,
+            "unit": "ns",
+            "range": "± 1603480.8910506528",
+            "bytesAllocated": 1862968
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 149873501.33,
+            "unit": "ns",
+            "range": "± 2012354.9217872813",
+            "bytesAllocated": 1430376
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 131802400.33,
+            "unit": "ns",
+            "range": "± 1421359.1409314303",
+            "bytesAllocated": 861712
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "318465cb3a54de2f4975364b0a3767021730e92b",
+          "message": "ci(coverage): reuse solution collection for Linux native evidence (#981)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T19:05:18Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/318465cb3a54de2f4975364b0a3767021730e92b"
+        },
+        "date": 1797103181705,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 636.4388228654861,
+            "unit": "ns",
+            "range": "± 3.368226384329408",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 5767.455412864685,
+            "unit": "ns",
+            "range": "± 198.2950485292543",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 57018.133588518416,
+            "unit": "ns",
+            "range": "± 153.49053887909028",
+            "bytesAllocated": 232376
           }
         ]
       }
