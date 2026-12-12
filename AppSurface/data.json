@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797066377414,
+  "lastUpdated": 1797099395512,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -133796,6 +133796,531 @@
             "unit": "ns",
             "range": "± 153.19847734445187",
             "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75b4783009715d54760895aa4675bce1e76aba27",
+          "message": "test(evidence): tolerate thread-pool starvation in receipt wait tests (#983)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T17:59:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/75b4783009715d54760895aa4675bce1e76aba27"
+        },
+        "date": 1797099395512,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.267520965076983,
+            "unit": "ns",
+            "range": "± 0.00419336010050145",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 712.1986900568008,
+            "unit": "ns",
+            "range": "± 4.13686686743363",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 35.07371383905411,
+            "unit": "ns",
+            "range": "± 0.06925239244974302",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 6168.847432136536,
+            "unit": "ns",
+            "range": "± 18.607995688526714",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 280.2870813097273,
+            "unit": "ns",
+            "range": "± 0.18378668287903305",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 62468.31286621094,
+            "unit": "ns",
+            "range": "± 222.41280522535274",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75b4783009715d54760895aa4675bce1e76aba27",
+          "message": "test(evidence): tolerate thread-pool starvation in receipt wait tests (#983)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T17:59:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/75b4783009715d54760895aa4675bce1e76aba27"
+        },
+        "date": 1797099395512,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 195611762.69,
+            "unit": "ns",
+            "range": "± 3257501.8525321735",
+            "bytesAllocated": 2016256
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 202588166.82,
+            "unit": "ns",
+            "range": "± 3366313.351105622",
+            "bytesAllocated": 1963112
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75b4783009715d54760895aa4675bce1e76aba27",
+          "message": "test(evidence): tolerate thread-pool starvation in receipt wait tests (#983)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T17:59:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/75b4783009715d54760895aa4675bce1e76aba27"
+        },
+        "date": 1797099395512,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 101.10933820903301,
+            "unit": "ns",
+            "range": "± 0.8750887406252837",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 97.82887375354767,
+            "unit": "ns",
+            "range": "± 1.4219224805300925",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 907.5921881198883,
+            "unit": "ns",
+            "range": "± 11.415636374107034",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 887.6142404079437,
+            "unit": "ns",
+            "range": "± 9.311255089002724",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9195.1262751988,
+            "unit": "ns",
+            "range": "± 61.662414331680594",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 9162.028429031372,
+            "unit": "ns",
+            "range": "± 64.69328111129362",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75b4783009715d54760895aa4675bce1e76aba27",
+          "message": "test(evidence): tolerate thread-pool starvation in receipt wait tests (#983)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T17:59:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/75b4783009715d54760895aa4675bce1e76aba27"
+        },
+        "date": 1797099395512,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 73.82428805530071,
+            "unit": "ns",
+            "range": "± 0.9814192637369523",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 93.1897201538086,
+            "unit": "ns",
+            "range": "± 0.40182371238855796",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 693.1624450683594,
+            "unit": "ns",
+            "range": "± 1.3445620366286886",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 937.9907824652536,
+            "unit": "ns",
+            "range": "± 3.21552220967611",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 6962.200273513794,
+            "unit": "ns",
+            "range": "± 31.349838859956815",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8323.270259857178,
+            "unit": "ns",
+            "range": "± 38.548585892828676",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75b4783009715d54760895aa4675bce1e76aba27",
+          "message": "test(evidence): tolerate thread-pool starvation in receipt wait tests (#983)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T17:59:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/75b4783009715d54760895aa4675bce1e76aba27"
+        },
+        "date": 1797099395512,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 966.6809370517731,
+            "unit": "ns",
+            "range": "± 4.557716605281816",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 8354.725099563599,
+            "unit": "ns",
+            "range": "± 24.772007726072022",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 80392.23091125488,
+            "unit": "ns",
+            "range": "± 325.9791388106104",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75b4783009715d54760895aa4675bce1e76aba27",
+          "message": "test(evidence): tolerate thread-pool starvation in receipt wait tests (#983)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T17:59:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/75b4783009715d54760895aa4675bce1e76aba27"
+        },
+        "date": 1797099395512,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 704.8572260141373,
+            "unit": "ns",
+            "range": "± 5.56193940307524",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 819.2321515764509,
+            "unit": "ns",
+            "range": "± 2.7528022551156117",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 696.5609052181244,
+            "unit": "ns",
+            "range": "± 1.5241501341710426",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 6130.5287227630615,
+            "unit": "ns",
+            "range": "± 32.22065402981761",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 6922.318642616272,
+            "unit": "ns",
+            "range": "± 40.234136478740226",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 6064.634037017822,
+            "unit": "ns",
+            "range": "± 32.598370532355894",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 59788.78982543945,
+            "unit": "ns",
+            "range": "± 338.82930690841397",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 66548.9771030971,
+            "unit": "ns",
+            "range": "± 202.04325682961186",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 59569.979771205355,
+            "unit": "ns",
+            "range": "± 195.99523374039947",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75b4783009715d54760895aa4675bce1e76aba27",
+          "message": "test(evidence): tolerate thread-pool starvation in receipt wait tests (#983)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T17:59:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/75b4783009715d54760895aa4675bce1e76aba27"
+        },
+        "date": 1797099395512,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 286961733.84,
+            "unit": "ns",
+            "range": "± 4905948.068959058",
+            "bytesAllocated": 2642088
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 239220271.19,
+            "unit": "ns",
+            "range": "± 4432330.0463867765",
+            "bytesAllocated": 2363832
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 193960673.79,
+            "unit": "ns",
+            "range": "± 2947260.104961807",
+            "bytesAllocated": 1289552
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 289789554.86,
+            "unit": "ns",
+            "range": "± 5305538.79814392",
+            "bytesAllocated": 2667584
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 240787697.4,
+            "unit": "ns",
+            "range": "± 4260425.069264147",
+            "bytesAllocated": 2369312
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 190943443.12,
+            "unit": "ns",
+            "range": "± 2001436.709238254",
+            "bytesAllocated": 1304160
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 375535194.16,
+            "unit": "ns",
+            "range": "± 5877970.025115734",
+            "bytesAllocated": 4737032
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 324188797.45,
+            "unit": "ns",
+            "range": "± 5817895.9845884815",
+            "bytesAllocated": 4423984
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 283410292.76,
+            "unit": "ns",
+            "range": "± 4526461.5722782845",
+            "bytesAllocated": 3369480
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 246417648.76,
+            "unit": "ns",
+            "range": "± 4152432.30854351",
+            "bytesAllocated": 2197400
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 195648969.05,
+            "unit": "ns",
+            "range": "± 1973653.0812357992",
+            "bytesAllocated": 1961248
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 177681085.91,
+            "unit": "ns",
+            "range": "± 2007138.1243730038",
+            "bytesAllocated": 1425744
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 155705542.66,
+            "unit": "ns",
+            "range": "± 1794379.4459594106",
+            "bytesAllocated": 841016
           }
         ]
       }
