@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797064998705,
+  "lastUpdated": 1797066377414,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -133271,6 +133271,531 @@
             "unit": "ns",
             "range": "± 289.9303770443012",
             "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f179392cfdabdf9b603da02130a730a4b4de5543",
+          "message": "fix(package-index): reject understated zip entry sizes; pin coverage branch identity (#975)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T08:44:41Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f179392cfdabdf9b603da02130a730a4b4de5543"
+        },
+        "date": 1797066377414,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 300040091.23,
+            "unit": "ns",
+            "range": "± 7222560.475116213",
+            "bytesAllocated": 1915688
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 310549849.59,
+            "unit": "ns",
+            "range": "± 4746637.443452039",
+            "bytesAllocated": 1963096
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f179392cfdabdf9b603da02130a730a4b4de5543",
+          "message": "fix(package-index): reject understated zip entry sizes; pin coverage branch identity (#975)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T08:44:41Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f179392cfdabdf9b603da02130a730a4b4de5543"
+        },
+        "date": 1797066377414,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 431513238.91,
+            "unit": "ns",
+            "range": "± 12212500.830410182",
+            "bytesAllocated": 2644384
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 347826429.03,
+            "unit": "ns",
+            "range": "± 6511868.094969711",
+            "bytesAllocated": 2346592
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 282939240.83,
+            "unit": "ns",
+            "range": "± 3579805.2592732",
+            "bytesAllocated": 1286184
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 423115075.05,
+            "unit": "ns",
+            "range": "± 7620465.204837367",
+            "bytesAllocated": 2631840
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 351334177.52,
+            "unit": "ns",
+            "range": "± 6704567.6784611",
+            "bytesAllocated": 2374824
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 288351014.08,
+            "unit": "ns",
+            "range": "± 3315469.0937790405",
+            "bytesAllocated": 1294632
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 544734710.83,
+            "unit": "ns",
+            "range": "± 12652431.12101241",
+            "bytesAllocated": 4740512
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 470767641.32,
+            "unit": "ns",
+            "range": "± 9375887.287755193",
+            "bytesAllocated": 4430112
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 410415706.31,
+            "unit": "ns",
+            "range": "± 6580294.7189836055",
+            "bytesAllocated": 3382744
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 371629864.28,
+            "unit": "ns",
+            "range": "± 6377091.852692831",
+            "bytesAllocated": 2191912
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 298832767.08,
+            "unit": "ns",
+            "range": "± 3127220.075496843",
+            "bytesAllocated": 1860712
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 268468063.51,
+            "unit": "ns",
+            "range": "± 2598949.3286998975",
+            "bytesAllocated": 1432352
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 242264479.39,
+            "unit": "ns",
+            "range": "± 4633017.905605693",
+            "bytesAllocated": 857600
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f179392cfdabdf9b603da02130a730a4b4de5543",
+          "message": "fix(package-index): reject understated zip entry sizes; pin coverage branch identity (#975)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T08:44:41Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f179392cfdabdf9b603da02130a730a4b4de5543"
+        },
+        "date": 1797066377414,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.2477479704788754,
+            "unit": "ns",
+            "range": "± 0.020395700087737664",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 1050.3662354946136,
+            "unit": "ns",
+            "range": "± 4.7419898054664245",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 36.83731549126761,
+            "unit": "ns",
+            "range": "± 0.32707182003578406",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 9308.65318107605,
+            "unit": "ns",
+            "range": "± 80.12048607061729",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 361.9125533785139,
+            "unit": "ns",
+            "range": "± 0.4213399236398525",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 91895.66485595703,
+            "unit": "ns",
+            "range": "± 149.24782027395858",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f179392cfdabdf9b603da02130a730a4b4de5543",
+          "message": "fix(package-index): reject understated zip entry sizes; pin coverage branch identity (#975)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T08:44:41Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f179392cfdabdf9b603da02130a730a4b4de5543"
+        },
+        "date": 1797066377414,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 112.8695078577314,
+            "unit": "ns",
+            "range": "± 0.858618962631138",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 122.26373386383057,
+            "unit": "ns",
+            "range": "± 2.724948933929073",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1157.417171205793,
+            "unit": "ns",
+            "range": "± 17.15200247475002",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1124.193350315094,
+            "unit": "ns",
+            "range": "± 62.39418952123271",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 10528.721969604492,
+            "unit": "ns",
+            "range": "± 166.99361282840744",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10607.83636038644,
+            "unit": "ns",
+            "range": "± 73.41351600579024",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f179392cfdabdf9b603da02130a730a4b4de5543",
+          "message": "fix(package-index): reject understated zip entry sizes; pin coverage branch identity (#975)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T08:44:41Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f179392cfdabdf9b603da02130a730a4b4de5543"
+        },
+        "date": 1797066377414,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 105.37421354651451,
+            "unit": "ns",
+            "range": "± 1.0474373623638487",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 117.33108374476433,
+            "unit": "ns",
+            "range": "± 2.4928269931721343",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 964.3774627447128,
+            "unit": "ns",
+            "range": "± 15.807980622909234",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1163.020749092102,
+            "unit": "ns",
+            "range": "± 19.837492128737996",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9516.949974060059,
+            "unit": "ns",
+            "range": "± 257.34794374315516",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 11707.123170852661,
+            "unit": "ns",
+            "range": "± 67.26826502841409",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f179392cfdabdf9b603da02130a730a4b4de5543",
+          "message": "fix(package-index): reject understated zip entry sizes; pin coverage branch identity (#975)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T08:44:41Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f179392cfdabdf9b603da02130a730a4b4de5543"
+        },
+        "date": 1797066377414,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1446.5389740467072,
+            "unit": "ns",
+            "range": "± 12.735827277002356",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 12609.199298858643,
+            "unit": "ns",
+            "range": "± 110.4103422550446",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 129565.62072753906,
+            "unit": "ns",
+            "range": "± 782.7850197829925",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f179392cfdabdf9b603da02130a730a4b4de5543",
+          "message": "fix(package-index): reject understated zip entry sizes; pin coverage branch identity (#975)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T08:44:41Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f179392cfdabdf9b603da02130a730a4b4de5543"
+        },
+        "date": 1797066377414,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 1043.8727814810616,
+            "unit": "ns",
+            "range": "± 3.281614608465659",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1205.6820553370885,
+            "unit": "ns",
+            "range": "± 4.3690409202687",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 1072.4234523773193,
+            "unit": "ns",
+            "range": "± 8.922081081077213",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 9394.638933454242,
+            "unit": "ns",
+            "range": "± 27.68912588728866",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 10714.177296229771,
+            "unit": "ns",
+            "range": "± 34.12341940223259",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 9555.727037702289,
+            "unit": "ns",
+            "range": "± 44.56939061943758",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 92168.33653041294,
+            "unit": "ns",
+            "range": "± 307.8078548514688",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 107284.91120910645,
+            "unit": "ns",
+            "range": "± 391.1448530961941",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 96612.12819126675,
+            "unit": "ns",
+            "range": "± 153.19847734445187",
+            "bytesAllocated": 168272
           }
         ]
       }
