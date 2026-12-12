@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796977875885,
+  "lastUpdated": 1797064998705,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -132745,6 +132745,531 @@
             "value": 53479.05986785889,
             "unit": "ns",
             "range": "± 358.0803124976858",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1843ebd94b3f3f840c58c018d384d517d16cee31",
+          "message": "ci(coverage): make failed-job reruns work and raise the collection limit (#976)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T08:22:17Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1843ebd94b3f3f840c58c018d384d517d16cee31"
+        },
+        "date": 1797064998705,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 286160632.44,
+            "unit": "ns",
+            "range": "± 2416435.905133895",
+            "bytesAllocated": 1877568
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 299169117.63,
+            "unit": "ns",
+            "range": "± 3441451.7969597317",
+            "bytesAllocated": 1943600
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1843ebd94b3f3f840c58c018d384d517d16cee31",
+          "message": "ci(coverage): make failed-job reruns work and raise the collection limit (#976)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T08:22:17Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1843ebd94b3f3f840c58c018d384d517d16cee31"
+        },
+        "date": 1797064998705,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 1057.6180122920446,
+            "unit": "ns",
+            "range": "± 5.750969005923303",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1209.7690052986145,
+            "unit": "ns",
+            "range": "± 2.690877942576138",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 1040.3723471505302,
+            "unit": "ns",
+            "range": "± 1.647374288661686",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 9195.08060346331,
+            "unit": "ns",
+            "range": "± 26.2361376547042",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 10720.632801055908,
+            "unit": "ns",
+            "range": "± 67.58937499983881",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 9185.64081954956,
+            "unit": "ns",
+            "range": "± 147.34164363943998",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 92340.36082458496,
+            "unit": "ns",
+            "range": "± 430.0988916184677",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 107580.87236022949,
+            "unit": "ns",
+            "range": "± 819.6990954396412",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 90959.73516845703,
+            "unit": "ns",
+            "range": "± 554.5698751206473",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1843ebd94b3f3f840c58c018d384d517d16cee31",
+          "message": "ci(coverage): make failed-job reruns work and raise the collection limit (#976)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T08:22:17Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1843ebd94b3f3f840c58c018d384d517d16cee31"
+        },
+        "date": 1797064998705,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.314023026265204,
+            "unit": "ns",
+            "range": "± 0.03809186016759953",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 1046.9387307167053,
+            "unit": "ns",
+            "range": "± 10.77011740936854",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 38.72290025012834,
+            "unit": "ns",
+            "range": "± 0.17840799346244945",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 9512.388437271118,
+            "unit": "ns",
+            "range": "± 69.02595627965943",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 318.3300507068634,
+            "unit": "ns",
+            "range": "± 0.35002104222472563",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 91637.59062194824,
+            "unit": "ns",
+            "range": "± 298.00642813083147",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1843ebd94b3f3f840c58c018d384d517d16cee31",
+          "message": "ci(coverage): make failed-job reruns work and raise the collection limit (#976)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T08:22:17Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1843ebd94b3f3f840c58c018d384d517d16cee31"
+        },
+        "date": 1797064998705,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 409565099.65,
+            "unit": "ns",
+            "range": "± 5876311.47188691",
+            "bytesAllocated": 2644024
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 338610985.53,
+            "unit": "ns",
+            "range": "± 3842259.656276896",
+            "bytesAllocated": 2364200
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 276392676.5,
+            "unit": "ns",
+            "range": "± 3606708.744154722",
+            "bytesAllocated": 1270488
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 409781164.47,
+            "unit": "ns",
+            "range": "± 3808832.6110232784",
+            "bytesAllocated": 2631840
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 339614616.29,
+            "unit": "ns",
+            "range": "± 3881196.2245628336",
+            "bytesAllocated": 2474224
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 276992914.93,
+            "unit": "ns",
+            "range": "± 3709170.27233484",
+            "bytesAllocated": 1311552
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 524616061.29,
+            "unit": "ns",
+            "range": "± 5704500.857136632",
+            "bytesAllocated": 4750256
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 454372653.37,
+            "unit": "ns",
+            "range": "± 5435760.729787145",
+            "bytesAllocated": 4453984
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 394394972.41,
+            "unit": "ns",
+            "range": "± 4815737.36227351",
+            "bytesAllocated": 3374392
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 359674972.17,
+            "unit": "ns",
+            "range": "± 5156401.200728235",
+            "bytesAllocated": 2221720
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 288958576.97,
+            "unit": "ns",
+            "range": "± 3890707.1766209686",
+            "bytesAllocated": 1863064
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 260316313.05,
+            "unit": "ns",
+            "range": "± 1939424.261076807",
+            "bytesAllocated": 1345168
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 227430457.9,
+            "unit": "ns",
+            "range": "± 3288927.0018559704",
+            "bytesAllocated": 868624
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1843ebd94b3f3f840c58c018d384d517d16cee31",
+          "message": "ci(coverage): make failed-job reruns work and raise the collection limit (#976)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T08:22:17Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1843ebd94b3f3f840c58c018d384d517d16cee31"
+        },
+        "date": 1797064998705,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 104.72366073727608,
+            "unit": "ns",
+            "range": "± 0.7490852369637836",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 110.82391679286957,
+            "unit": "ns",
+            "range": "± 1.4324364099058755",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1034.9596343040466,
+            "unit": "ns",
+            "range": "± 4.045670829379254",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 987.7529854774475,
+            "unit": "ns",
+            "range": "± 15.050352943048779",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9584.482103347778,
+            "unit": "ns",
+            "range": "± 51.90877498095402",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10001.221160888672,
+            "unit": "ns",
+            "range": "± 80.5605161741402",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1843ebd94b3f3f840c58c018d384d517d16cee31",
+          "message": "ci(coverage): make failed-job reruns work and raise the collection limit (#976)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T08:22:17Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1843ebd94b3f3f840c58c018d384d517d16cee31"
+        },
+        "date": 1797064998705,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 94.645019993186,
+            "unit": "ns",
+            "range": "± 1.3899341723897207",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 111.11258317530155,
+            "unit": "ns",
+            "range": "± 0.9503950564758187",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 913.4870715141296,
+            "unit": "ns",
+            "range": "± 5.3648181692525725",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1060.1228806972504,
+            "unit": "ns",
+            "range": "± 5.694264599637417",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9005.050733293805,
+            "unit": "ns",
+            "range": "± 58.59873624829076",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 10548.153688703265,
+            "unit": "ns",
+            "range": "± 103.32109427230517",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1843ebd94b3f3f840c58c018d384d517d16cee31",
+          "message": "ci(coverage): make failed-job reruns work and raise the collection limit (#976)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T08:22:17Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1843ebd94b3f3f840c58c018d384d517d16cee31"
+        },
+        "date": 1797064998705,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1405.5762162208557,
+            "unit": "ns",
+            "range": "± 8.00644133499257",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 12177.264118739537,
+            "unit": "ns",
+            "range": "± 60.21809273923895",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 120573.30577087402,
+            "unit": "ns",
+            "range": "± 289.9303770443012",
             "bytesAllocated": 232376
           }
         ]
