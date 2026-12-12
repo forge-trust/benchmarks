@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797103181705,
+  "lastUpdated": 1797109486954,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -134845,6 +134845,531 @@
             "value": 57018.133588518416,
             "unit": "ns",
             "range": "± 153.49053887909028",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f87265b899a0fe7ed80c64f3dfe8911d2680337d",
+          "message": "ci: dogfood scoped patch coverage in local and CI builds (#974)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T20:44:11Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f87265b899a0fe7ed80c64f3dfe8911d2680337d"
+        },
+        "date": 1797109486954,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 274723388.33,
+            "unit": "ns",
+            "range": "± 5518279.904686843",
+            "bytesAllocated": 1906568
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 286794471.32,
+            "unit": "ns",
+            "range": "± 7843453.138888577",
+            "bytesAllocated": 1943600
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f87265b899a0fe7ed80c64f3dfe8911d2680337d",
+          "message": "ci: dogfood scoped patch coverage in local and CI builds (#974)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T20:44:11Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f87265b899a0fe7ed80c64f3dfe8911d2680337d"
+        },
+        "date": 1797109486954,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 4.202264073304832,
+            "unit": "ns",
+            "range": "± 0.006588803493189747",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 959.7488371133804,
+            "unit": "ns",
+            "range": "± 8.37300660957681",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 34.952534183859825,
+            "unit": "ns",
+            "range": "± 0.17327646108395126",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 8318.253786087036,
+            "unit": "ns",
+            "range": "± 31.626389032125445",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 372.14185613393784,
+            "unit": "ns",
+            "range": "± 0.9692143159713928",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 84077.24801635742,
+            "unit": "ns",
+            "range": "± 303.2938991324806",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f87265b899a0fe7ed80c64f3dfe8911d2680337d",
+          "message": "ci: dogfood scoped patch coverage in local and CI builds (#974)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T20:44:11Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f87265b899a0fe7ed80c64f3dfe8911d2680337d"
+        },
+        "date": 1797109486954,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 946.7183068990707,
+            "unit": "ns",
+            "range": "± 2.437994019802737",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1090.7465035120647,
+            "unit": "ns",
+            "range": "± 1.4426705713329768",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 942.2206376791,
+            "unit": "ns",
+            "range": "± 3.587896869238223",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 8453.011768886021,
+            "unit": "ns",
+            "range": "± 29.65682099125983",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 9106.225405011859,
+            "unit": "ns",
+            "range": "± 31.419067044645256",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 7965.268964767456,
+            "unit": "ns",
+            "range": "± 44.24794597032214",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 79190.93298339844,
+            "unit": "ns",
+            "range": "± 462.8501970015994",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 92606.63627624512,
+            "unit": "ns",
+            "range": "± 356.6401852284514",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 78131.73309326172,
+            "unit": "ns",
+            "range": "± 250.74503275008513",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f87265b899a0fe7ed80c64f3dfe8911d2680337d",
+          "message": "ci: dogfood scoped patch coverage in local and CI builds (#974)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T20:44:11Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f87265b899a0fe7ed80c64f3dfe8911d2680337d"
+        },
+        "date": 1797109486954,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 391912898.11,
+            "unit": "ns",
+            "range": "± 5302982.132412966",
+            "bytesAllocated": 2640448
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 324258129.33,
+            "unit": "ns",
+            "range": "± 5272774.397091406",
+            "bytesAllocated": 2360184
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 267707006.93,
+            "unit": "ns",
+            "range": "± 5882605.872947286",
+            "bytesAllocated": 1270992
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 390835252.02,
+            "unit": "ns",
+            "range": "± 4324371.264809586",
+            "bytesAllocated": 2649440
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 325803672.69,
+            "unit": "ns",
+            "range": "± 4760141.514327218",
+            "bytesAllocated": 2472152
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 268917935.9,
+            "unit": "ns",
+            "range": "± 4281696.061112509",
+            "bytesAllocated": 1306544
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 511151500.28,
+            "unit": "ns",
+            "range": "± 6102590.822124087",
+            "bytesAllocated": 4718112
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 446270758.25,
+            "unit": "ns",
+            "range": "± 7142239.058432162",
+            "bytesAllocated": 4452696
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 392540486.53,
+            "unit": "ns",
+            "range": "± 5388041.442590674",
+            "bytesAllocated": 3367736
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 343109654.89,
+            "unit": "ns",
+            "range": "± 6024153.204640161",
+            "bytesAllocated": 2197760
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 275549706.81,
+            "unit": "ns",
+            "range": "± 6714501.44669794",
+            "bytesAllocated": 1874528
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 251983424.17,
+            "unit": "ns",
+            "range": "± 5727629.063557534",
+            "bytesAllocated": 1416832
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 220873828.53,
+            "unit": "ns",
+            "range": "± 2440633.871073224",
+            "bytesAllocated": 858272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f87265b899a0fe7ed80c64f3dfe8911d2680337d",
+          "message": "ci: dogfood scoped patch coverage in local and CI builds (#974)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T20:44:11Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f87265b899a0fe7ed80c64f3dfe8911d2680337d"
+        },
+        "date": 1797109486954,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 112.45375381410122,
+            "unit": "ns",
+            "range": "± 0.6937310958679798",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 137.0801831483841,
+            "unit": "ns",
+            "range": "± 1.4658372299620914",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1047.3641381263733,
+            "unit": "ns",
+            "range": "± 2.3407998913760952",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1246.7078750133514,
+            "unit": "ns",
+            "range": "± 7.627860276228636",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 11288.546705245972,
+            "unit": "ns",
+            "range": "± 69.31689747596853",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 11154.240768432617,
+            "unit": "ns",
+            "range": "± 155.63806127156874",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f87265b899a0fe7ed80c64f3dfe8911d2680337d",
+          "message": "ci: dogfood scoped patch coverage in local and CI builds (#974)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T20:44:11Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f87265b899a0fe7ed80c64f3dfe8911d2680337d"
+        },
+        "date": 1797109486954,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 99.59203244745731,
+            "unit": "ns",
+            "range": "± 1.1583774874150103",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 135.67859172821045,
+            "unit": "ns",
+            "range": "± 1.3026076526856287",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1009.8652856349945,
+            "unit": "ns",
+            "range": "± 4.813151283548924",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1220.2534010750908,
+            "unit": "ns",
+            "range": "± 2.021703145535434",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9215.626558303833,
+            "unit": "ns",
+            "range": "± 160.39427367382547",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 12066.279987335205,
+            "unit": "ns",
+            "range": "± 139.63661453076577",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f87265b899a0fe7ed80c64f3dfe8911d2680337d",
+          "message": "ci: dogfood scoped patch coverage in local and CI builds (#974)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T20:44:11Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f87265b899a0fe7ed80c64f3dfe8911d2680337d"
+        },
+        "date": 1797109486954,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1278.0892767224993,
+            "unit": "ns",
+            "range": "± 3.737629141040492",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 11197.6077003479,
+            "unit": "ns",
+            "range": "± 63.020774962286715",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 109088.32458496094,
+            "unit": "ns",
+            "range": "± 320.0285905890575",
             "bytesAllocated": 232376
           }
         ]
