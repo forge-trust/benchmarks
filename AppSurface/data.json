@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797109486954,
+  "lastUpdated": 1797120678261,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -135371,6 +135371,531 @@
             "unit": "ns",
             "range": "± 320.0285905890575",
             "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9d4054a7a4a6ab1fd340b3539d21f4ee5240fafc",
+          "message": "fix(cli): keep failed tests visible in truncated coverage log replay (#984)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T23:51:31Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/9d4054a7a4a6ab1fd340b3539d21f4ee5240fafc"
+        },
+        "date": 1797120678261,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 270007686.56,
+            "unit": "ns",
+            "range": "± 6478096.488224318",
+            "bytesAllocated": 1997632
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 279773662.27,
+            "unit": "ns",
+            "range": "± 5546375.555693711",
+            "bytesAllocated": 2074144
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9d4054a7a4a6ab1fd340b3539d21f4ee5240fafc",
+          "message": "fix(cli): keep failed tests visible in truncated coverage log replay (#984)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T23:51:31Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/9d4054a7a4a6ab1fd340b3539d21f4ee5240fafc"
+        },
+        "date": 1797120678261,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 945.3622355461121,
+            "unit": "ns",
+            "range": "± 7.238932411987004",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1048.311040878296,
+            "unit": "ns",
+            "range": "± 5.005510886232075",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 919.8205005100796,
+            "unit": "ns",
+            "range": "± 1.8870413990013624",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 8364.441325596401,
+            "unit": "ns",
+            "range": "± 30.194773784730053",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 9450.416688919067,
+            "unit": "ns",
+            "range": "± 69.60540952099245",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 8028.321738106863,
+            "unit": "ns",
+            "range": "± 45.03183828131557",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 80149.15600585938,
+            "unit": "ns",
+            "range": "± 183.50335831031202",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 93993.50073242188,
+            "unit": "ns",
+            "range": "± 215.67353212758266",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 78514.10208565848,
+            "unit": "ns",
+            "range": "± 339.5972608656056",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9d4054a7a4a6ab1fd340b3539d21f4ee5240fafc",
+          "message": "fix(cli): keep failed tests visible in truncated coverage log replay (#984)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T23:51:31Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/9d4054a7a4a6ab1fd340b3539d21f4ee5240fafc"
+        },
+        "date": 1797120678261,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 4.173627226613462,
+            "unit": "ns",
+            "range": "± 0.026393355517573415",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 935.4238938093185,
+            "unit": "ns",
+            "range": "± 3.386625846347492",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 34.75264687197549,
+            "unit": "ns",
+            "range": "± 0.08346741439282061",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 8292.179780960083,
+            "unit": "ns",
+            "range": "± 99.81288190967999",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 370.78997391462326,
+            "unit": "ns",
+            "range": "± 0.7091617322535411",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 79406.19720458984,
+            "unit": "ns",
+            "range": "± 436.8938853013528",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9d4054a7a4a6ab1fd340b3539d21f4ee5240fafc",
+          "message": "fix(cli): keep failed tests visible in truncated coverage log replay (#984)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T23:51:31Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/9d4054a7a4a6ab1fd340b3539d21f4ee5240fafc"
+        },
+        "date": 1797120678261,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 106.44046480953693,
+            "unit": "ns",
+            "range": "± 1.4029190800668347",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 131.61344677209854,
+            "unit": "ns",
+            "range": "± 0.8370677454425721",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 997.5906939506531,
+            "unit": "ns",
+            "range": "± 13.430055770724213",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1144.9828401293073,
+            "unit": "ns",
+            "range": "± 9.960311823147872",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 11328.29630279541,
+            "unit": "ns",
+            "range": "± 61.96826412227649",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10110.317462921143,
+            "unit": "ns",
+            "range": "± 126.28336681238832",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9d4054a7a4a6ab1fd340b3539d21f4ee5240fafc",
+          "message": "fix(cli): keep failed tests visible in truncated coverage log replay (#984)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T23:51:31Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/9d4054a7a4a6ab1fd340b3539d21f4ee5240fafc"
+        },
+        "date": 1797120678261,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1244.3126401901245,
+            "unit": "ns",
+            "range": "± 15.725786692472521",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 10941.748792648315,
+            "unit": "ns",
+            "range": "± 121.50837265923701",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 103941.37510463169,
+            "unit": "ns",
+            "range": "± 865.8031372700858",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9d4054a7a4a6ab1fd340b3539d21f4ee5240fafc",
+          "message": "fix(cli): keep failed tests visible in truncated coverage log replay (#984)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T23:51:31Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/9d4054a7a4a6ab1fd340b3539d21f4ee5240fafc"
+        },
+        "date": 1797120678261,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 94.48372338712215,
+            "unit": "ns",
+            "range": "± 2.109339398381154",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 121.58557882905006,
+            "unit": "ns",
+            "range": "± 1.2996767811885963",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 992.1431152820587,
+            "unit": "ns",
+            "range": "± 7.329973846727169",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1265.6559901237488,
+            "unit": "ns",
+            "range": "± 23.540868241003306",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 10498.107080459595,
+            "unit": "ns",
+            "range": "± 59.78928981774344",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 12783.954349517822,
+            "unit": "ns",
+            "range": "± 265.9781004207286",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9d4054a7a4a6ab1fd340b3539d21f4ee5240fafc",
+          "message": "fix(cli): keep failed tests visible in truncated coverage log replay (#984)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-12T23:51:31Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/9d4054a7a4a6ab1fd340b3539d21f4ee5240fafc"
+        },
+        "date": 1797120678261,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 381048493.85,
+            "unit": "ns",
+            "range": "± 7847637.069139083",
+            "bytesAllocated": 2626528
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 318541631.67,
+            "unit": "ns",
+            "range": "± 5637705.898299108",
+            "bytesAllocated": 2346056
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 260657071.05,
+            "unit": "ns",
+            "range": "± 4387363.032262831",
+            "bytesAllocated": 1288888
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 384703671.02,
+            "unit": "ns",
+            "range": "± 7601743.803806999",
+            "bytesAllocated": 2649984
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 315181492.01,
+            "unit": "ns",
+            "range": "± 6859082.311763679",
+            "bytesAllocated": 2358176
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 258254475.51,
+            "unit": "ns",
+            "range": "± 3658255.0243624323",
+            "bytesAllocated": 1312568
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 495779564.07,
+            "unit": "ns",
+            "range": "± 8502246.929656187",
+            "bytesAllocated": 4711360
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 430793096.41,
+            "unit": "ns",
+            "range": "± 5925547.140495345",
+            "bytesAllocated": 4422672
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 377678260.28,
+            "unit": "ns",
+            "range": "± 6049458.678040098",
+            "bytesAllocated": 3394968
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 332934075.53,
+            "unit": "ns",
+            "range": "± 6490179.57419522",
+            "bytesAllocated": 2191752
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 270874017.18,
+            "unit": "ns",
+            "range": "± 6419756.184973008",
+            "bytesAllocated": 1858248
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 246463533.23,
+            "unit": "ns",
+            "range": "± 10110388.475405265",
+            "bytesAllocated": 1427960
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 212706518.93,
+            "unit": "ns",
+            "range": "± 5223678.193065424",
+            "bytesAllocated": 870224
           }
         ]
       }
