@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797120678261,
+  "lastUpdated": 1797127303158,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -135896,6 +135896,531 @@
             "unit": "ns",
             "range": "± 5223678.193065424",
             "bytesAllocated": 870224
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1deb7ea55c2cf3a8a7c785b865d8d57ba8b0ddfe",
+          "message": "fix(evidence): classify provenance probe timeouts by the shared deadline (#987)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-13T01:43:30Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1deb7ea55c2cf3a8a7c785b865d8d57ba8b0ddfe"
+        },
+        "date": 1797127303158,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 228069823.39,
+            "unit": "ns",
+            "range": "± 2111399.5090000653",
+            "bytesAllocated": 1874104
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 238713344.89,
+            "unit": "ns",
+            "range": "± 5034693.728521238",
+            "bytesAllocated": 2074112
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1deb7ea55c2cf3a8a7c785b865d8d57ba8b0ddfe",
+          "message": "fix(evidence): classify provenance probe timeouts by the shared deadline (#987)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-13T01:43:30Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1deb7ea55c2cf3a8a7c785b865d8d57ba8b0ddfe"
+        },
+        "date": 1797127303158,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 825.6573771068028,
+            "unit": "ns",
+            "range": "± 2.5450656778579113",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 916.2331510782242,
+            "unit": "ns",
+            "range": "± 4.939410218337565",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 803.8817051649094,
+            "unit": "ns",
+            "range": "± 3.0575679065202594",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 7363.3864822387695,
+            "unit": "ns",
+            "range": "± 7.386327955441506",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 8011.195188249861,
+            "unit": "ns",
+            "range": "± 52.61575704808537",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 7206.687255859375,
+            "unit": "ns",
+            "range": "± 47.393414705504206",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 70655.72470092773,
+            "unit": "ns",
+            "range": "± 313.4946854255403",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 78621.30207824707,
+            "unit": "ns",
+            "range": "± 415.4625433655626",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 70749.39791870117,
+            "unit": "ns",
+            "range": "± 319.6219159584865",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1deb7ea55c2cf3a8a7c785b865d8d57ba8b0ddfe",
+          "message": "fix(evidence): classify provenance probe timeouts by the shared deadline (#987)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-13T01:43:30Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1deb7ea55c2cf3a8a7c785b865d8d57ba8b0ddfe"
+        },
+        "date": 1797127303158,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 95.64037536084652,
+            "unit": "ns",
+            "range": "± 1.2536756452985063",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 92.86817568540573,
+            "unit": "ns",
+            "range": "± 0.07127425369722958",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 806.9811804294586,
+            "unit": "ns",
+            "range": "± 13.608107965175597",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 845.2426722049713,
+            "unit": "ns",
+            "range": "± 12.436858926305229",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8385.887148175922,
+            "unit": "ns",
+            "range": "± 41.15827758759615",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 8027.742656707764,
+            "unit": "ns",
+            "range": "± 110.438541576651",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1deb7ea55c2cf3a8a7c785b865d8d57ba8b0ddfe",
+          "message": "fix(evidence): classify provenance probe timeouts by the shared deadline (#987)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-13T01:43:30Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1deb7ea55c2cf3a8a7c785b865d8d57ba8b0ddfe"
+        },
+        "date": 1797127303158,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 2.513440809212625,
+            "unit": "ns",
+            "range": "± 0.002735671249499747",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 814.8432700293405,
+            "unit": "ns",
+            "range": "± 2.4732099451677727",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 28.049280388014658,
+            "unit": "ns",
+            "range": "± 0.02211715913353357",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 7363.022494316101,
+            "unit": "ns",
+            "range": "± 36.374752492707536",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 280.8124002729143,
+            "unit": "ns",
+            "range": "± 0.2486692322307873",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 72274.43214416504,
+            "unit": "ns",
+            "range": "± 459.46993830966477",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1deb7ea55c2cf3a8a7c785b865d8d57ba8b0ddfe",
+          "message": "fix(evidence): classify provenance probe timeouts by the shared deadline (#987)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-13T01:43:30Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1deb7ea55c2cf3a8a7c785b865d8d57ba8b0ddfe"
+        },
+        "date": 1797127303158,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 79.35123327374458,
+            "unit": "ns",
+            "range": "± 0.9865898308448677",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 103.86998748779297,
+            "unit": "ns",
+            "range": "± 4.269319699186717",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 751.9896019697189,
+            "unit": "ns",
+            "range": "± 12.667313026704228",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 907.9124394655228,
+            "unit": "ns",
+            "range": "± 15.742854774092885",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7504.820540428162,
+            "unit": "ns",
+            "range": "± 54.00482223987325",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8782.5615234375,
+            "unit": "ns",
+            "range": "± 192.34740911656218",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1deb7ea55c2cf3a8a7c785b865d8d57ba8b0ddfe",
+          "message": "fix(evidence): classify provenance probe timeouts by the shared deadline (#987)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-13T01:43:30Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1deb7ea55c2cf3a8a7c785b865d8d57ba8b0ddfe"
+        },
+        "date": 1797127303158,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1082.17280796596,
+            "unit": "ns",
+            "range": "± 5.036583688498791",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 9270.980070114136,
+            "unit": "ns",
+            "range": "± 61.91594407862976",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 91643.052961077,
+            "unit": "ns",
+            "range": "± 279.5291111155055",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1deb7ea55c2cf3a8a7c785b865d8d57ba8b0ddfe",
+          "message": "fix(evidence): classify provenance probe timeouts by the shared deadline (#987)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-13T01:43:30Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1deb7ea55c2cf3a8a7c785b865d8d57ba8b0ddfe"
+        },
+        "date": 1797127303158,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 325081584.67,
+            "unit": "ns",
+            "range": "± 3601731.832068793",
+            "bytesAllocated": 2642632
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 270509815.23,
+            "unit": "ns",
+            "range": "± 3097018.7823576136",
+            "bytesAllocated": 2359240
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 218871796.07,
+            "unit": "ns",
+            "range": "± 1590876.7199277785",
+            "bytesAllocated": 1285952
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 325433832.14,
+            "unit": "ns",
+            "range": "± 3945032.776584185",
+            "bytesAllocated": 2649072
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 271922192.38,
+            "unit": "ns",
+            "range": "± 3484035.143051182",
+            "bytesAllocated": 2373880
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 221745497.35,
+            "unit": "ns",
+            "range": "± 2982622.3781519635",
+            "bytesAllocated": 1306544
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 415572935.68,
+            "unit": "ns",
+            "range": "± 3589602.182336757",
+            "bytesAllocated": 4717488
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 363257367.92,
+            "unit": "ns",
+            "range": "± 4584026.80584615",
+            "bytesAllocated": 4425424
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 314628578.03,
+            "unit": "ns",
+            "range": "± 5065669.235308888",
+            "bytesAllocated": 3370504
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 284595805.7,
+            "unit": "ns",
+            "range": "± 3223835.2526842854",
+            "bytesAllocated": 2220776
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 229468001.83,
+            "unit": "ns",
+            "range": "± 2056782.849329442",
+            "bytesAllocated": 1871704
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 205741878.35,
+            "unit": "ns",
+            "range": "± 1673562.0612260604",
+            "bytesAllocated": 1431024
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 180735772.97,
+            "unit": "ns",
+            "range": "± 2983343.9169918494",
+            "bytesAllocated": 871704
           }
         ]
       }
