@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797132806504,
+  "lastUpdated": 1797195163638,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -136946,6 +136946,531 @@
             "unit": "ns",
             "range": "± 3523727.9936617534",
             "bytesAllocated": 855184
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "52fb062cd4aa5e05f5ffebf9f986c2895458b289",
+          "message": "build: let the SDK pin roll forward within .NET 10 (#985)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-13T20:34:31Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/52fb062cd4aa5e05f5ffebf9f986c2895458b289"
+        },
+        "date": 1797195163638,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 230331349.66,
+            "unit": "ns",
+            "range": "± 3457970.8687518127",
+            "bytesAllocated": 1904376
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 239835217.72,
+            "unit": "ns",
+            "range": "± 2003208.6641320568",
+            "bytesAllocated": 1964344
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "52fb062cd4aa5e05f5ffebf9f986c2895458b289",
+          "message": "build: let the SDK pin roll forward within .NET 10 (#985)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-13T20:34:31Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/52fb062cd4aa5e05f5ffebf9f986c2895458b289"
+        },
+        "date": 1797195163638,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 2.512342950950066,
+            "unit": "ns",
+            "range": "± 0.004950945140225912",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 813.8225687742233,
+            "unit": "ns",
+            "range": "± 3.800293454719543",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 28.098894072430475,
+            "unit": "ns",
+            "range": "± 0.023187307805770965",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 7378.45253426688,
+            "unit": "ns",
+            "range": "± 18.10723819184749",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 282.19391570772444,
+            "unit": "ns",
+            "range": "± 1.704928936819962",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 75719.18389892578,
+            "unit": "ns",
+            "range": "± 523.3347260823572",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "52fb062cd4aa5e05f5ffebf9f986c2895458b289",
+          "message": "build: let the SDK pin roll forward within .NET 10 (#985)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-13T20:34:31Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/52fb062cd4aa5e05f5ffebf9f986c2895458b289"
+        },
+        "date": 1797195163638,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 854.9025830030441,
+            "unit": "ns",
+            "range": "± 2.7783784569117524",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 895.0036911964417,
+            "unit": "ns",
+            "range": "± 3.172760631699333",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 844.229686498642,
+            "unit": "ns",
+            "range": "± 2.2659124391384067",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 7251.052333831787,
+            "unit": "ns",
+            "range": "± 26.008425699461796",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 8086.556756973267,
+            "unit": "ns",
+            "range": "± 47.76616431740647",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 7384.2968854904175,
+            "unit": "ns",
+            "range": "± 16.16228098724445",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 73248.98660714286,
+            "unit": "ns",
+            "range": "± 246.96913507219986",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 78550.61118861607,
+            "unit": "ns",
+            "range": "± 304.2775884346531",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 71690.27514648438,
+            "unit": "ns",
+            "range": "± 490.6226158160958",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "52fb062cd4aa5e05f5ffebf9f986c2895458b289",
+          "message": "build: let the SDK pin roll forward within .NET 10 (#985)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-13T20:34:31Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/52fb062cd4aa5e05f5ffebf9f986c2895458b289"
+        },
+        "date": 1797195163638,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 85.32580751180649,
+            "unit": "ns",
+            "range": "± 0.8079524607826392",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 93.22494861483574,
+            "unit": "ns",
+            "range": "± 1.5329691973099917",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 794.5065822601318,
+            "unit": "ns",
+            "range": "± 3.8973098411163356",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 887.9123940467834,
+            "unit": "ns",
+            "range": "± 58.0360275468294",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8900.136085510254,
+            "unit": "ns",
+            "range": "± 484.36847070578193",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 8064.496831893921,
+            "unit": "ns",
+            "range": "± 191.0925501342644",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "52fb062cd4aa5e05f5ffebf9f986c2895458b289",
+          "message": "build: let the SDK pin roll forward within .NET 10 (#985)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-13T20:34:31Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/52fb062cd4aa5e05f5ffebf9f986c2895458b289"
+        },
+        "date": 1797195163638,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1228.0468790871757,
+            "unit": "ns",
+            "range": "± 1.6560400803086135",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 9305.23110707601,
+            "unit": "ns",
+            "range": "± 12.106426649537797",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 89510.71841866629,
+            "unit": "ns",
+            "range": "± 168.13942358195098",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "52fb062cd4aa5e05f5ffebf9f986c2895458b289",
+          "message": "build: let the SDK pin roll forward within .NET 10 (#985)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-13T20:34:31Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/52fb062cd4aa5e05f5ffebf9f986c2895458b289"
+        },
+        "date": 1797195163638,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 79.28290757536888,
+            "unit": "ns",
+            "range": "± 1.211059648228338",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 93.30434495210648,
+            "unit": "ns",
+            "range": "± 0.36586548060858876",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 792.133474946022,
+            "unit": "ns",
+            "range": "± 7.625528601861775",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 914.0764945745468,
+            "unit": "ns",
+            "range": "± 10.24250760000036",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7624.556883811951,
+            "unit": "ns",
+            "range": "± 143.6009420447695",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8989.851146697998,
+            "unit": "ns",
+            "range": "± 141.61140846529824",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "52fb062cd4aa5e05f5ffebf9f986c2895458b289",
+          "message": "build: let the SDK pin roll forward within .NET 10 (#985)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-13T20:34:31Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/52fb062cd4aa5e05f5ffebf9f986c2895458b289"
+        },
+        "date": 1797195163638,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 325844707.82,
+            "unit": "ns",
+            "range": "± 4915112.260872094",
+            "bytesAllocated": 2622744
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 271349210.23,
+            "unit": "ns",
+            "range": "± 3203646.246893724",
+            "bytesAllocated": 2363152
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 221940167.62,
+            "unit": "ns",
+            "range": "± 3856661.888045985",
+            "bytesAllocated": 1288968
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 328886966.84,
+            "unit": "ns",
+            "range": "± 3778872.465057875",
+            "bytesAllocated": 2656488
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 274350229.95,
+            "unit": "ns",
+            "range": "± 4204247.203649888",
+            "bytesAllocated": 2497824
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 220902961.23,
+            "unit": "ns",
+            "range": "± 1970176.4224086707",
+            "bytesAllocated": 1306544
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 420439906.68,
+            "unit": "ns",
+            "range": "± 5649535.0191117255",
+            "bytesAllocated": 4741272
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 363126429.4,
+            "unit": "ns",
+            "range": "± 3362517.9122579135",
+            "bytesAllocated": 4424000
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 313610120.9,
+            "unit": "ns",
+            "range": "± 4103617.2666518036",
+            "bytesAllocated": 3393544
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 285472844.06,
+            "unit": "ns",
+            "range": "± 2538839.142799657",
+            "bytesAllocated": 2222768
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 230092410.67,
+            "unit": "ns",
+            "range": "± 2946858.9349466544",
+            "bytesAllocated": 1861760
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 208440125.97,
+            "unit": "ns",
+            "range": "± 3299028.8172297576",
+            "bytesAllocated": 1414840
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 185796901.86,
+            "unit": "ns",
+            "range": "± 2051827.989659056",
+            "bytesAllocated": 960064
           }
         ]
       }
