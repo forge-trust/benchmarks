@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797701662193,
+  "lastUpdated": 1797712492599,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -140096,6 +140096,531 @@
             "unit": "ns",
             "range": "± 361.9650081799308",
             "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "bfb25680a9df906795beab785f10b50aa7d6d6d1",
+          "message": "test(evidence): cover Linux artifact parent replacement and cancellation (#779) (#1003)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-19T20:16:33Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/bfb25680a9df906795beab785f10b50aa7d6d6d1"
+        },
+        "date": 1797712492599,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 234463892.59,
+            "unit": "ns",
+            "range": "± 3878230.2804117305",
+            "bytesAllocated": 1876368
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 243535613.87,
+            "unit": "ns",
+            "range": "± 5543304.7240433525",
+            "bytesAllocated": 1963168
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "bfb25680a9df906795beab785f10b50aa7d6d6d1",
+          "message": "test(evidence): cover Linux artifact parent replacement and cancellation (#779) (#1003)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-19T20:16:33Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/bfb25680a9df906795beab785f10b50aa7d6d6d1"
+        },
+        "date": 1797712492599,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 846.6270725727081,
+            "unit": "ns",
+            "range": "± 3.922870921174847",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 938.6239976882935,
+            "unit": "ns",
+            "range": "± 5.5796956938419955",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 828.1596587896347,
+            "unit": "ns",
+            "range": "± 2.1853065608351736",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 7493.221376419067,
+            "unit": "ns",
+            "range": "± 37.16287973393017",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 8170.112082345145,
+            "unit": "ns",
+            "range": "± 62.607028180713634",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 7302.979843139648,
+            "unit": "ns",
+            "range": "± 37.657161448066404",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 72330.36138044085,
+            "unit": "ns",
+            "range": "± 179.3109027645382",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 79736.89750162761,
+            "unit": "ns",
+            "range": "± 98.55458973709763",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 72524.10130310059,
+            "unit": "ns",
+            "range": "± 195.77337890552138",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "bfb25680a9df906795beab785f10b50aa7d6d6d1",
+          "message": "test(evidence): cover Linux artifact parent replacement and cancellation (#779) (#1003)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-19T20:16:33Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/bfb25680a9df906795beab785f10b50aa7d6d6d1"
+        },
+        "date": 1797712492599,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 2.523604804649949,
+            "unit": "ns",
+            "range": "± 0.012822869448305827",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 848.9810107094901,
+            "unit": "ns",
+            "range": "± 1.8768057744593198",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 28.371520485196793,
+            "unit": "ns",
+            "range": "± 0.024361728121979828",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 7679.196006774902,
+            "unit": "ns",
+            "range": "± 68.68559463915528",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 280.66862058639526,
+            "unit": "ns",
+            "range": "± 0.12398104233471481",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 76649.38819885254,
+            "unit": "ns",
+            "range": "± 345.30730050170183",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "bfb25680a9df906795beab785f10b50aa7d6d6d1",
+          "message": "test(evidence): cover Linux artifact parent replacement and cancellation (#779) (#1003)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-19T20:16:33Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/bfb25680a9df906795beab785f10b50aa7d6d6d1"
+        },
+        "date": 1797712492599,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 90.66014960408211,
+            "unit": "ns",
+            "range": "± 1.9138745404800748",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 93.67000050842762,
+            "unit": "ns",
+            "range": "± 1.3085565830629544",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 827.3121287482126,
+            "unit": "ns",
+            "range": "± 4.6326225660893945",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 836.9397747516632,
+            "unit": "ns",
+            "range": "± 9.648480965502841",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8677.56378364563,
+            "unit": "ns",
+            "range": "± 76.01260007030771",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 8383.606676374164,
+            "unit": "ns",
+            "range": "± 78.77988388344362",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "bfb25680a9df906795beab785f10b50aa7d6d6d1",
+          "message": "test(evidence): cover Linux artifact parent replacement and cancellation (#779) (#1003)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-19T20:16:33Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/bfb25680a9df906795beab785f10b50aa7d6d6d1"
+        },
+        "date": 1797712492599,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 83.83233916759491,
+            "unit": "ns",
+            "range": "± 1.8183843732472418",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 98.26955817639828,
+            "unit": "ns",
+            "range": "± 1.8961549543256315",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 784.2009323835373,
+            "unit": "ns",
+            "range": "± 11.462768257497087",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 906.1605688333511,
+            "unit": "ns",
+            "range": "± 7.669858653644497",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7614.2261028289795,
+            "unit": "ns",
+            "range": "± 53.24420854994327",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8975.399978637695,
+            "unit": "ns",
+            "range": "± 90.29438465070116",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "bfb25680a9df906795beab785f10b50aa7d6d6d1",
+          "message": "test(evidence): cover Linux artifact parent replacement and cancellation (#779) (#1003)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-19T20:16:33Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/bfb25680a9df906795beab785f10b50aa7d6d6d1"
+        },
+        "date": 1797712492599,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1109.4883499145508,
+            "unit": "ns",
+            "range": "± 6.507069900878008",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 9804.537467956543,
+            "unit": "ns",
+            "range": "± 34.44314564830621",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 94512.26490129743,
+            "unit": "ns",
+            "range": "± 437.5820643367187",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "bfb25680a9df906795beab785f10b50aa7d6d6d1",
+          "message": "test(evidence): cover Linux artifact parent replacement and cancellation (#779) (#1003)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-19T20:16:33Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/bfb25680a9df906795beab785f10b50aa7d6d6d1"
+        },
+        "date": 1797712492599,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 329848837.63,
+            "unit": "ns",
+            "range": "± 4764506.691546177",
+            "bytesAllocated": 2643624
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 274077391.89,
+            "unit": "ns",
+            "range": "± 3425200.8818449653",
+            "bytesAllocated": 2362968
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 223078760.99,
+            "unit": "ns",
+            "range": "± 3421197.498235315",
+            "bytesAllocated": 1289152
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 332646022.07,
+            "unit": "ns",
+            "range": "± 5635069.209290328",
+            "bytesAllocated": 2648920
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 281530299.05,
+            "unit": "ns",
+            "range": "± 3169006.5841170857",
+            "bytesAllocated": 2368712
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 227765184.96,
+            "unit": "ns",
+            "range": "± 3607222.8919507815",
+            "bytesAllocated": 1311600
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 431791440.57,
+            "unit": "ns",
+            "range": "± 6370934.970466586",
+            "bytesAllocated": 4717872
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 372024790.03,
+            "unit": "ns",
+            "range": "± 4100986.2106090533",
+            "bytesAllocated": 4429976
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 323442083.75,
+            "unit": "ns",
+            "range": "± 3622549.6512831524",
+            "bytesAllocated": 3390448
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 294804571.43,
+            "unit": "ns",
+            "range": "± 6049151.052617397",
+            "bytesAllocated": 2222056
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 237550446.24,
+            "unit": "ns",
+            "range": "± 2731400.9815422157",
+            "bytesAllocated": 1863952
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 214243798.84,
+            "unit": "ns",
+            "range": "± 4170969.7087583127",
+            "bytesAllocated": 1430376
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 185761880.17,
+            "unit": "ns",
+            "range": "± 3191326.4306956423",
+            "bytesAllocated": 942408
           }
         ]
       }
