@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797788936531,
+  "lastUpdated": 1797790151012,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -142196,6 +142196,531 @@
             "unit": "ns",
             "range": "± 1455233.0754445703",
             "bytesAllocated": 873712
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1c4b9aaea43f2ee29d6b656e67ae706c366a6e41",
+          "message": "perf(ci): speed up the C# path policy gate (#990)",
+          "timestamp": "2026-12-20T17:51:20Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1c4b9aaea43f2ee29d6b656e67ae706c366a6e41"
+        },
+        "date": 1797790151012,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 212085396.01,
+            "unit": "ns",
+            "range": "± 7115395.51545111",
+            "bytesAllocated": 1860912
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 218857564.56,
+            "unit": "ns",
+            "range": "± 8274299.539496061",
+            "bytesAllocated": 1975760
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1c4b9aaea43f2ee29d6b656e67ae706c366a6e41",
+          "message": "perf(ci): speed up the C# path policy gate (#990)",
+          "timestamp": "2026-12-20T17:51:20Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1c4b9aaea43f2ee29d6b656e67ae706c366a6e41"
+        },
+        "date": 1797790151012,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 1.6738408894411154,
+            "unit": "ns",
+            "range": "± 0.022733175675819468",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 617.5761365890503,
+            "unit": "ns",
+            "range": "± 10.394776529327672",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 28.78387325257063,
+            "unit": "ns",
+            "range": "± 0.5231580206643549",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 5575.266489028931,
+            "unit": "ns",
+            "range": "± 86.86064784502703",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 288.1183286309242,
+            "unit": "ns",
+            "range": "± 1.9482438299946294",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 52857.92868041992,
+            "unit": "ns",
+            "range": "± 683.30239503487",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1c4b9aaea43f2ee29d6b656e67ae706c366a6e41",
+          "message": "perf(ci): speed up the C# path policy gate (#990)",
+          "timestamp": "2026-12-20T17:51:20Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1c4b9aaea43f2ee29d6b656e67ae706c366a6e41"
+        },
+        "date": 1797790151012,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 622.6894003152847,
+            "unit": "ns",
+            "range": "± 11.02180082028199",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 697.8436365127563,
+            "unit": "ns",
+            "range": "± 8.812193884908492",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 567.172700881958,
+            "unit": "ns",
+            "range": "± 6.340971062910227",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 5366.150353431702,
+            "unit": "ns",
+            "range": "± 36.793226502594635",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 6476.74165725708,
+            "unit": "ns",
+            "range": "± 61.0353926765093",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 5761.099727630615,
+            "unit": "ns",
+            "range": "± 51.29747343404131",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 52139.215644836426,
+            "unit": "ns",
+            "range": "± 646.1055255978396",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 59965.37171936035,
+            "unit": "ns",
+            "range": "± 1501.9458340081794",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 51794.19181605748,
+            "unit": "ns",
+            "range": "± 554.8074227462724",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1c4b9aaea43f2ee29d6b656e67ae706c366a6e41",
+          "message": "perf(ci): speed up the C# path policy gate (#990)",
+          "timestamp": "2026-12-20T17:51:20Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1c4b9aaea43f2ee29d6b656e67ae706c366a6e41"
+        },
+        "date": 1797790151012,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 69.9821354597807,
+            "unit": "ns",
+            "range": "± 0.9418460707176214",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 74.34922029078007,
+            "unit": "ns",
+            "range": "± 0.715846010190265",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 669.3113524913788,
+            "unit": "ns",
+            "range": "± 8.289321636833618",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 661.0276035070419,
+            "unit": "ns",
+            "range": "± 6.283291612151955",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 6590.410599708557,
+            "unit": "ns",
+            "range": "± 132.4401401852221",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 6764.5580978393555,
+            "unit": "ns",
+            "range": "± 80.29842448478041",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1c4b9aaea43f2ee29d6b656e67ae706c366a6e41",
+          "message": "perf(ci): speed up the C# path policy gate (#990)",
+          "timestamp": "2026-12-20T17:51:20Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1c4b9aaea43f2ee29d6b656e67ae706c366a6e41"
+        },
+        "date": 1797790151012,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 317707879.72,
+            "unit": "ns",
+            "range": "± 10278438.569449494",
+            "bytesAllocated": 2643928
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 264007760.96,
+            "unit": "ns",
+            "range": "± 8395659.900157848",
+            "bytesAllocated": 2361232
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 210886283.67,
+            "unit": "ns",
+            "range": "± 6347168.42271261",
+            "bytesAllocated": 1288096
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 319243796.32,
+            "unit": "ns",
+            "range": "± 13958688.009855783",
+            "bytesAllocated": 2644424
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 267098524.22,
+            "unit": "ns",
+            "range": "± 7596305.513422769",
+            "bytesAllocated": 2356984
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 206210895.79,
+            "unit": "ns",
+            "range": "± 8426852.513370221",
+            "bytesAllocated": 1312264
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 423630871.32,
+            "unit": "ns",
+            "range": "± 14323922.046475155",
+            "bytesAllocated": 4715816
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 350311400.11,
+            "unit": "ns",
+            "range": "± 10657153.636843866",
+            "bytesAllocated": 4443392
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 305191430.04,
+            "unit": "ns",
+            "range": "± 8031455.63788462",
+            "bytesAllocated": 3374976
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 255139612.8,
+            "unit": "ns",
+            "range": "± 8346581.852008054",
+            "bytesAllocated": 2211504
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 208414727.46,
+            "unit": "ns",
+            "range": "± 6241974.679498535",
+            "bytesAllocated": 1873456
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 195809269.68,
+            "unit": "ns",
+            "range": "± 5535196.088087649",
+            "bytesAllocated": 1429616
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 171999921.3,
+            "unit": "ns",
+            "range": "± 4083915.02677788",
+            "bytesAllocated": 861568
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1c4b9aaea43f2ee29d6b656e67ae706c366a6e41",
+          "message": "perf(ci): speed up the C# path policy gate (#990)",
+          "timestamp": "2026-12-20T17:51:20Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1c4b9aaea43f2ee29d6b656e67ae706c366a6e41"
+        },
+        "date": 1797790151012,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 71.87232457101345,
+            "unit": "ns",
+            "range": "± 1.281343149909827",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 79.98357070982456,
+            "unit": "ns",
+            "range": "± 1.2592221201824927",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 684.8610816001892,
+            "unit": "ns",
+            "range": "± 14.261370446005637",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 735.6110019683838,
+            "unit": "ns",
+            "range": "± 17.298024522582097",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 6247.605523109436,
+            "unit": "ns",
+            "range": "± 142.598454825861",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 6957.772284371512,
+            "unit": "ns",
+            "range": "± 85.28884857911324",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1c4b9aaea43f2ee29d6b656e67ae706c366a6e41",
+          "message": "perf(ci): speed up the C# path policy gate (#990)",
+          "timestamp": "2026-12-20T17:51:20Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1c4b9aaea43f2ee29d6b656e67ae706c366a6e41"
+        },
+        "date": 1797790151012,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 786.1896860599518,
+            "unit": "ns",
+            "range": "± 8.720144319948169",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 6922.260071754456,
+            "unit": "ns",
+            "range": "± 168.1455826124477",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 70717.43060302734,
+            "unit": "ns",
+            "range": "± 999.9466771690081",
+            "bytesAllocated": 232376
           }
         ]
       }
