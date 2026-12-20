@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797747372567,
+  "lastUpdated": 1797788936531,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -141671,6 +141671,531 @@
             "unit": "ns",
             "range": "± 417.25048989517626",
             "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f49a3d8e0a99f0a6dabf255279e6dab32c71dc8b",
+          "message": "feat(docs): embed animated LikeC4 diagrams in AppSurface Docs (#986) (#988)",
+          "timestamp": "2026-12-20T17:32:28Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f49a3d8e0a99f0a6dabf255279e6dab32c71dc8b"
+        },
+        "date": 1797788936531,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 642.0520763397217,
+            "unit": "ns",
+            "range": "± 1.4642334843802605",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 733.3590465784073,
+            "unit": "ns",
+            "range": "± 4.7640200130377535",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 656.8595917224884,
+            "unit": "ns",
+            "range": "± 10.331143211889097",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 5851.880291938782,
+            "unit": "ns",
+            "range": "± 36.13615775181973",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 6267.093764305115,
+            "unit": "ns",
+            "range": "± 59.5777509100055",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 5598.981788635254,
+            "unit": "ns",
+            "range": "± 43.13866749695267",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 55514.90244293213,
+            "unit": "ns",
+            "range": "± 297.3445186138491",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 62162.68827819824,
+            "unit": "ns",
+            "range": "± 528.1983789169",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 55540.16054534912,
+            "unit": "ns",
+            "range": "± 319.63907407726987",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f49a3d8e0a99f0a6dabf255279e6dab32c71dc8b",
+          "message": "feat(docs): embed animated LikeC4 diagrams in AppSurface Docs (#986) (#988)",
+          "timestamp": "2026-12-20T17:32:28Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f49a3d8e0a99f0a6dabf255279e6dab32c71dc8b"
+        },
+        "date": 1797788936531,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 189071254.27,
+            "unit": "ns",
+            "range": "± 2397131.306920845",
+            "bytesAllocated": 1878224
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 197864948.14,
+            "unit": "ns",
+            "range": "± 2282881.483327139",
+            "bytesAllocated": 2061888
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f49a3d8e0a99f0a6dabf255279e6dab32c71dc8b",
+          "message": "feat(docs): embed animated LikeC4 diagrams in AppSurface Docs (#986) (#988)",
+          "timestamp": "2026-12-20T17:32:28Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f49a3d8e0a99f0a6dabf255279e6dab32c71dc8b"
+        },
+        "date": 1797788936531,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.340409455820918,
+            "unit": "ns",
+            "range": "± 0.006395588404536837",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 669.9865146875381,
+            "unit": "ns",
+            "range": "± 8.224067558212045",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 35.227448515594006,
+            "unit": "ns",
+            "range": "± 0.05141392731686888",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 5690.083690643311,
+            "unit": "ns",
+            "range": "± 36.200878307539256",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 280.5498150587082,
+            "unit": "ns",
+            "range": "± 0.2788129571843756",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 55908.133697509766,
+            "unit": "ns",
+            "range": "± 410.82767948592516",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f49a3d8e0a99f0a6dabf255279e6dab32c71dc8b",
+          "message": "feat(docs): embed animated LikeC4 diagrams in AppSurface Docs (#986) (#988)",
+          "timestamp": "2026-12-20T17:32:28Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f49a3d8e0a99f0a6dabf255279e6dab32c71dc8b"
+        },
+        "date": 1797788936531,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 78.25678899884224,
+            "unit": "ns",
+            "range": "± 0.6426422933143711",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 86.7066947562354,
+            "unit": "ns",
+            "range": "± 0.30174666918569426",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 770.4256031513214,
+            "unit": "ns",
+            "range": "± 14.132552163746832",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 731.7728183269501,
+            "unit": "ns",
+            "range": "± 5.158946460005891",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7514.913903236389,
+            "unit": "ns",
+            "range": "± 53.47202032594851",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 6970.647459030151,
+            "unit": "ns",
+            "range": "± 80.12222161596942",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f49a3d8e0a99f0a6dabf255279e6dab32c71dc8b",
+          "message": "feat(docs): embed animated LikeC4 diagrams in AppSurface Docs (#986) (#988)",
+          "timestamp": "2026-12-20T17:32:28Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f49a3d8e0a99f0a6dabf255279e6dab32c71dc8b"
+        },
+        "date": 1797788936531,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 63.01259395905903,
+            "unit": "ns",
+            "range": "± 0.1627512331402242",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 86.95359419286251,
+            "unit": "ns",
+            "range": "± 0.8042722483012943",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 682.6404545647757,
+            "unit": "ns",
+            "range": "± 6.110931621179033",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 728.6956387758255,
+            "unit": "ns",
+            "range": "± 3.610052308812815",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 6550.735409736633,
+            "unit": "ns",
+            "range": "± 31.793769013987408",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8121.607503890991,
+            "unit": "ns",
+            "range": "± 92.64232942727251",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f49a3d8e0a99f0a6dabf255279e6dab32c71dc8b",
+          "message": "feat(docs): embed animated LikeC4 diagrams in AppSurface Docs (#986) (#988)",
+          "timestamp": "2026-12-20T17:32:28Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f49a3d8e0a99f0a6dabf255279e6dab32c71dc8b"
+        },
+        "date": 1797788936531,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 896.8722505569458,
+            "unit": "ns",
+            "range": "± 3.922499123450746",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 7987.489097595215,
+            "unit": "ns",
+            "range": "± 52.159385123000824",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 75437.21795654297,
+            "unit": "ns",
+            "range": "± 1622.493920018143",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f49a3d8e0a99f0a6dabf255279e6dab32c71dc8b",
+          "message": "feat(docs): embed animated LikeC4 diagrams in AppSurface Docs (#986) (#988)",
+          "timestamp": "2026-12-20T17:32:28Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/f49a3d8e0a99f0a6dabf255279e6dab32c71dc8b"
+        },
+        "date": 1797788936531,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 274964345.51,
+            "unit": "ns",
+            "range": "± 3768246.8447519704",
+            "bytesAllocated": 2622248
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 229230413.35,
+            "unit": "ns",
+            "range": "± 4131562.4184275228",
+            "bytesAllocated": 2346832
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 186140511.36,
+            "unit": "ns",
+            "range": "± 2388755.4630226754",
+            "bytesAllocated": 1362248
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 274343561,
+            "unit": "ns",
+            "range": "± 4052970.0445142696",
+            "bytesAllocated": 2648376
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 231205647.91,
+            "unit": "ns",
+            "range": "± 3480877.174372483",
+            "bytesAllocated": 2373584
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 185707077.91,
+            "unit": "ns",
+            "range": "± 1869176.198782504",
+            "bytesAllocated": 1305952
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 363865201.39,
+            "unit": "ns",
+            "range": "± 3457690.3594346023",
+            "bytesAllocated": 4728616
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 313441905.48,
+            "unit": "ns",
+            "range": "± 3850147.974905523",
+            "bytesAllocated": 4430312
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 275897018.26,
+            "unit": "ns",
+            "range": "± 4150171.9765312485",
+            "bytesAllocated": 3387872
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 240211690.51,
+            "unit": "ns",
+            "range": "± 3580108.9645203087",
+            "bytesAllocated": 2194080
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 189863581.91,
+            "unit": "ns",
+            "range": "± 1926282.6829572525",
+            "bytesAllocated": 1862712
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 172581587.85,
+            "unit": "ns",
+            "range": "± 1576932.2017298376",
+            "bytesAllocated": 1413120
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 151753634.58,
+            "unit": "ns",
+            "range": "± 1455233.0754445703",
+            "bytesAllocated": 873712
           }
         ]
       }
