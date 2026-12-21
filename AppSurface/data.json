@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797790151012,
+  "lastUpdated": 1797829189995,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -142720,6 +142720,531 @@
             "value": 70717.43060302734,
             "unit": "ns",
             "range": "± 999.9466771690081",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c7faf5451d293570713c2cbdb3bac7b41f109540",
+          "message": "fix(tests): use CompilerScratch in the LikeC4 path policy test (#1012)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-21T04:39:56Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c7faf5451d293570713c2cbdb3bac7b41f109540"
+        },
+        "date": 1797829189995,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 260918479.61,
+            "unit": "ns",
+            "range": "± 3277961.354573693",
+            "bytesAllocated": 1888728
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 274082836.74,
+            "unit": "ns",
+            "range": "± 5834009.555348766",
+            "bytesAllocated": 1964344
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c7faf5451d293570713c2cbdb3bac7b41f109540",
+          "message": "fix(tests): use CompilerScratch in the LikeC4 path policy test (#1012)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-21T04:39:56Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c7faf5451d293570713c2cbdb3bac7b41f109540"
+        },
+        "date": 1797829189995,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 910.6726648807526,
+            "unit": "ns",
+            "range": "± 4.257692784286333",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1042.5474848747253,
+            "unit": "ns",
+            "range": "± 3.775303967393441",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 915.4539898633957,
+            "unit": "ns",
+            "range": "± 2.1781154027092615",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 8138.6021401541575,
+            "unit": "ns",
+            "range": "± 23.828648195016587",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 9090.724786758423,
+            "unit": "ns",
+            "range": "± 55.29064775381892",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 7891.1988887786865,
+            "unit": "ns",
+            "range": "± 43.06815706627578",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 80202.37731933594,
+            "unit": "ns",
+            "range": "± 217.92496854541218",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 90719.78840637207,
+            "unit": "ns",
+            "range": "± 667.7668875465098",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 78188.64828491211,
+            "unit": "ns",
+            "range": "± 371.3650332389874",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c7faf5451d293570713c2cbdb3bac7b41f109540",
+          "message": "fix(tests): use CompilerScratch in the LikeC4 path policy test (#1012)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-21T04:39:56Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c7faf5451d293570713c2cbdb3bac7b41f109540"
+        },
+        "date": 1797829189995,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 4.125952419824898,
+            "unit": "ns",
+            "range": "± 0.02012650630696553",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 944.3000937700272,
+            "unit": "ns",
+            "range": "± 9.025399387759341",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 34.315186619758606,
+            "unit": "ns",
+            "range": "± 0.07557292247601133",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 7966.102492196219,
+            "unit": "ns",
+            "range": "± 24.452098422061816",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 365.56820464134216,
+            "unit": "ns",
+            "range": "± 1.0492627286548264",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 80948.06118774414,
+            "unit": "ns",
+            "range": "± 570.189465136011",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c7faf5451d293570713c2cbdb3bac7b41f109540",
+          "message": "fix(tests): use CompilerScratch in the LikeC4 path policy test (#1012)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-21T04:39:56Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c7faf5451d293570713c2cbdb3bac7b41f109540"
+        },
+        "date": 1797829189995,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 107.8771493434906,
+            "unit": "ns",
+            "range": "± 0.7581721112241263",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 130.04070457816124,
+            "unit": "ns",
+            "range": "± 0.8044272611525654",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1086.5453906059265,
+            "unit": "ns",
+            "range": "± 5.170978588618747",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1165.7235865592957,
+            "unit": "ns",
+            "range": "± 12.052112602735715",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 10895.306873321533,
+            "unit": "ns",
+            "range": "± 66.4501502792542",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 11450.414966583252,
+            "unit": "ns",
+            "range": "± 76.98813410552874",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c7faf5451d293570713c2cbdb3bac7b41f109540",
+          "message": "fix(tests): use CompilerScratch in the LikeC4 path policy test (#1012)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-21T04:39:56Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c7faf5451d293570713c2cbdb3bac7b41f109540"
+        },
+        "date": 1797829189995,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 107.94962738241468,
+            "unit": "ns",
+            "range": "± 0.3302789196997103",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 127.60490080714226,
+            "unit": "ns",
+            "range": "± 1.3101683625179386",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 981.6821935176849,
+            "unit": "ns",
+            "range": "± 5.5124661234597445",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1155.4998569488525,
+            "unit": "ns",
+            "range": "± 5.737968399433739",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 10403.560368129185,
+            "unit": "ns",
+            "range": "± 32.907787973873404",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 12577.40683555603,
+            "unit": "ns",
+            "range": "± 68.92968118357935",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c7faf5451d293570713c2cbdb3bac7b41f109540",
+          "message": "fix(tests): use CompilerScratch in the LikeC4 path policy test (#1012)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-21T04:39:56Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c7faf5451d293570713c2cbdb3bac7b41f109540"
+        },
+        "date": 1797829189995,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 373410773.12,
+            "unit": "ns",
+            "range": "± 6215517.538381791",
+            "bytesAllocated": 2644536
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 312143238.72,
+            "unit": "ns",
+            "range": "± 4133910.5622640173",
+            "bytesAllocated": 2440696
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 256948485.35,
+            "unit": "ns",
+            "range": "± 5078424.614566083",
+            "bytesAllocated": 1313536
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 375415732.19,
+            "unit": "ns",
+            "range": "± 5310490.00101274",
+            "bytesAllocated": 2631952
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 311669012.62,
+            "unit": "ns",
+            "range": "± 7136069.827716003",
+            "bytesAllocated": 2372856
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 256000612.37,
+            "unit": "ns",
+            "range": "± 3156486.2777649737",
+            "bytesAllocated": 1312624
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 489762745.06,
+            "unit": "ns",
+            "range": "± 5497299.813036524",
+            "bytesAllocated": 4760000
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 427464726.63,
+            "unit": "ns",
+            "range": "± 7248074.532548221",
+            "bytesAllocated": 4426120
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 374337748.3,
+            "unit": "ns",
+            "range": "± 4615747.659239606",
+            "bytesAllocated": 3374872
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 325027662.34,
+            "unit": "ns",
+            "range": "± 4811905.57292899",
+            "bytesAllocated": 2195432
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 262093779.22,
+            "unit": "ns",
+            "range": "± 5905922.854362889",
+            "bytesAllocated": 1846032
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 238380764.42,
+            "unit": "ns",
+            "range": "± 3423972.167536687",
+            "bytesAllocated": 1430176
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 207690133.72,
+            "unit": "ns",
+            "range": "± 2204008.420089133",
+            "bytesAllocated": 867544
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c7faf5451d293570713c2cbdb3bac7b41f109540",
+          "message": "fix(tests): use CompilerScratch in the LikeC4 path policy test (#1012)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-21T04:39:56Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c7faf5451d293570713c2cbdb3bac7b41f109540"
+        },
+        "date": 1797829189995,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1279.9489394596644,
+            "unit": "ns",
+            "range": "± 3.365126621252548",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 11065.445920944214,
+            "unit": "ns",
+            "range": "± 19.60779578296613",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 106451.48776245117,
+            "unit": "ns",
+            "range": "± 643.0693543592141",
             "bytesAllocated": 232376
           }
         ]
