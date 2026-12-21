@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797845021514,
+  "lastUpdated": 1797893668229,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -143771,6 +143771,531 @@
             "unit": "ns",
             "range": "± 6994667.213668212",
             "bytesAllocated": 960016
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d87fbbd316e4dcfe3e6a6b25047882d1d26d6b55",
+          "message": "feat(export): generate link preview images when exporting a site (#999) (#1006)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-21T22:34:27Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d87fbbd316e4dcfe3e6a6b25047882d1d26d6b55"
+        },
+        "date": 1797893668229,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 267638671.2,
+            "unit": "ns",
+            "range": "± 3472845.8285236764",
+            "bytesAllocated": 1871624
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 279041029.45,
+            "unit": "ns",
+            "range": "± 4716525.059904456",
+            "bytesAllocated": 1965048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d87fbbd316e4dcfe3e6a6b25047882d1d26d6b55",
+          "message": "feat(export): generate link preview images when exporting a site (#999) (#1006)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-21T22:34:27Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d87fbbd316e4dcfe3e6a6b25047882d1d26d6b55"
+        },
+        "date": 1797893668229,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 952.6474197932652,
+            "unit": "ns",
+            "range": "± 2.5408640655719736",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1056.5600403376989,
+            "unit": "ns",
+            "range": "± 2.703501993293129",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 926.8985565730503,
+            "unit": "ns",
+            "range": "± 3.816752796531984",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 8406.456539154053,
+            "unit": "ns",
+            "range": "± 48.41108822884466",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 9017.417253766742,
+            "unit": "ns",
+            "range": "± 35.86772132573943",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 7951.246198654175,
+            "unit": "ns",
+            "range": "± 41.310985159818095",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 82939.84523228237,
+            "unit": "ns",
+            "range": "± 119.26383681954427",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 89856.92300851004,
+            "unit": "ns",
+            "range": "± 142.49613928616952",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 77184.5414428711,
+            "unit": "ns",
+            "range": "± 269.17680002884435",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d87fbbd316e4dcfe3e6a6b25047882d1d26d6b55",
+          "message": "feat(export): generate link preview images when exporting a site (#999) (#1006)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-21T22:34:27Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d87fbbd316e4dcfe3e6a6b25047882d1d26d6b55"
+        },
+        "date": 1797893668229,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 4.196005110628903,
+            "unit": "ns",
+            "range": "± 0.006576837739501021",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 964.138932466507,
+            "unit": "ns",
+            "range": "± 3.998704808290479",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 34.94194033316204,
+            "unit": "ns",
+            "range": "± 0.18927087240148113",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 7936.689136505127,
+            "unit": "ns",
+            "range": "± 46.64679025880821",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 371.2976018360683,
+            "unit": "ns",
+            "range": "± 0.466960393762774",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 82035.51981026786,
+            "unit": "ns",
+            "range": "± 104.15464711750705",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d87fbbd316e4dcfe3e6a6b25047882d1d26d6b55",
+          "message": "feat(export): generate link preview images when exporting a site (#999) (#1006)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-21T22:34:27Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d87fbbd316e4dcfe3e6a6b25047882d1d26d6b55"
+        },
+        "date": 1797893668229,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 122.7935833632946,
+            "unit": "ns",
+            "range": "± 0.5181797515051438",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 132.14521420001984,
+            "unit": "ns",
+            "range": "± 0.6774111972659875",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1007.5879678726196,
+            "unit": "ns",
+            "range": "± 5.5703602355827755",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1193.1044886452812,
+            "unit": "ns",
+            "range": "± 7.734435272287645",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 11061.858388900757,
+            "unit": "ns",
+            "range": "± 85.90567412925593",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10192.063041687012,
+            "unit": "ns",
+            "range": "± 72.93832132517713",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d87fbbd316e4dcfe3e6a6b25047882d1d26d6b55",
+          "message": "feat(export): generate link preview images when exporting a site (#999) (#1006)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-21T22:34:27Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d87fbbd316e4dcfe3e6a6b25047882d1d26d6b55"
+        },
+        "date": 1797893668229,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 380190524.67,
+            "unit": "ns",
+            "range": "± 6109063.56161571",
+            "bytesAllocated": 2645512
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 317814442.8,
+            "unit": "ns",
+            "range": "± 5997407.723925113",
+            "bytesAllocated": 2461296
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 261078217.62,
+            "unit": "ns",
+            "range": "± 6606896.249689884",
+            "bytesAllocated": 1288936
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 380673562.56,
+            "unit": "ns",
+            "range": "± 5596341.021595872",
+            "bytesAllocated": 2644392
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 320551839.7,
+            "unit": "ns",
+            "range": "± 5011293.059414846",
+            "bytesAllocated": 2458024
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 262980643.87,
+            "unit": "ns",
+            "range": "± 3942762.777886422",
+            "bytesAllocated": 1312264
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 511142960.74,
+            "unit": "ns",
+            "range": "± 8423295.309859408",
+            "bytesAllocated": 4713136
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 438322667.97,
+            "unit": "ns",
+            "range": "± 7375074.966091495",
+            "bytesAllocated": 4444896
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 381886576.17,
+            "unit": "ns",
+            "range": "± 5300424.327255888",
+            "bytesAllocated": 3373536
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 332816388.83,
+            "unit": "ns",
+            "range": "± 4610524.662204048",
+            "bytesAllocated": 2214368
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 267910561.06,
+            "unit": "ns",
+            "range": "± 4228935.519059203",
+            "bytesAllocated": 1876024
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 245210397.09,
+            "unit": "ns",
+            "range": "± 7728387.159735169",
+            "bytesAllocated": 1428520
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 213375293.83,
+            "unit": "ns",
+            "range": "± 3645037.967877066",
+            "bytesAllocated": 942264
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d87fbbd316e4dcfe3e6a6b25047882d1d26d6b55",
+          "message": "feat(export): generate link preview images when exporting a site (#999) (#1006)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-21T22:34:27Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d87fbbd316e4dcfe3e6a6b25047882d1d26d6b55"
+        },
+        "date": 1797893668229,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 96.11466556787491,
+            "unit": "ns",
+            "range": "± 0.445337311072264",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 131.1367578804493,
+            "unit": "ns",
+            "range": "± 0.9243109950427321",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 900.6206805706024,
+            "unit": "ns",
+            "range": "± 6.534169624524387",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1168.9953351702009,
+            "unit": "ns",
+            "range": "± 8.857708409878168",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 10437.494007110596,
+            "unit": "ns",
+            "range": "± 75.57989295917334",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 12662.309219360352,
+            "unit": "ns",
+            "range": "± 102.9276743517759",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d87fbbd316e4dcfe3e6a6b25047882d1d26d6b55",
+          "message": "feat(export): generate link preview images when exporting a site (#999) (#1006)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-21T22:34:27Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d87fbbd316e4dcfe3e6a6b25047882d1d26d6b55"
+        },
+        "date": 1797893668229,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1297.6777801513672,
+            "unit": "ns",
+            "range": "± 8.229739633299683",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 11252.067956924438,
+            "unit": "ns",
+            "range": "± 60.545068508006764",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 107299.45538330078,
+            "unit": "ns",
+            "range": "± 268.0802678847683",
+            "bytesAllocated": 232376
           }
         ]
       }
