@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797893789085,
+  "lastUpdated": 1797921799278,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -144821,6 +144821,531 @@
             "unit": "ns",
             "range": "± 3887755.874735378",
             "bytesAllocated": 858000
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "7e2d042568653db17b68f9eba18af36d2b628e94",
+          "message": "feat(cli): run test projects as parallel test hosts and select test groups in evidence (#1001)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-22T06:24:37Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/7e2d042568653db17b68f9eba18af36d2b628e94"
+        },
+        "date": 1797921799278,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 238558845.36,
+            "unit": "ns",
+            "range": "± 5530752.607481698",
+            "bytesAllocated": 1862304
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 248023670.72,
+            "unit": "ns",
+            "range": "± 2103449.489865232",
+            "bytesAllocated": 1976448
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "7e2d042568653db17b68f9eba18af36d2b628e94",
+          "message": "feat(cli): run test projects as parallel test hosts and select test groups in evidence (#1001)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-22T06:24:37Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/7e2d042568653db17b68f9eba18af36d2b628e94"
+        },
+        "date": 1797921799278,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 849.1057548522949,
+            "unit": "ns",
+            "range": "± 25.98156775868706",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 926.2690337044852,
+            "unit": "ns",
+            "range": "± 6.858691446047251",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 865.5887836728778,
+            "unit": "ns",
+            "range": "± 8.469866995377096",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 7953.31247820173,
+            "unit": "ns",
+            "range": "± 85.6115045534258",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 8257.259475708008,
+            "unit": "ns",
+            "range": "± 63.713605689795116",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 7316.420666285923,
+            "unit": "ns",
+            "range": "± 47.98390429469441",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 73631.14530944824,
+            "unit": "ns",
+            "range": "± 683.3851622624394",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 80406.30476379395,
+            "unit": "ns",
+            "range": "± 644.5593317922908",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 79455.78609793527,
+            "unit": "ns",
+            "range": "± 958.5742947662279",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "7e2d042568653db17b68f9eba18af36d2b628e94",
+          "message": "feat(cli): run test projects as parallel test hosts and select test groups in evidence (#1001)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-22T06:24:37Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/7e2d042568653db17b68f9eba18af36d2b628e94"
+        },
+        "date": 1797921799278,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 2.518353959279401,
+            "unit": "ns",
+            "range": "± 0.013859895939489622",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 840.341259598732,
+            "unit": "ns",
+            "range": "± 9.413202657491441",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 28.075814596244268,
+            "unit": "ns",
+            "range": "± 0.1299675344136518",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 7589.30904006958,
+            "unit": "ns",
+            "range": "± 52.88063643856384",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 280.8624140024185,
+            "unit": "ns",
+            "range": "± 0.23918689350532113",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 74726.03678894043,
+            "unit": "ns",
+            "range": "± 702.8534362028197",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "7e2d042568653db17b68f9eba18af36d2b628e94",
+          "message": "feat(cli): run test projects as parallel test hosts and select test groups in evidence (#1001)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-22T06:24:37Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/7e2d042568653db17b68f9eba18af36d2b628e94"
+        },
+        "date": 1797921799278,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 88.13129915509906,
+            "unit": "ns",
+            "range": "± 2.1516630461284016",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 96.04100240767002,
+            "unit": "ns",
+            "range": "± 2.2520949594930983",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 856.1120914731707,
+            "unit": "ns",
+            "range": "± 19.326366135358736",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 846.8849750757217,
+            "unit": "ns",
+            "range": "± 14.251147529151284",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8642.401487077985,
+            "unit": "ns",
+            "range": "± 33.97941332167669",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 8573.19672203064,
+            "unit": "ns",
+            "range": "± 209.7881937326515",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "7e2d042568653db17b68f9eba18af36d2b628e94",
+          "message": "feat(cli): run test projects as parallel test hosts and select test groups in evidence (#1001)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-22T06:24:37Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/7e2d042568653db17b68f9eba18af36d2b628e94"
+        },
+        "date": 1797921799278,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 82.09700714051723,
+            "unit": "ns",
+            "range": "± 1.5452048779064351",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 108.36170180141926,
+            "unit": "ns",
+            "range": "± 1.2113300744389524",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 780.1495888233185,
+            "unit": "ns",
+            "range": "± 7.710214303019611",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 939.9998531341553,
+            "unit": "ns",
+            "range": "± 14.646698121988678",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7478.35929107666,
+            "unit": "ns",
+            "range": "± 99.4177635977021",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 9354.972177505493,
+            "unit": "ns",
+            "range": "± 131.57355323247754",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "7e2d042568653db17b68f9eba18af36d2b628e94",
+          "message": "feat(cli): run test projects as parallel test hosts and select test groups in evidence (#1001)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-22T06:24:37Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/7e2d042568653db17b68f9eba18af36d2b628e94"
+        },
+        "date": 1797921799278,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1150.7335906028748,
+            "unit": "ns",
+            "range": "± 10.36744876095004",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 9911.628633499146,
+            "unit": "ns",
+            "range": "± 36.4195664869405",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 94925.38984680176,
+            "unit": "ns",
+            "range": "± 548.8075287218422",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "7e2d042568653db17b68f9eba18af36d2b628e94",
+          "message": "feat(cli): run test projects as parallel test hosts and select test groups in evidence (#1001)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-22T06:24:37Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/7e2d042568653db17b68f9eba18af36d2b628e94"
+        },
+        "date": 1797921799278,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.402",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 338939795.49,
+            "unit": "ns",
+            "range": "± 6263739.822216496",
+            "bytesAllocated": 2643656
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 283160742.73,
+            "unit": "ns",
+            "range": "± 6984404.445597448",
+            "bytesAllocated": 2363704
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 229754913.43,
+            "unit": "ns",
+            "range": "± 6817183.210092233",
+            "bytesAllocated": 1286864
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 339348329.31,
+            "unit": "ns",
+            "range": "± 6714947.094598068",
+            "bytesAllocated": 2650776
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 289222034.05,
+            "unit": "ns",
+            "range": "± 4774323.468916502",
+            "bytesAllocated": 2473776
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 233483114.54,
+            "unit": "ns",
+            "range": "± 3910282.6686612256",
+            "bytesAllocated": 1311680
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 435161735.66,
+            "unit": "ns",
+            "range": "± 11130245.70596931",
+            "bytesAllocated": 4719584
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 383583518.89,
+            "unit": "ns",
+            "range": "± 8882593.575053137",
+            "bytesAllocated": 4452192
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 339536154.52,
+            "unit": "ns",
+            "range": "± 10363243.144257545",
+            "bytesAllocated": 3377984
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 307102359.88,
+            "unit": "ns",
+            "range": "± 5920384.587727158",
+            "bytesAllocated": 2220016
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 243018992.27,
+            "unit": "ns",
+            "range": "± 5362570.973182579",
+            "bytesAllocated": 1863056
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 220129969.51,
+            "unit": "ns",
+            "range": "± 5542929.275938326",
+            "bytesAllocated": 1427576
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 190956665.69,
+            "unit": "ns",
+            "range": "± 5278952.779133392",
+            "bytesAllocated": 861712
           }
         ]
       }
