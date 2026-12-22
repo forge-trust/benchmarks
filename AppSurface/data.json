@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797921799278,
+  "lastUpdated": 1797949666492,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -145346,6 +145346,531 @@
             "unit": "ns",
             "range": "± 5278952.779133392",
             "bytesAllocated": 861712
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "a8f49386ca2ee1ce31b040b71bbe1f10d8f9921a",
+          "message": "build(deps): update .NET 10 servicing packages and Npgsql (#1025)",
+          "timestamp": "2026-12-22T14:07:35Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/a8f49386ca2ee1ce31b040b71bbe1f10d8f9921a"
+        },
+        "date": 1797949666492,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 226554605.36,
+            "unit": "ns",
+            "range": "± 6698723.587658632",
+            "bytesAllocated": 1862824
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 236070355.2,
+            "unit": "ns",
+            "range": "± 6708154.097034363",
+            "bytesAllocated": 2055680
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "a8f49386ca2ee1ce31b040b71bbe1f10d8f9921a",
+          "message": "build(deps): update .NET 10 servicing packages and Npgsql (#1025)",
+          "timestamp": "2026-12-22T14:07:35Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/a8f49386ca2ee1ce31b040b71bbe1f10d8f9921a"
+        },
+        "date": 1797949666492,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.2772194324061275,
+            "unit": "ns",
+            "range": "± 0.03783595026483309",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 1041.3295848369598,
+            "unit": "ns",
+            "range": "± 4.821306933944018",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 37.427547195128035,
+            "unit": "ns",
+            "range": "± 0.22965474902124064",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 9750.479742867607,
+            "unit": "ns",
+            "range": "± 33.51070789733921",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 362.4353614534651,
+            "unit": "ns",
+            "range": "± 0.47595986372820914",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 92058.09545898438,
+            "unit": "ns",
+            "range": "± 463.0339453188698",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "a8f49386ca2ee1ce31b040b71bbe1f10d8f9921a",
+          "message": "build(deps): update .NET 10 servicing packages and Npgsql (#1025)",
+          "timestamp": "2026-12-22T14:07:35Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/a8f49386ca2ee1ce31b040b71bbe1f10d8f9921a"
+        },
+        "date": 1797949666492,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 1049.785073518753,
+            "unit": "ns",
+            "range": "± 6.746978866971983",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1177.5321826934814,
+            "unit": "ns",
+            "range": "± 2.7718356676044515",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 1223.3209867477417,
+            "unit": "ns",
+            "range": "± 13.530533764001612",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 9320.958581924438,
+            "unit": "ns",
+            "range": "± 33.43400344251818",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 10588.736204147339,
+            "unit": "ns",
+            "range": "± 72.43865038267734",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 9347.014295578003,
+            "unit": "ns",
+            "range": "± 25.585928269003517",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 92750.44125366211,
+            "unit": "ns",
+            "range": "± 326.3187722187273",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 104823.98149762835,
+            "unit": "ns",
+            "range": "± 444.9482424143302",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 94425.72444152832,
+            "unit": "ns",
+            "range": "± 548.5347625588582",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "a8f49386ca2ee1ce31b040b71bbe1f10d8f9921a",
+          "message": "build(deps): update .NET 10 servicing packages and Npgsql (#1025)",
+          "timestamp": "2026-12-22T14:07:35Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/a8f49386ca2ee1ce31b040b71bbe1f10d8f9921a"
+        },
+        "date": 1797949666492,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 366882015.59,
+            "unit": "ns",
+            "range": "± 5815810.460181884",
+            "bytesAllocated": 2665976
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 269284336.91,
+            "unit": "ns",
+            "range": "± 7125018.501142376",
+            "bytesAllocated": 2302792
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 258020111.85,
+            "unit": "ns",
+            "range": "± 7116307.8426875295",
+            "bytesAllocated": 1289400
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 370712568.2,
+            "unit": "ns",
+            "range": "± 10154643.773729114",
+            "bytesAllocated": 2650904
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 270961551.05,
+            "unit": "ns",
+            "range": "± 4743315.205335749",
+            "bytesAllocated": 2372544
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 261493694.19,
+            "unit": "ns",
+            "range": "± 6110352.968016952",
+            "bytesAllocated": 1318240
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 492906182.37,
+            "unit": "ns",
+            "range": "± 11454316.370362366",
+            "bytesAllocated": 4725024
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 394070877.51,
+            "unit": "ns",
+            "range": "± 6910272.620997782",
+            "bytesAllocated": 4410392
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 380918811.74,
+            "unit": "ns",
+            "range": "± 9544350.699886873",
+            "bytesAllocated": 3411192
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 321416754.75,
+            "unit": "ns",
+            "range": "± 7578295.968360727",
+            "bytesAllocated": 2217720
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 225949072.97,
+            "unit": "ns",
+            "range": "± 3888085.1045980584",
+            "bytesAllocated": 1840928
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 241079237.51,
+            "unit": "ns",
+            "range": "± 5641495.030937557",
+            "bytesAllocated": 1429360
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 210055979.31,
+            "unit": "ns",
+            "range": "± 3124541.013415502",
+            "bytesAllocated": 860928
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "a8f49386ca2ee1ce31b040b71bbe1f10d8f9921a",
+          "message": "build(deps): update .NET 10 servicing packages and Npgsql (#1025)",
+          "timestamp": "2026-12-22T14:07:35Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/a8f49386ca2ee1ce31b040b71bbe1f10d8f9921a"
+        },
+        "date": 1797949666492,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 117.92360132932663,
+            "unit": "ns",
+            "range": "± 1.7425672937356511",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 118.425516217947,
+            "unit": "ns",
+            "range": "± 2.092660550209741",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1225.0705173015594,
+            "unit": "ns",
+            "range": "± 14.410102380299705",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1088.9137439727783,
+            "unit": "ns",
+            "range": "± 9.06019008053464",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9984.873247419086,
+            "unit": "ns",
+            "range": "± 159.48302195361228",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10530.523326328823,
+            "unit": "ns",
+            "range": "± 37.95527382697553",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "a8f49386ca2ee1ce31b040b71bbe1f10d8f9921a",
+          "message": "build(deps): update .NET 10 servicing packages and Npgsql (#1025)",
+          "timestamp": "2026-12-22T14:07:35Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/a8f49386ca2ee1ce31b040b71bbe1f10d8f9921a"
+        },
+        "date": 1797949666492,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1397.9517721448626,
+            "unit": "ns",
+            "range": "± 5.926966434709464",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 12716.813622610909,
+            "unit": "ns",
+            "range": "± 34.07444746845195",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 128000.14422607422,
+            "unit": "ns",
+            "range": "± 1142.420604472578",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "a8f49386ca2ee1ce31b040b71bbe1f10d8f9921a",
+          "message": "build(deps): update .NET 10 servicing packages and Npgsql (#1025)",
+          "timestamp": "2026-12-22T14:07:35Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/a8f49386ca2ee1ce31b040b71bbe1f10d8f9921a"
+        },
+        "date": 1797949666492,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 103.72646322846413,
+            "unit": "ns",
+            "range": "± 2.0128020514038623",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 118.73669120243618,
+            "unit": "ns",
+            "range": "± 0.5881232909916585",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 975.5187475681305,
+            "unit": "ns",
+            "range": "± 9.0143215193266",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1163.6950087547302,
+            "unit": "ns",
+            "range": "± 18.564809394172165",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9828.46048954555,
+            "unit": "ns",
+            "range": "± 192.1989860844169",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 11242.401573181152,
+            "unit": "ns",
+            "range": "± 103.74236628108439",
+            "bytesAllocated": 40024
           }
         ]
       }
