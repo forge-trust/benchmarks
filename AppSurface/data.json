@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797995952527,
+  "lastUpdated": 1797996197715,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -146920,6 +146920,531 @@
             "value": 92144.66679382324,
             "unit": "ns",
             "range": "± 317.5656271236237",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d222581426fd2c19fc0f1fe960a1ee456e932bc6",
+          "message": "feat(auth): verify branded Keycloak launch and image inputs (#1020)\n\nRefs #1009. Live branded launch and recovery still require the trusted image from #991.",
+          "timestamp": "2026-12-23T03:02:22Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d222581426fd2c19fc0f1fe960a1ee456e932bc6"
+        },
+        "date": 1797996197715,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 231152891.99,
+            "unit": "ns",
+            "range": "± 4383072.865744766",
+            "bytesAllocated": 1860624
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 245577601.62,
+            "unit": "ns",
+            "range": "± 3725612.545717576",
+            "bytesAllocated": 2044264
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d222581426fd2c19fc0f1fe960a1ee456e932bc6",
+          "message": "feat(auth): verify branded Keycloak launch and image inputs (#1020)\n\nRefs #1009. Live branded launch and recovery still require the trusted image from #991.",
+          "timestamp": "2026-12-23T03:02:22Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d222581426fd2c19fc0f1fe960a1ee456e932bc6"
+        },
+        "date": 1797996197715,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 1151.7265107291084,
+            "unit": "ns",
+            "range": "± 7.231136883741718",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1303.9194333553314,
+            "unit": "ns",
+            "range": "± 12.141298354279291",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 1085.3738865852356,
+            "unit": "ns",
+            "range": "± 6.087595162432889",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 9769.971699305943,
+            "unit": "ns",
+            "range": "± 58.505665553374016",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 11380.033254623413,
+            "unit": "ns",
+            "range": "± 53.34365472700691",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 9669.280223846436,
+            "unit": "ns",
+            "range": "± 70.70972380380951",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 117674.80679321289,
+            "unit": "ns",
+            "range": "± 655.1833602627145",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 112809.85409545898,
+            "unit": "ns",
+            "range": "± 639.3877354483218",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 94191.51895141602,
+            "unit": "ns",
+            "range": "± 850.6993978363761",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d222581426fd2c19fc0f1fe960a1ee456e932bc6",
+          "message": "feat(auth): verify branded Keycloak launch and image inputs (#1020)\n\nRefs #1009. Live branded launch and recovery still require the trusted image from #991.",
+          "timestamp": "2026-12-23T03:02:22Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d222581426fd2c19fc0f1fe960a1ee456e932bc6"
+        },
+        "date": 1797996197715,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.332667480222881,
+            "unit": "ns",
+            "range": "± 0.04424762440934484",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 1097.3118329048157,
+            "unit": "ns",
+            "range": "± 12.2388312461794",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 38.779378950595856,
+            "unit": "ns",
+            "range": "± 0.19615277123356523",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 9867.931161880493,
+            "unit": "ns",
+            "range": "± 74.62017244236046",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 320.6866617202759,
+            "unit": "ns",
+            "range": "± 2.5459446745455305",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 98559.36781311035,
+            "unit": "ns",
+            "range": "± 597.1163819894255",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d222581426fd2c19fc0f1fe960a1ee456e932bc6",
+          "message": "feat(auth): verify branded Keycloak launch and image inputs (#1020)\n\nRefs #1009. Live branded launch and recovery still require the trusted image from #991.",
+          "timestamp": "2026-12-23T03:02:22Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d222581426fd2c19fc0f1fe960a1ee456e932bc6"
+        },
+        "date": 1797996197715,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 113.93627446038383,
+            "unit": "ns",
+            "range": "± 0.39458510139473535",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 118.87106347084045,
+            "unit": "ns",
+            "range": "± 1.2049968210089308",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1078.0607867240906,
+            "unit": "ns",
+            "range": "± 7.665095576368248",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 2557.7952608380997,
+            "unit": "ns",
+            "range": "± 11.881424161332916",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 10482.539754867554,
+            "unit": "ns",
+            "range": "± 104.38315105320807",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10903.328840255737,
+            "unit": "ns",
+            "range": "± 154.10957118358968",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d222581426fd2c19fc0f1fe960a1ee456e932bc6",
+          "message": "feat(auth): verify branded Keycloak launch and image inputs (#1020)\n\nRefs #1009. Live branded launch and recovery still require the trusted image from #991.",
+          "timestamp": "2026-12-23T03:02:22Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d222581426fd2c19fc0f1fe960a1ee456e932bc6"
+        },
+        "date": 1797996197715,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 103.01496849954128,
+            "unit": "ns",
+            "range": "± 0.6057291500602879",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 121.91257269041878,
+            "unit": "ns",
+            "range": "± 1.0583642869892889",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 986.0887088775635,
+            "unit": "ns",
+            "range": "± 8.586170706846175",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1164.8720408848353,
+            "unit": "ns",
+            "range": "± 9.355840291456355",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9741.823800223214,
+            "unit": "ns",
+            "range": "± 37.817339397643",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 11693.170455932617,
+            "unit": "ns",
+            "range": "± 136.44305394342646",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d222581426fd2c19fc0f1fe960a1ee456e932bc6",
+          "message": "feat(auth): verify branded Keycloak launch and image inputs (#1020)\n\nRefs #1009. Live branded launch and recovery still require the trusted image from #991.",
+          "timestamp": "2026-12-23T03:02:22Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d222581426fd2c19fc0f1fe960a1ee456e932bc6"
+        },
+        "date": 1797996197715,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 387142019.16,
+            "unit": "ns",
+            "range": "± 6355654.61630623",
+            "bytesAllocated": 2624280
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 280496670.97,
+            "unit": "ns",
+            "range": "± 6425611.653559926",
+            "bytesAllocated": 2306176
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 268209042.78,
+            "unit": "ns",
+            "range": "± 5957394.419527618",
+            "bytesAllocated": 1272472
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 388467821.06,
+            "unit": "ns",
+            "range": "± 6335146.354202469",
+            "bytesAllocated": 2627696
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 279036119.91,
+            "unit": "ns",
+            "range": "± 3991871.0024639405",
+            "bytesAllocated": 2375944
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 265795634.2,
+            "unit": "ns",
+            "range": "± 4995624.660407291",
+            "bytesAllocated": 1317216
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 508348409.23,
+            "unit": "ns",
+            "range": "± 8964369.867573025",
+            "bytesAllocated": 4717592
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 405785921.44,
+            "unit": "ns",
+            "range": "± 6268362.717831764",
+            "bytesAllocated": 4436112
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 397594463.61,
+            "unit": "ns",
+            "range": "± 12646834.80311754",
+            "bytesAllocated": 3383640
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 336473630.23,
+            "unit": "ns",
+            "range": "± 5533849.330365389",
+            "bytesAllocated": 2216952
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 234756648.86,
+            "unit": "ns",
+            "range": "± 5281506.246664372",
+            "bytesAllocated": 1827552
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 252247380.3,
+            "unit": "ns",
+            "range": "± 3150906.872808748",
+            "bytesAllocated": 1435056
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 217827288.3,
+            "unit": "ns",
+            "range": "± 4859876.148567227",
+            "bytesAllocated": 846216
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d222581426fd2c19fc0f1fe960a1ee456e932bc6",
+          "message": "feat(auth): verify branded Keycloak launch and image inputs (#1020)\n\nRefs #1009. Live branded launch and recovery still require the trusted image from #991.",
+          "timestamp": "2026-12-23T03:02:22Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d222581426fd2c19fc0f1fe960a1ee456e932bc6"
+        },
+        "date": 1797996197715,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1485.9720327854156,
+            "unit": "ns",
+            "range": "± 7.665092342587927",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 13153.532019478935,
+            "unit": "ns",
+            "range": "± 48.73224426672289",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 132422.4965122768,
+            "unit": "ns",
+            "range": "± 614.9971607541646",
             "bytesAllocated": 232376
           }
         ]
