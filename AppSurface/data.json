@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797949666492,
+  "lastUpdated": 1797990919755,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -145871,6 +145871,531 @@
             "unit": "ns",
             "range": "± 103.74236628108439",
             "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "43e11d230e8ed9919a27a38db6367dcaf8d7e1e4",
+          "message": "fix(deps): patch MessagePack, SharpCompress, CliWrap and Docs dependencies (#1027)",
+          "timestamp": "2026-12-23T01:35:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/43e11d230e8ed9919a27a38db6367dcaf8d7e1e4"
+        },
+        "date": 1797990919755,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 224037172.44,
+            "unit": "ns",
+            "range": "± 4122333.5983860577",
+            "bytesAllocated": 1861312
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 237731272.55,
+            "unit": "ns",
+            "range": "± 4635077.380809302",
+            "bytesAllocated": 2043504
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "43e11d230e8ed9919a27a38db6367dcaf8d7e1e4",
+          "message": "fix(deps): patch MessagePack, SharpCompress, CliWrap and Docs dependencies (#1027)",
+          "timestamp": "2026-12-23T01:35:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/43e11d230e8ed9919a27a38db6367dcaf8d7e1e4"
+        },
+        "date": 1797990919755,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 1068.099794115339,
+            "unit": "ns",
+            "range": "± 2.4834778807138758",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1240.2505941390991,
+            "unit": "ns",
+            "range": "± 11.216206519831728",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 1045.3681404590607,
+            "unit": "ns",
+            "range": "± 4.565287378070424",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 9657.066410609654,
+            "unit": "ns",
+            "range": "± 15.485241745846285",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 10926.25260925293,
+            "unit": "ns",
+            "range": "± 66.08039865594735",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 9271.16770362854,
+            "unit": "ns",
+            "range": "± 29.132229562733002",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 92504.99499511719,
+            "unit": "ns",
+            "range": "± 1344.314456275415",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 106849.74644252232,
+            "unit": "ns",
+            "range": "± 578.384107497788",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 92321.73359026227,
+            "unit": "ns",
+            "range": "± 582.7844047579334",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "43e11d230e8ed9919a27a38db6367dcaf8d7e1e4",
+          "message": "fix(deps): patch MessagePack, SharpCompress, CliWrap and Docs dependencies (#1027)",
+          "timestamp": "2026-12-23T01:35:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/43e11d230e8ed9919a27a38db6367dcaf8d7e1e4"
+        },
+        "date": 1797990919755,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.0636127088218927,
+            "unit": "ns",
+            "range": "± 0.045864756286946355",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 1074.4523582458496,
+            "unit": "ns",
+            "range": "± 9.361251597903086",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 38.72945862263441,
+            "unit": "ns",
+            "range": "± 0.353721690099569",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 9495.108730316162,
+            "unit": "ns",
+            "range": "± 30.814954108892906",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 320.5838614702225,
+            "unit": "ns",
+            "range": "± 2.9071052322225945",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 95990.98304748535,
+            "unit": "ns",
+            "range": "± 620.7613543727966",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "43e11d230e8ed9919a27a38db6367dcaf8d7e1e4",
+          "message": "fix(deps): patch MessagePack, SharpCompress, CliWrap and Docs dependencies (#1027)",
+          "timestamp": "2026-12-23T01:35:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/43e11d230e8ed9919a27a38db6367dcaf8d7e1e4"
+        },
+        "date": 1797990919755,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 104.88253231559482,
+            "unit": "ns",
+            "range": "± 0.46932939588694617",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 119.11761796474457,
+            "unit": "ns",
+            "range": "± 2.1991104167718682",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1014.7541770935059,
+            "unit": "ns",
+            "range": "± 3.824677363584385",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 988.1692028045654,
+            "unit": "ns",
+            "range": "± 1.7935444408031356",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9688.634268624442,
+            "unit": "ns",
+            "range": "± 41.99194606641447",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10085.794187545776,
+            "unit": "ns",
+            "range": "± 87.71610668730462",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "43e11d230e8ed9919a27a38db6367dcaf8d7e1e4",
+          "message": "fix(deps): patch MessagePack, SharpCompress, CliWrap and Docs dependencies (#1027)",
+          "timestamp": "2026-12-23T01:35:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/43e11d230e8ed9919a27a38db6367dcaf8d7e1e4"
+        },
+        "date": 1797990919755,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 367255766,
+            "unit": "ns",
+            "range": "± 4518539.302345662",
+            "bytesAllocated": 2640184
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 264244644.25,
+            "unit": "ns",
+            "range": "± 3524235.4589463403",
+            "bytesAllocated": 2323600
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 251954067.1,
+            "unit": "ns",
+            "range": "± 4394847.023124732",
+            "bytesAllocated": 1271376
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 368458119.21,
+            "unit": "ns",
+            "range": "± 5636643.33982176",
+            "bytesAllocated": 2644928
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 265824244.37,
+            "unit": "ns",
+            "range": "± 6170997.7988540465",
+            "bytesAllocated": 2378672
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 255683232.09,
+            "unit": "ns",
+            "range": "± 4583442.807616001",
+            "bytesAllocated": 1317448
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 484397652.53,
+            "unit": "ns",
+            "range": "± 6176488.5478186365",
+            "bytesAllocated": 4718312
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 389962024.15,
+            "unit": "ns",
+            "range": "± 7328505.7769818725",
+            "bytesAllocated": 4473808
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 376344085.12,
+            "unit": "ns",
+            "range": "± 5641803.422316049",
+            "bytesAllocated": 3366752
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 323275038.7,
+            "unit": "ns",
+            "range": "± 7353252.7765903585",
+            "bytesAllocated": 2214776
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 224774782.24,
+            "unit": "ns",
+            "range": "± 3714446.7416955885",
+            "bytesAllocated": 1853712
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 241268411.18,
+            "unit": "ns",
+            "range": "± 1774429.6962056265",
+            "bytesAllocated": 1434280
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 208202884.98,
+            "unit": "ns",
+            "range": "± 3183832.944032007",
+            "bytesAllocated": 858960
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "43e11d230e8ed9919a27a38db6367dcaf8d7e1e4",
+          "message": "fix(deps): patch MessagePack, SharpCompress, CliWrap and Docs dependencies (#1027)",
+          "timestamp": "2026-12-23T01:35:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/43e11d230e8ed9919a27a38db6367dcaf8d7e1e4"
+        },
+        "date": 1797990919755,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 95.87327089479992,
+            "unit": "ns",
+            "range": "± 0.8569813850298207",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 114.80983422483716,
+            "unit": "ns",
+            "range": "± 1.1991766817860592",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 919.9037600755692,
+            "unit": "ns",
+            "range": "± 2.6116411857902326",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1072.7121527535576,
+            "unit": "ns",
+            "range": "± 6.250307637190909",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9067.793666294643,
+            "unit": "ns",
+            "range": "± 20.393795912700547",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 10682.953466415405,
+            "unit": "ns",
+            "range": "± 43.13015312922732",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "43e11d230e8ed9919a27a38db6367dcaf8d7e1e4",
+          "message": "fix(deps): patch MessagePack, SharpCompress, CliWrap and Docs dependencies (#1027)",
+          "timestamp": "2026-12-23T01:35:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/43e11d230e8ed9919a27a38db6367dcaf8d7e1e4"
+        },
+        "date": 1797990919755,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1406.6127388477325,
+            "unit": "ns",
+            "range": "± 9.220484266499364",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 12407.753789901733,
+            "unit": "ns",
+            "range": "± 97.34995129838724",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 122916.82024274554,
+            "unit": "ns",
+            "range": "± 1154.7307800514532",
+            "bytesAllocated": 232376
           }
         ]
       }
