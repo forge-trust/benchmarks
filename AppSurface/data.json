@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798049568056,
+  "lastUpdated": 1798049618775,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -149021,6 +149021,531 @@
             "unit": "ns",
             "range": "± 460.506842776432",
             "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5cff34cefa0c16b8489887847241ee8570a7f0f7",
+          "message": "feat(coverage): limit concurrent test hosts that share resources (#1004)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-23T17:57:34Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5cff34cefa0c16b8489887847241ee8570a7f0f7"
+        },
+        "date": 1798049618775,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 247225895.84,
+            "unit": "ns",
+            "range": "± 3968156.7568137706",
+            "bytesAllocated": 2640344
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 185777624.88,
+            "unit": "ns",
+            "range": "± 4263140.454165134",
+            "bytesAllocated": 2320416
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 170993240.77,
+            "unit": "ns",
+            "range": "± 2779465.2508101026",
+            "bytesAllocated": 1366024
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 249449850.64,
+            "unit": "ns",
+            "range": "± 3877055.3832579353",
+            "bytesAllocated": 2650536
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 188276720.57,
+            "unit": "ns",
+            "range": "± 4339031.736663989",
+            "bytesAllocated": 2378240
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 170437297.51,
+            "unit": "ns",
+            "range": "± 1772329.2298216985",
+            "bytesAllocated": 1394136
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 334671676.87,
+            "unit": "ns",
+            "range": "± 6028336.104853843",
+            "bytesAllocated": 4741576
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 273319826.14,
+            "unit": "ns",
+            "range": "± 4007514.104462065",
+            "bytesAllocated": 4435992
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 261672002.17,
+            "unit": "ns",
+            "range": "± 3375643.400505532",
+            "bytesAllocated": 3367744
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 213772109.8,
+            "unit": "ns",
+            "range": "± 3455044.961467328",
+            "bytesAllocated": 2212296
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 148129427.57,
+            "unit": "ns",
+            "range": "± 1803979.6567639634",
+            "bytesAllocated": 1840856
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 159712304.64,
+            "unit": "ns",
+            "range": "± 1688158.4060201566",
+            "bytesAllocated": 1432584
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 137069938.42,
+            "unit": "ns",
+            "range": "± 1332397.1055384183",
+            "bytesAllocated": 853176
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5cff34cefa0c16b8489887847241ee8570a7f0f7",
+          "message": "feat(coverage): limit concurrent test hosts that share resources (#1004)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-23T17:57:34Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5cff34cefa0c16b8489887847241ee8570a7f0f7"
+        },
+        "date": 1798049618775,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.325983997966562,
+            "unit": "ns",
+            "range": "± 0.006502399250754678",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 718.9803745746613,
+            "unit": "ns",
+            "range": "± 4.977424166254405",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 35.315977381808416,
+            "unit": "ns",
+            "range": "± 0.09241842478622424",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 6262.87185382843,
+            "unit": "ns",
+            "range": "± 34.880638717855355",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 283.07657745906283,
+            "unit": "ns",
+            "range": "± 0.23727488352812534",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 59685.01850128174,
+            "unit": "ns",
+            "range": "± 86.25762572579453",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5cff34cefa0c16b8489887847241ee8570a7f0f7",
+          "message": "feat(coverage): limit concurrent test hosts that share resources (#1004)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-23T17:57:34Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5cff34cefa0c16b8489887847241ee8570a7f0f7"
+        },
+        "date": 1798049618775,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 103.75964193046093,
+            "unit": "ns",
+            "range": "± 0.5061310106155871",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 110.60766161978245,
+            "unit": "ns",
+            "range": "± 0.8679454832063077",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 939.3560124635696,
+            "unit": "ns",
+            "range": "± 5.853585455171772",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 916.4273664951324,
+            "unit": "ns",
+            "range": "± 4.944642294365252",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9674.090892791748,
+            "unit": "ns",
+            "range": "± 76.81615539133064",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 8502.80512046814,
+            "unit": "ns",
+            "range": "± 77.40172676225153",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5cff34cefa0c16b8489887847241ee8570a7f0f7",
+          "message": "feat(coverage): limit concurrent test hosts that share resources (#1004)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-23T17:57:34Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5cff34cefa0c16b8489887847241ee8570a7f0f7"
+        },
+        "date": 1798049618775,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 147834820.83,
+            "unit": "ns",
+            "range": "± 1937111.217767208",
+            "bytesAllocated": 1858056
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 159584871.22,
+            "unit": "ns",
+            "range": "± 1984423.6614127078",
+            "bytesAllocated": 1941808
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5cff34cefa0c16b8489887847241ee8570a7f0f7",
+          "message": "feat(coverage): limit concurrent test hosts that share resources (#1004)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-23T17:57:34Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5cff34cefa0c16b8489887847241ee8570a7f0f7"
+        },
+        "date": 1798049618775,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 949.9614734649658,
+            "unit": "ns",
+            "range": "± 2.019459042636654",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 8166.259372711182,
+            "unit": "ns",
+            "range": "± 51.088841760897665",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 82445.24653625488,
+            "unit": "ns",
+            "range": "± 373.22578877210356",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5cff34cefa0c16b8489887847241ee8570a7f0f7",
+          "message": "feat(coverage): limit concurrent test hosts that share resources (#1004)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-23T17:57:34Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5cff34cefa0c16b8489887847241ee8570a7f0f7"
+        },
+        "date": 1798049618775,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 85.91606633365154,
+            "unit": "ns",
+            "range": "± 0.30936352041437826",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 93.21337330341339,
+            "unit": "ns",
+            "range": "± 0.5284266519810407",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 835.4115840366909,
+            "unit": "ns",
+            "range": "± 3.766319469565818",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 963.3527381420135,
+            "unit": "ns",
+            "range": "± 3.5689311617252106",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8081.506309509277,
+            "unit": "ns",
+            "range": "± 32.47724575846834",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 9503.582344055176,
+            "unit": "ns",
+            "range": "± 58.02307172637675",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5cff34cefa0c16b8489887847241ee8570a7f0f7",
+          "message": "feat(coverage): limit concurrent test hosts that share resources (#1004)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-23T17:57:34Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5cff34cefa0c16b8489887847241ee8570a7f0f7"
+        },
+        "date": 1798049618775,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 692.9218281507492,
+            "unit": "ns",
+            "range": "± 2.222932150844099",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 779.5535224676132,
+            "unit": "ns",
+            "range": "± 5.652083568535256",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 702.429230093956,
+            "unit": "ns",
+            "range": "± 3.216362329759757",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 6224.220614433289,
+            "unit": "ns",
+            "range": "± 51.60006811300156",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 6901.246956825256,
+            "unit": "ns",
+            "range": "± 40.2709081121076",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 6044.885129656111,
+            "unit": "ns",
+            "range": "± 23.40384633718176",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 59321.47705078125,
+            "unit": "ns",
+            "range": "± 205.7325453979226",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 66331.68432617188,
+            "unit": "ns",
+            "range": "± 141.89758231164052",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 59533.344635009766,
+            "unit": "ns",
+            "range": "± 524.1573615641335",
+            "bytesAllocated": 168272
           }
         ]
       }
