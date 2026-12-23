@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797995835883,
+  "lastUpdated": 1797995952527,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -146407,12 +146407,12 @@
           "committer": {
             "username": "web-flow"
           },
-          "sha": "861ed80f9c4e09b86c6908cb1f398606e996b8bc",
-          "message": "feat(auth): gate supervised Keycloak sign-in on PostgreSQL readiness (#1019)\n\nRefs #1007. Public composition remains open.",
-          "timestamp": "2026-12-23T03:02:04Z",
-          "url": "https://github.com/forge-trust/AppSurface/commit/861ed80f9c4e09b86c6908cb1f398606e996b8bc"
+          "sha": "b560306abd0757a343a7ccb13d9034af4ac396e0",
+          "message": "feat(auth): adopt existing Keycloak realm resources with identity checks (#1016)\n\nFixes #1008",
+          "timestamp": "2026-12-23T03:01:45Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/b560306abd0757a343a7ccb13d9034af4ac396e0"
         },
-        "date": 1797995835883,
+        "date": 1797995952527,
         "metadata": {
           "environment": {
             "Architecture": "X64",
@@ -146422,24 +146422,24 @@
             "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
             "PhysicalCoreCount": 2,
             "PhysicalProcessorCount": 1,
-            "ProcessorName": "AMD EPYC 9V45",
+            "ProcessorName": "AMD EPYC 9V74",
             "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
           }
         },
         "benches": [
           {
             "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
-            "value": 145422821.08,
+            "value": 185588218.52,
             "unit": "ns",
-            "range": "± 4706967.759491413",
-            "bytesAllocated": 1855280
+            "range": "± 4847617.556616175",
+            "bytesAllocated": 1873576
           },
           {
             "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
-            "value": 150626994.64,
+            "value": 195760204.74,
             "unit": "ns",
-            "range": "± 4703623.263260738",
-            "bytesAllocated": 2056656
+            "range": "± 5504530.069035375",
+            "bytesAllocated": 2037568
           }
         ]
       },
@@ -146451,12 +146451,12 @@
           "committer": {
             "username": "web-flow"
           },
-          "sha": "861ed80f9c4e09b86c6908cb1f398606e996b8bc",
-          "message": "feat(auth): gate supervised Keycloak sign-in on PostgreSQL readiness (#1019)\n\nRefs #1007. Public composition remains open.",
-          "timestamp": "2026-12-23T03:02:04Z",
-          "url": "https://github.com/forge-trust/AppSurface/commit/861ed80f9c4e09b86c6908cb1f398606e996b8bc"
+          "sha": "b560306abd0757a343a7ccb13d9034af4ac396e0",
+          "message": "feat(auth): adopt existing Keycloak realm resources with identity checks (#1016)\n\nFixes #1008",
+          "timestamp": "2026-12-23T03:01:45Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/b560306abd0757a343a7ccb13d9034af4ac396e0"
         },
-        "date": 1797995835883,
+        "date": 1797995952527,
         "metadata": {
           "environment": {
             "Architecture": "X64",
@@ -146466,72 +146466,72 @@
             "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
             "PhysicalCoreCount": 2,
             "PhysicalProcessorCount": 1,
-            "ProcessorName": "AMD EPYC 9V45",
+            "ProcessorName": "AMD EPYC 9V74",
             "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
           }
         },
         "benches": [
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
-            "value": 527.8660646677017,
+            "value": 817.0192874670029,
             "unit": "ns",
-            "range": "± 3.4243736597369825",
+            "range": "± 1.954736749311793",
             "bytesAllocated": 1952
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
-            "value": 630.766239302499,
+            "value": 911.5269677639008,
             "unit": "ns",
-            "range": "± 19.907947293159804",
+            "range": "± 5.525810694701868",
             "bytesAllocated": 1952
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
-            "value": 531.736191868782,
+            "value": 826.665050983429,
             "unit": "ns",
-            "range": "± 8.897523992011958",
+            "range": "± 2.991905470797555",
             "bytesAllocated": 1952
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
-            "value": 4509.708009719849,
+            "value": 7346.0112981796265,
             "unit": "ns",
-            "range": "± 79.70463229167737",
+            "range": "± 37.2272211758299",
             "bytesAllocated": 17072
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
-            "value": 5247.673659324646,
+            "value": 8096.341014862061,
             "unit": "ns",
-            "range": "± 35.1658114521131",
+            "range": "± 62.945823786336376",
             "bytesAllocated": 17072
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
-            "value": 4586.7731928144185,
+            "value": 8546.179639816284,
             "unit": "ns",
-            "range": "± 63.61196808706726",
+            "range": "± 52.90928215609197",
             "bytesAllocated": 17072
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
-            "value": 45688.48183441162,
+            "value": 72457.34075927734,
             "unit": "ns",
-            "range": "± 1232.4970159031957",
+            "range": "± 1132.891669423609",
             "bytesAllocated": 168272
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
-            "value": 52483.823402404785,
+            "value": 83856.44514683315,
             "unit": "ns",
-            "range": "± 944.267319076786",
+            "range": "± 535.9452206291135",
             "bytesAllocated": 168272
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
-            "value": 46820.95194244385,
+            "value": 71621.78588867188,
             "unit": "ns",
-            "range": "± 1002.8938175512844",
+            "range": "± 115.8656430303231",
             "bytesAllocated": 168272
           }
         ]
@@ -146544,12 +146544,12 @@
           "committer": {
             "username": "web-flow"
           },
-          "sha": "861ed80f9c4e09b86c6908cb1f398606e996b8bc",
-          "message": "feat(auth): gate supervised Keycloak sign-in on PostgreSQL readiness (#1019)\n\nRefs #1007. Public composition remains open.",
-          "timestamp": "2026-12-23T03:02:04Z",
-          "url": "https://github.com/forge-trust/AppSurface/commit/861ed80f9c4e09b86c6908cb1f398606e996b8bc"
+          "sha": "b560306abd0757a343a7ccb13d9034af4ac396e0",
+          "message": "feat(auth): adopt existing Keycloak realm resources with identity checks (#1016)\n\nFixes #1008",
+          "timestamp": "2026-12-23T03:01:45Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/b560306abd0757a343a7ccb13d9034af4ac396e0"
         },
-        "date": 1797995835883,
+        "date": 1797995952527,
         "metadata": {
           "environment": {
             "Architecture": "X64",
@@ -146559,51 +146559,51 @@
             "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
             "PhysicalCoreCount": 2,
             "PhysicalProcessorCount": 1,
-            "ProcessorName": "AMD EPYC 9V45",
+            "ProcessorName": "AMD EPYC 9V74",
             "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
           }
         },
         "benches": [
           {
             "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
-            "value": 1.4849075281194277,
+            "value": 2.5109019556215832,
             "unit": "ns",
-            "range": "± 0.017258939677125915",
+            "range": "± 0.0038442889613173113",
             "bytesAllocated": 0
           },
           {
             "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
-            "value": 555.2221409933908,
+            "value": 828.0742148160934,
             "unit": "ns",
-            "range": "± 15.334880738468076",
+            "range": "± 1.7272985086652055",
             "bytesAllocated": 1952
           },
           {
             "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
-            "value": 20.47824466601014,
+            "value": 28.406243673392705,
             "unit": "ns",
-            "range": "± 0.3565770508814828",
+            "range": "± 0.01711517533819366",
             "bytesAllocated": 0
           },
           {
             "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
-            "value": 4389.28844833374,
+            "value": 7379.066835403442,
             "unit": "ns",
-            "range": "± 108.25555614705378",
+            "range": "± 86.74145908370514",
             "bytesAllocated": 17072
           },
           {
             "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
-            "value": 234.14700788259506,
+            "value": 280.96589463097706,
             "unit": "ns",
-            "range": "± 3.7187071937077563",
+            "range": "± 0.16755720385998296",
             "bytesAllocated": 0
           },
           {
             "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
-            "value": 44466.244773864746,
+            "value": 72734.12396240234,
             "unit": "ns",
-            "range": "± 452.7497036584403",
+            "range": "± 786.9948425561545",
             "bytesAllocated": 168272
           }
         ]
@@ -146616,12 +146616,12 @@
           "committer": {
             "username": "web-flow"
           },
-          "sha": "861ed80f9c4e09b86c6908cb1f398606e996b8bc",
-          "message": "feat(auth): gate supervised Keycloak sign-in on PostgreSQL readiness (#1019)\n\nRefs #1007. Public composition remains open.",
-          "timestamp": "2026-12-23T03:02:04Z",
-          "url": "https://github.com/forge-trust/AppSurface/commit/861ed80f9c4e09b86c6908cb1f398606e996b8bc"
+          "sha": "b560306abd0757a343a7ccb13d9034af4ac396e0",
+          "message": "feat(auth): adopt existing Keycloak realm resources with identity checks (#1016)\n\nFixes #1008",
+          "timestamp": "2026-12-23T03:01:45Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/b560306abd0757a343a7ccb13d9034af4ac396e0"
         },
-        "date": 1797995835883,
+        "date": 1797995952527,
         "metadata": {
           "environment": {
             "Architecture": "X64",
@@ -146631,51 +146631,51 @@
             "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
             "PhysicalCoreCount": 2,
             "PhysicalProcessorCount": 1,
-            "ProcessorName": "AMD EPYC 9V45",
+            "ProcessorName": "AMD EPYC 9V74",
             "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
           }
         },
         "benches": [
           {
             "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
-            "value": 63.59181279795511,
+            "value": 85.84761515259743,
             "unit": "ns",
-            "range": "± 1.0278346377562757",
+            "range": "± 1.4330523703634594",
             "bytesAllocated": 344
           },
           {
             "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
-            "value": 66.01625376939774,
+            "value": 91.93307219445705,
             "unit": "ns",
-            "range": "± 1.1875123593276897",
+            "range": "± 0.9946041089013206",
             "bytesAllocated": 368
           },
           {
             "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
-            "value": 588.2678978443146,
+            "value": 853.3733926500593,
             "unit": "ns",
-            "range": "± 18.01901256631668",
+            "range": "± 3.679396097906951",
             "bytesAllocated": 3224
           },
           {
             "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
-            "value": 594.440949678421,
+            "value": 827.9075016975403,
             "unit": "ns",
-            "range": "± 12.223543145635992",
+            "range": "± 4.892287167855823",
             "bytesAllocated": 3248
           },
           {
             "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
-            "value": 6084.134048461914,
+            "value": 8628.739511489868,
             "unit": "ns",
-            "range": "± 231.86193073177793",
+            "range": "± 173.1208829375951",
             "bytesAllocated": 32024
           },
           {
             "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
-            "value": 6280.085196495056,
+            "value": 8063.110429763794,
             "unit": "ns",
-            "range": "± 115.23508166758651",
+            "range": "± 84.11882334369722",
             "bytesAllocated": 32048
           }
         ]
@@ -146688,12 +146688,12 @@
           "committer": {
             "username": "web-flow"
           },
-          "sha": "861ed80f9c4e09b86c6908cb1f398606e996b8bc",
-          "message": "feat(auth): gate supervised Keycloak sign-in on PostgreSQL readiness (#1019)\n\nRefs #1007. Public composition remains open.",
-          "timestamp": "2026-12-23T03:02:04Z",
-          "url": "https://github.com/forge-trust/AppSurface/commit/861ed80f9c4e09b86c6908cb1f398606e996b8bc"
+          "sha": "b560306abd0757a343a7ccb13d9034af4ac396e0",
+          "message": "feat(auth): adopt existing Keycloak realm resources with identity checks (#1016)\n\nFixes #1008",
+          "timestamp": "2026-12-23T03:01:45Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/b560306abd0757a343a7ccb13d9034af4ac396e0"
         },
-        "date": 1797995835883,
+        "date": 1797995952527,
         "metadata": {
           "environment": {
             "Architecture": "X64",
@@ -146703,172 +146703,51 @@
             "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
             "PhysicalCoreCount": 2,
             "PhysicalProcessorCount": 1,
-            "ProcessorName": "AMD EPYC 9V45",
-            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
-          }
-        },
-        "benches": [
-          {
-            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
-            "value": 240667307.11,
-            "unit": "ns",
-            "range": "± 8423272.967778523",
-            "bytesAllocated": 2640152
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
-            "value": 179187482.78,
-            "unit": "ns",
-            "range": "± 9482300.321732366",
-            "bytesAllocated": 2324384
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
-            "value": 168196830.2,
-            "unit": "ns",
-            "range": "± 9502913.82044814",
-            "bytesAllocated": 1369920
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
-            "value": 246193351.1,
-            "unit": "ns",
-            "range": "± 8991511.141903",
-            "bytesAllocated": 2650256
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
-            "value": 175901857.13,
-            "unit": "ns",
-            "range": "± 7653735.357813244",
-            "bytesAllocated": 2378360
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
-            "value": 167598006.54,
-            "unit": "ns",
-            "range": "± 7281128.402268586",
-            "bytesAllocated": 1316272
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
-            "value": 322639143.59,
-            "unit": "ns",
-            "range": "± 13785808.288237628",
-            "bytesAllocated": 4762384
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
-            "value": 267093669.28,
-            "unit": "ns",
-            "range": "± 14140917.520755857",
-            "bytesAllocated": 4414816
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
-            "value": 245653693.56,
-            "unit": "ns",
-            "range": "± 12860714.741326364",
-            "bytesAllocated": 3401680
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
-            "value": 209049574.01,
-            "unit": "ns",
-            "range": "± 8987618.333002117",
-            "bytesAllocated": 2216952
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
-            "value": 148572060.3,
-            "unit": "ns",
-            "range": "± 3888738.3347888603",
-            "bytesAllocated": 1855888
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
-            "value": 157683335.87,
-            "unit": "ns",
-            "range": "± 6849536.652615149",
-            "bytesAllocated": 1432720
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
-            "value": 132684393.8,
-            "unit": "ns",
-            "range": "± 4056126.554518162",
-            "bytesAllocated": 960312
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "username": "akrock"
-          },
-          "committer": {
-            "username": "web-flow"
-          },
-          "sha": "861ed80f9c4e09b86c6908cb1f398606e996b8bc",
-          "message": "feat(auth): gate supervised Keycloak sign-in on PostgreSQL readiness (#1019)\n\nRefs #1007. Public composition remains open.",
-          "timestamp": "2026-12-23T03:02:04Z",
-          "url": "https://github.com/forge-trust/AppSurface/commit/861ed80f9c4e09b86c6908cb1f398606e996b8bc"
-        },
-        "date": 1797995835883,
-        "metadata": {
-          "environment": {
-            "Architecture": "X64",
-            "BenchmarkDotNetVersion": "0.15.8",
-            "DotNetCliVersion": "10.0.405",
-            "LogicalCoreCount": 4,
-            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
-            "PhysicalCoreCount": 2,
-            "PhysicalProcessorCount": 1,
-            "ProcessorName": "AMD EPYC 9V45",
+            "ProcessorName": "AMD EPYC 9V74",
             "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
           }
         },
         "benches": [
           {
             "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
-            "value": 61.09555442631245,
+            "value": 81.25709744862148,
             "unit": "ns",
-            "range": "± 2.424378022855342",
+            "range": "± 0.3035707883004549",
             "bytesAllocated": 264
           },
           {
             "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
-            "value": 69.59930402891976,
+            "value": 101.7491303384304,
             "unit": "ns",
-            "range": "± 1.5012876515791334",
+            "range": "± 2.9466570648760952",
             "bytesAllocated": 424
           },
           {
             "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
-            "value": 589.7344063520432,
+            "value": 768.7701519727707,
             "unit": "ns",
-            "range": "± 35.80348231492531",
+            "range": "± 8.653943887614178",
             "bytesAllocated": 2424
           },
           {
             "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
-            "value": 613.3087986707687,
+            "value": 925.6087520122528,
             "unit": "ns",
-            "range": "± 18.706997193817603",
+            "range": "± 21.978711642687085",
             "bytesAllocated": 4024
           },
           {
             "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
-            "value": 5577.073481968471,
+            "value": 7449.360697065081,
             "unit": "ns",
-            "range": "± 83.60552638946844",
+            "range": "± 14.278377674162549",
             "bytesAllocated": 24024
           },
           {
             "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
-            "value": 6200.381625584194,
+            "value": 9725.203941345215,
             "unit": "ns",
-            "range": "± 122.62149743738914",
+            "range": "± 8.213749581617142",
             "bytesAllocated": 40024
           }
         ]
@@ -146881,12 +146760,12 @@
           "committer": {
             "username": "web-flow"
           },
-          "sha": "861ed80f9c4e09b86c6908cb1f398606e996b8bc",
-          "message": "feat(auth): gate supervised Keycloak sign-in on PostgreSQL readiness (#1019)\n\nRefs #1007. Public composition remains open.",
-          "timestamp": "2026-12-23T03:02:04Z",
-          "url": "https://github.com/forge-trust/AppSurface/commit/861ed80f9c4e09b86c6908cb1f398606e996b8bc"
+          "sha": "b560306abd0757a343a7ccb13d9034af4ac396e0",
+          "message": "feat(auth): adopt existing Keycloak realm resources with identity checks (#1016)\n\nFixes #1008",
+          "timestamp": "2026-12-23T03:01:45Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/b560306abd0757a343a7ccb13d9034af4ac396e0"
         },
-        "date": 1797995835883,
+        "date": 1797995952527,
         "metadata": {
           "environment": {
             "Architecture": "X64",
@@ -146896,30 +146775,151 @@
             "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
             "PhysicalCoreCount": 2,
             "PhysicalProcessorCount": 1,
-            "ProcessorName": "AMD EPYC 9V45",
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 293639655.26,
+            "unit": "ns",
+            "range": "± 6073277.395769516",
+            "bytesAllocated": 2645968
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 213251798.39,
+            "unit": "ns",
+            "range": "± 5776663.056169169",
+            "bytesAllocated": 2420864
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 199385829.28,
+            "unit": "ns",
+            "range": "± 2701640.717972464",
+            "bytesAllocated": 1272472
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 291841997.09,
+            "unit": "ns",
+            "range": "± 5072643.972741626",
+            "bytesAllocated": 2645064
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 214300673.78,
+            "unit": "ns",
+            "range": "± 4260102.106904479",
+            "bytesAllocated": 2378640
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 204030180.78,
+            "unit": "ns",
+            "range": "± 3748378.835661723",
+            "bytesAllocated": 1312128
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 385736215.75,
+            "unit": "ns",
+            "range": "± 6344715.255899839",
+            "bytesAllocated": 4719568
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 312766985.17,
+            "unit": "ns",
+            "range": "± 5691284.80342211",
+            "bytesAllocated": 4454904
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 305798915.73,
+            "unit": "ns",
+            "range": "± 6177137.116103559",
+            "bytesAllocated": 3369544
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 260677208.17,
+            "unit": "ns",
+            "range": "± 3271290.9534766027",
+            "bytesAllocated": 2203096
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 182446264.07,
+            "unit": "ns",
+            "range": "± 4093968.4333997373",
+            "bytesAllocated": 1854240
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 194790304.82,
+            "unit": "ns",
+            "range": "± 2838459.2375125587",
+            "bytesAllocated": 1430304
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 171681077.52,
+            "unit": "ns",
+            "range": "± 3322831.8614342916",
+            "bytesAllocated": 860136
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "b560306abd0757a343a7ccb13d9034af4ac396e0",
+          "message": "feat(auth): adopt existing Keycloak realm resources with identity checks (#1016)\n\nFixes #1008",
+          "timestamp": "2026-12-23T03:01:45Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/b560306abd0757a343a7ccb13d9034af4ac396e0"
+        },
+        "date": 1797995952527,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
             "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
           }
         },
         "benches": [
           {
             "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
-            "value": 688.1329159736633,
+            "value": 1069.5513598918915,
             "unit": "ns",
-            "range": "± 18.23348254176527",
+            "range": "± 3.9258277407415805",
             "bytesAllocated": 2696
           },
           {
             "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
-            "value": 6021.783279418945,
+            "value": 9300.983228683472,
             "unit": "ns",
-            "range": "± 158.08789441184126",
+            "range": "± 37.51971716302692",
             "bytesAllocated": 23576
           },
           {
             "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
-            "value": 63440.77294921875,
+            "value": 92144.66679382324,
             "unit": "ns",
-            "range": "± 913.5302155421895",
+            "range": "± 317.5656271236237",
             "bytesAllocated": 232376
           }
         ]
