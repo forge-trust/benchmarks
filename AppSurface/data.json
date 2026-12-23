@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798050145111,
+  "lastUpdated": 1798064524457,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -150070,6 +150070,531 @@
             "value": 50589.57251739502,
             "unit": "ns",
             "range": "± 668.2495846111011",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "261813852b5402d3f0841dffdaf55d920924fd21",
+          "message": "build(deps): update OpenTelemetry to 1.22.0 across AppSurface and Durable workers (#1030)",
+          "timestamp": "2026-12-23T22:07:19Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/261813852b5402d3f0841dffdaf55d920924fd21"
+        },
+        "date": 1798064524457,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 134469405.37,
+            "unit": "ns",
+            "range": "± 9124323.850859912",
+            "bytesAllocated": 1846952
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 152003510.45,
+            "unit": "ns",
+            "range": "± 5103102.528654648",
+            "bytesAllocated": 1943336
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "261813852b5402d3f0841dffdaf55d920924fd21",
+          "message": "build(deps): update OpenTelemetry to 1.22.0 across AppSurface and Durable workers (#1030)",
+          "timestamp": "2026-12-23T22:07:19Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/261813852b5402d3f0841dffdaf55d920924fd21"
+        },
+        "date": 1798064524457,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 234024167.62,
+            "unit": "ns",
+            "range": "± 10002526.597324677",
+            "bytesAllocated": 2648648
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 186135084.8,
+            "unit": "ns",
+            "range": "± 9937878.61502662",
+            "bytesAllocated": 2324656
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 168575749.97,
+            "unit": "ns",
+            "range": "± 7821475.517776229",
+            "bytesAllocated": 1313968
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 235716241.38,
+            "unit": "ns",
+            "range": "± 13999415.616519343",
+            "bytesAllocated": 2649872
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 177399913.36,
+            "unit": "ns",
+            "range": "± 7588577.478603098",
+            "bytesAllocated": 2362024
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 165960979.89,
+            "unit": "ns",
+            "range": "± 7271102.789554188",
+            "bytesAllocated": 1311048
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 315702036.4,
+            "unit": "ns",
+            "range": "± 14539721.976440055",
+            "bytesAllocated": 4714824
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 261780481.58,
+            "unit": "ns",
+            "range": "± 10484046.710757202",
+            "bytesAllocated": 4472656
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 239623665.73,
+            "unit": "ns",
+            "range": "± 11922879.167747188",
+            "bytesAllocated": 3364616
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 194759819.25,
+            "unit": "ns",
+            "range": "± 11877072.449680537",
+            "bytesAllocated": 2217712
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 143138702.83,
+            "unit": "ns",
+            "range": "± 7515102.479585954",
+            "bytesAllocated": 1823680
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 144453200.82,
+            "unit": "ns",
+            "range": "± 3291792.0675323918",
+            "bytesAllocated": 1429744
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 123838607.16,
+            "unit": "ns",
+            "range": "± 7580724.253370319",
+            "bytesAllocated": 860784
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "261813852b5402d3f0841dffdaf55d920924fd21",
+          "message": "build(deps): update OpenTelemetry to 1.22.0 across AppSurface and Durable workers (#1030)",
+          "timestamp": "2026-12-23T22:07:19Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/261813852b5402d3f0841dffdaf55d920924fd21"
+        },
+        "date": 1798064524457,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 1.3907138206996024,
+            "unit": "ns",
+            "range": "± 0.047975141217637234",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 496.01249190739225,
+            "unit": "ns",
+            "range": "± 7.073116997962872",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 20.7155206091702,
+            "unit": "ns",
+            "range": "± 0.3790557632374276",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 4482.4121742248535,
+            "unit": "ns",
+            "range": "± 107.01616540192994",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 243.97932079860144,
+            "unit": "ns",
+            "range": "± 1.1949114891175268",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 45052.47970581055,
+            "unit": "ns",
+            "range": "± 1531.2490406444629",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "261813852b5402d3f0841dffdaf55d920924fd21",
+          "message": "build(deps): update OpenTelemetry to 1.22.0 across AppSurface and Durable workers (#1030)",
+          "timestamp": "2026-12-23T22:07:19Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/261813852b5402d3f0841dffdaf55d920924fd21"
+        },
+        "date": 1798064524457,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 60.16970386356115,
+            "unit": "ns",
+            "range": "± 1.5453727110033204",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 63.455198526382446,
+            "unit": "ns",
+            "range": "± 1.6430582703347822",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 548.1276810509818,
+            "unit": "ns",
+            "range": "± 7.285313471312812",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 557.0067989826202,
+            "unit": "ns",
+            "range": "± 7.7734567266438495",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 5561.96698474884,
+            "unit": "ns",
+            "range": "± 142.23156299836964",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 5709.691856384277,
+            "unit": "ns",
+            "range": "± 182.88552393092732",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "261813852b5402d3f0841dffdaf55d920924fd21",
+          "message": "build(deps): update OpenTelemetry to 1.22.0 across AppSurface and Durable workers (#1030)",
+          "timestamp": "2026-12-23T22:07:19Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/261813852b5402d3f0841dffdaf55d920924fd21"
+        },
+        "date": 1798064524457,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 56.91141953319311,
+            "unit": "ns",
+            "range": "± 1.7837979616332893",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 63.37459247452872,
+            "unit": "ns",
+            "range": "± 1.1003728782349114",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 541.1663781404495,
+            "unit": "ns",
+            "range": "± 16.27754119049382",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 595.8108620643616,
+            "unit": "ns",
+            "range": "± 15.675645893559262",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 5367.363244056702,
+            "unit": "ns",
+            "range": "± 58.33999087974127",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 5826.389127731323,
+            "unit": "ns",
+            "range": "± 72.9187461553998",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "261813852b5402d3f0841dffdaf55d920924fd21",
+          "message": "build(deps): update OpenTelemetry to 1.22.0 across AppSurface and Durable workers (#1030)",
+          "timestamp": "2026-12-23T22:07:19Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/261813852b5402d3f0841dffdaf55d920924fd21"
+        },
+        "date": 1798064524457,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 667.4749693189349,
+            "unit": "ns",
+            "range": "± 9.063285276857068",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 5821.95319039481,
+            "unit": "ns",
+            "range": "± 74.81857611599044",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 56133.61714935303,
+            "unit": "ns",
+            "range": "± 502.517560818107",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "261813852b5402d3f0841dffdaf55d920924fd21",
+          "message": "build(deps): update OpenTelemetry to 1.22.0 across AppSurface and Durable workers (#1030)",
+          "timestamp": "2026-12-23T22:07:19Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/261813852b5402d3f0841dffdaf55d920924fd21"
+        },
+        "date": 1798064524457,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 503.8167683737619,
+            "unit": "ns",
+            "range": "± 5.639948800668147",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 606.264955163002,
+            "unit": "ns",
+            "range": "± 18.646022950629895",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 528.1909652437482,
+            "unit": "ns",
+            "range": "± 3.5299123280506395",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 4781.524130821228,
+            "unit": "ns",
+            "range": "± 57.83692652764601",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 5545.294960021973,
+            "unit": "ns",
+            "range": "± 107.2519820135106",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 4784.002290998186,
+            "unit": "ns",
+            "range": "± 134.23836381227522",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 49663.66315569197,
+            "unit": "ns",
+            "range": "± 894.1033539883869",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 51336.16981506348,
+            "unit": "ns",
+            "range": "± 1084.5858331961483",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 46280.909388950895,
+            "unit": "ns",
+            "range": "± 1055.4773432942989",
             "bytesAllocated": 168272
           }
         ]
