@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798081211513,
+  "lastUpdated": 1798086998440,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -152171,6 +152171,531 @@
             "unit": "ns",
             "range": "± 3234571.920104492",
             "bytesAllocated": 840720
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "fd636ebc7a9c97aec455ed55e9839cd90d795d34",
+          "message": "feat(postgresql): prepare testing fixtures for the coordinated preview (#1048)\n\nAuthorize ForgeTrust.AppSurface.PostgreSql.Testing for the next coordinated preview under AppSurface compatibility ownership. Select the physical clone strategy on the PostgreSQL server and coordinate catalog locks across test hosts.",
+          "timestamp": "2026-12-24T04:16:04Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/fd636ebc7a9c97aec455ed55e9839cd90d795d34"
+        },
+        "date": 1798086998440,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 236331985.76,
+            "unit": "ns",
+            "range": "± 5483404.124264684",
+            "bytesAllocated": 1962944
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 248518127.01,
+            "unit": "ns",
+            "range": "± 5356087.873698055",
+            "bytesAllocated": 1946112
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "fd636ebc7a9c97aec455ed55e9839cd90d795d34",
+          "message": "feat(postgresql): prepare testing fixtures for the coordinated preview (#1048)\n\nAuthorize ForgeTrust.AppSurface.PostgreSql.Testing for the next coordinated preview under AppSurface compatibility ownership. Select the physical clone strategy on the PostgreSQL server and coordinate catalog locks across test hosts.",
+          "timestamp": "2026-12-24T04:16:04Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/fd636ebc7a9c97aec455ed55e9839cd90d795d34"
+        },
+        "date": 1798086998440,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 1133.3311450481415,
+            "unit": "ns",
+            "range": "± 12.530535058767837",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1322.5258778163366,
+            "unit": "ns",
+            "range": "± 8.434697408381385",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 1127.801745891571,
+            "unit": "ns",
+            "range": "± 19.96626770558668",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 10068.965112686157,
+            "unit": "ns",
+            "range": "± 103.87999145350726",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 11530.15072631836,
+            "unit": "ns",
+            "range": "± 94.19458403301026",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 9851.52195930481,
+            "unit": "ns",
+            "range": "± 259.9689698738989",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 96759.93342590332,
+            "unit": "ns",
+            "range": "± 2083.2198469605532",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 111957.64608764648,
+            "unit": "ns",
+            "range": "± 845.7461147147139",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 105148.00589425223,
+            "unit": "ns",
+            "range": "± 417.6344417022129",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "fd636ebc7a9c97aec455ed55e9839cd90d795d34",
+          "message": "feat(postgresql): prepare testing fixtures for the coordinated preview (#1048)\n\nAuthorize ForgeTrust.AppSurface.PostgreSql.Testing for the next coordinated preview under AppSurface compatibility ownership. Select the physical clone strategy on the PostgreSQL server and coordinate catalog locks across test hosts.",
+          "timestamp": "2026-12-24T04:16:04Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/fd636ebc7a9c97aec455ed55e9839cd90d795d34"
+        },
+        "date": 1798086998440,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.2908152788877487,
+            "unit": "ns",
+            "range": "± 0.002557373754113321",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 1135.7752282278877,
+            "unit": "ns",
+            "range": "± 5.5345811344568725",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 38.569353222846985,
+            "unit": "ns",
+            "range": "± 0.29763723592848246",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 9952.859325408936,
+            "unit": "ns",
+            "range": "± 109.82155779084579",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 321.40492659807205,
+            "unit": "ns",
+            "range": "± 3.392427553832439",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 97129.36940002441,
+            "unit": "ns",
+            "range": "± 1213.5298939239494",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "fd636ebc7a9c97aec455ed55e9839cd90d795d34",
+          "message": "feat(postgresql): prepare testing fixtures for the coordinated preview (#1048)\n\nAuthorize ForgeTrust.AppSurface.PostgreSql.Testing for the next coordinated preview under AppSurface compatibility ownership. Select the physical clone strategy on the PostgreSQL server and coordinate catalog locks across test hosts.",
+          "timestamp": "2026-12-24T04:16:04Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/fd636ebc7a9c97aec455ed55e9839cd90d795d34"
+        },
+        "date": 1798086998440,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 388475683.09,
+            "unit": "ns",
+            "range": "± 11087142.833934661",
+            "bytesAllocated": 2641856
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 298221959.69,
+            "unit": "ns",
+            "range": "± 7745217.694787883",
+            "bytesAllocated": 2325472
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 278207021.85,
+            "unit": "ns",
+            "range": "± 8138685.7735792715",
+            "bytesAllocated": 1384968
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 379529103.42,
+            "unit": "ns",
+            "range": "± 15845318.614554128",
+            "bytesAllocated": 2645640
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 272809311.51,
+            "unit": "ns",
+            "range": "± 5352252.709991736",
+            "bytesAllocated": 2379448
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 251448222.64,
+            "unit": "ns",
+            "range": "± 5486901.241214601",
+            "bytesAllocated": 1312680
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 492206246.1,
+            "unit": "ns",
+            "range": "± 11676797.540424442",
+            "bytesAllocated": 4718640
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 394147781.86,
+            "unit": "ns",
+            "range": "± 6749596.254558198",
+            "bytesAllocated": 4422504
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 380478567.35,
+            "unit": "ns",
+            "range": "± 9943815.5569922",
+            "bytesAllocated": 3389056
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 326329187.97,
+            "unit": "ns",
+            "range": "± 8656429.05476101",
+            "bytesAllocated": 2198968
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 238907219.2,
+            "unit": "ns",
+            "range": "± 5523454.820856245",
+            "bytesAllocated": 1854640
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 244321341.01,
+            "unit": "ns",
+            "range": "± 7265147.331685688",
+            "bytesAllocated": 1429504
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 211428457.17,
+            "unit": "ns",
+            "range": "± 5444903.809737013",
+            "bytesAllocated": 855744
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "fd636ebc7a9c97aec455ed55e9839cd90d795d34",
+          "message": "feat(postgresql): prepare testing fixtures for the coordinated preview (#1048)\n\nAuthorize ForgeTrust.AppSurface.PostgreSql.Testing for the next coordinated preview under AppSurface compatibility ownership. Select the physical clone strategy on the PostgreSQL server and coordinate catalog locks across test hosts.",
+          "timestamp": "2026-12-24T04:16:04Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/fd636ebc7a9c97aec455ed55e9839cd90d795d34"
+        },
+        "date": 1798086998440,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 117.12565639615059,
+            "unit": "ns",
+            "range": "± 0.6605124384490706",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 122.36862808465958,
+            "unit": "ns",
+            "range": "± 2.1329619850726083",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1123.1840274333954,
+            "unit": "ns",
+            "range": "± 15.785885198846092",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1099.8610377311707,
+            "unit": "ns",
+            "range": "± 11.116576705016731",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 10832.127059936523,
+            "unit": "ns",
+            "range": "± 53.617629176554004",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10806.404907226562,
+            "unit": "ns",
+            "range": "± 330.1142437135125",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "fd636ebc7a9c97aec455ed55e9839cd90d795d34",
+          "message": "feat(postgresql): prepare testing fixtures for the coordinated preview (#1048)\n\nAuthorize ForgeTrust.AppSurface.PostgreSql.Testing for the next coordinated preview under AppSurface compatibility ownership. Select the physical clone strategy on the PostgreSQL server and coordinate catalog locks across test hosts.",
+          "timestamp": "2026-12-24T04:16:04Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/fd636ebc7a9c97aec455ed55e9839cd90d795d34"
+        },
+        "date": 1798086998440,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 105.7717678632055,
+            "unit": "ns",
+            "range": "± 0.26349985661680553",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 122.44217216968536,
+            "unit": "ns",
+            "range": "± 4.5640313956299625",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 969.8592541217804,
+            "unit": "ns",
+            "range": "± 17.68702791806503",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1102.7965705394745,
+            "unit": "ns",
+            "range": "± 29.19056235866564",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9687.000566482544,
+            "unit": "ns",
+            "range": "± 169.9314326059066",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 11801.503860473633,
+            "unit": "ns",
+            "range": "± 427.23182515738574",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "fd636ebc7a9c97aec455ed55e9839cd90d795d34",
+          "message": "feat(postgresql): prepare testing fixtures for the coordinated preview (#1048)\n\nAuthorize ForgeTrust.AppSurface.PostgreSql.Testing for the next coordinated preview under AppSurface compatibility ownership. Select the physical clone strategy on the PostgreSQL server and coordinate catalog locks across test hosts.",
+          "timestamp": "2026-12-24T04:16:04Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/fd636ebc7a9c97aec455ed55e9839cd90d795d34"
+        },
+        "date": 1798086998440,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1508.4804039001465,
+            "unit": "ns",
+            "range": "± 9.38729141219268",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 13479.741132736206,
+            "unit": "ns",
+            "range": "± 449.8670229584389",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 125659.35546875,
+            "unit": "ns",
+            "range": "± 3000.376838461562",
+            "bytesAllocated": 232376
           }
         ]
       }
