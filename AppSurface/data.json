@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798096236287,
+  "lastUpdated": 1798102163951,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -154796,6 +154796,531 @@
             "unit": "ns",
             "range": "± 7057949.14041789",
             "bytesAllocated": 844120
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "01eadc027c2f69680fb2a0dbc1dd3a008146a2d9",
+          "message": "fix(ci): retain native Keycloak coverage after merge (#1032) (#1043)",
+          "timestamp": "2026-12-24T08:30:58Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/01eadc027c2f69680fb2a0dbc1dd3a008146a2d9"
+        },
+        "date": 1798102163951,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 193144004.41,
+            "unit": "ns",
+            "range": "± 11335763.713467425",
+            "bytesAllocated": 1870024
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 192197655.82,
+            "unit": "ns",
+            "range": "± 9878367.88379019",
+            "bytesAllocated": 2055704
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "01eadc027c2f69680fb2a0dbc1dd3a008146a2d9",
+          "message": "fix(ci): retain native Keycloak coverage after merge (#1032) (#1043)",
+          "timestamp": "2026-12-24T08:30:58Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/01eadc027c2f69680fb2a0dbc1dd3a008146a2d9"
+        },
+        "date": 1798102163951,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 1.8904133094474673,
+            "unit": "ns",
+            "range": "± 0.038120748958164",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 702.8079626560211,
+            "unit": "ns",
+            "range": "± 5.737953591413859",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 26.110762625932693,
+            "unit": "ns",
+            "range": "± 0.30521583103932065",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 5904.55729675293,
+            "unit": "ns",
+            "range": "± 76.57026746842959",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 296.1366420984268,
+            "unit": "ns",
+            "range": "± 1.6650914942415858",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 58757.057939801896,
+            "unit": "ns",
+            "range": "± 415.4372737627835",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "01eadc027c2f69680fb2a0dbc1dd3a008146a2d9",
+          "message": "fix(ci): retain native Keycloak coverage after merge (#1032) (#1043)",
+          "timestamp": "2026-12-24T08:30:58Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/01eadc027c2f69680fb2a0dbc1dd3a008146a2d9"
+        },
+        "date": 1798102163951,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 729.6231473286947,
+            "unit": "ns",
+            "range": "± 6.4114052215433",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 766.23306451525,
+            "unit": "ns",
+            "range": "± 5.423335196984036",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 668.6802522114345,
+            "unit": "ns",
+            "range": "± 2.7375852715152584",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 6671.624218940735,
+            "unit": "ns",
+            "range": "± 46.29255397958279",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 6940.177956581116,
+            "unit": "ns",
+            "range": "± 81.94501490595913",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 5570.740503311157,
+            "unit": "ns",
+            "range": "± 52.21386089710315",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 53774.922706604004,
+            "unit": "ns",
+            "range": "± 715.5648394277742",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 63095.486877441406,
+            "unit": "ns",
+            "range": "± 791.4195534216906",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 57992.920427594865,
+            "unit": "ns",
+            "range": "± 325.3554478610589",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "01eadc027c2f69680fb2a0dbc1dd3a008146a2d9",
+          "message": "fix(ci): retain native Keycloak coverage after merge (#1032) (#1043)",
+          "timestamp": "2026-12-24T08:30:58Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/01eadc027c2f69680fb2a0dbc1dd3a008146a2d9"
+        },
+        "date": 1798102163951,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 81.49734084308147,
+            "unit": "ns",
+            "range": "± 1.4422667265661697",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 88.13688522577286,
+            "unit": "ns",
+            "range": "± 1.7840070413068432",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 741.4780268669128,
+            "unit": "ns",
+            "range": "± 10.099651238232015",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 757.9376730237689,
+            "unit": "ns",
+            "range": "± 9.533097159747943",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7387.31068611145,
+            "unit": "ns",
+            "range": "± 206.84951421106058",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 7590.413772583008,
+            "unit": "ns",
+            "range": "± 133.20999124893797",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "01eadc027c2f69680fb2a0dbc1dd3a008146a2d9",
+          "message": "fix(ci): retain native Keycloak coverage after merge (#1032) (#1043)",
+          "timestamp": "2026-12-24T08:30:58Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/01eadc027c2f69680fb2a0dbc1dd3a008146a2d9"
+        },
+        "date": 1798102163951,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 78.49347126483917,
+            "unit": "ns",
+            "range": "± 0.66988081055882",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 87.29002310335636,
+            "unit": "ns",
+            "range": "± 0.8398876125386676",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 731.9721392393112,
+            "unit": "ns",
+            "range": "± 11.23909139336135",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 801.9843831062317,
+            "unit": "ns",
+            "range": "± 9.276669912469226",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7233.242793083191,
+            "unit": "ns",
+            "range": "± 113.39777849495536",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 7766.47843170166,
+            "unit": "ns",
+            "range": "± 132.15547699818748",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "01eadc027c2f69680fb2a0dbc1dd3a008146a2d9",
+          "message": "fix(ci): retain native Keycloak coverage after merge (#1032) (#1043)",
+          "timestamp": "2026-12-24T08:30:58Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/01eadc027c2f69680fb2a0dbc1dd3a008146a2d9"
+        },
+        "date": 1798102163951,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 906.0499461889267,
+            "unit": "ns",
+            "range": "± 15.888747453653211",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 7797.649717330933,
+            "unit": "ns",
+            "range": "± 103.53451515596997",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 79595.65354919434,
+            "unit": "ns",
+            "range": "± 2033.9948726603475",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "01eadc027c2f69680fb2a0dbc1dd3a008146a2d9",
+          "message": "fix(ci): retain native Keycloak coverage after merge (#1032) (#1043)",
+          "timestamp": "2026-12-24T08:30:58Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/01eadc027c2f69680fb2a0dbc1dd3a008146a2d9"
+        },
+        "date": 1798102163951,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 292293312.81,
+            "unit": "ns",
+            "range": "± 13920828.281994523",
+            "bytesAllocated": 2638184
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 227158900.22,
+            "unit": "ns",
+            "range": "± 10527386.636034684",
+            "bytesAllocated": 2322688
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 197420215.91,
+            "unit": "ns",
+            "range": "± 9146466.904219318",
+            "bytesAllocated": 1290312
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 283560174.71,
+            "unit": "ns",
+            "range": "± 11814991.036764527",
+            "bytesAllocated": 2650896
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 227620207.99,
+            "unit": "ns",
+            "range": "± 9141017.956591263",
+            "bytesAllocated": 2378992
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 215974721.21,
+            "unit": "ns",
+            "range": "± 10113993.770847756",
+            "bytesAllocated": 1318008
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 390505018.19,
+            "unit": "ns",
+            "range": "± 13323973.164434705",
+            "bytesAllocated": 4716712
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 342202099.14,
+            "unit": "ns",
+            "range": "± 16945114.029569488",
+            "bytesAllocated": 4407704
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 320143728.18,
+            "unit": "ns",
+            "range": "± 18690555.93736296",
+            "bytesAllocated": 3366448
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 264702783.07,
+            "unit": "ns",
+            "range": "± 13576521.895083288",
+            "bytesAllocated": 2213752
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 194268883.87,
+            "unit": "ns",
+            "range": "± 6693894.546136673",
+            "bytesAllocated": 1843120
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 204676165.61,
+            "unit": "ns",
+            "range": "± 8291047.413769164",
+            "bytesAllocated": 1419824
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 175705840.67,
+            "unit": "ns",
+            "range": "± 7645157.864813135",
+            "bytesAllocated": 858520
           }
         ]
       }
