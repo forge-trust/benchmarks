@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798102163951,
+  "lastUpdated": 1798111340878,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -155321,6 +155321,531 @@
             "unit": "ns",
             "range": "± 7645157.864813135",
             "bytesAllocated": 858520
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "3e10ce96311520bf03fa45af4cca5730e64de034",
+          "message": "fix(release): deploy docs after optional checks and recover prerelease smoke verification (#1055)\n\nRequire successful direct dependencies for the main Pages job. Validate the published CLI under a bounded archive limit, retain the installed template for preflight, and replay a failed public smoke check against the original protected producer without pushing packages.",
+          "timestamp": "2026-12-24T11:04:44Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/3e10ce96311520bf03fa45af4cca5730e64de034"
+        },
+        "date": 1798111340878,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 194253492.24,
+            "unit": "ns",
+            "range": "± 4405794.465231403",
+            "bytesAllocated": 1860920
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 209259147.43,
+            "unit": "ns",
+            "range": "± 3874227.093850396",
+            "bytesAllocated": 2043840
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "3e10ce96311520bf03fa45af4cca5730e64de034",
+          "message": "fix(release): deploy docs after optional checks and recover prerelease smoke verification (#1055)\n\nRequire successful direct dependencies for the main Pages job. Validate the published CLI under a bounded archive limit, retain the installed template for preflight, and replay a failed public smoke check against the original protected producer without pushing packages.",
+          "timestamp": "2026-12-24T11:04:44Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/3e10ce96311520bf03fa45af4cca5730e64de034"
+        },
+        "date": 1798111340878,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 2.5091417229601314,
+            "unit": "ns",
+            "range": "± 0.0024718140800572557",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 853.169911980629,
+            "unit": "ns",
+            "range": "± 5.232115682916674",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 28.393919570105417,
+            "unit": "ns",
+            "range": "± 0.029672196293751053",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 7485.1184911727905,
+            "unit": "ns",
+            "range": "± 123.29349827074346",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 280.7967757497515,
+            "unit": "ns",
+            "range": "± 0.15613568800242883",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 71825.2771257673,
+            "unit": "ns",
+            "range": "± 61.167861182122095",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "3e10ce96311520bf03fa45af4cca5730e64de034",
+          "message": "fix(release): deploy docs after optional checks and recover prerelease smoke verification (#1055)\n\nRequire successful direct dependencies for the main Pages job. Validate the published CLI under a bounded archive limit, retain the installed template for preflight, and replay a failed public smoke check against the original protected producer without pushing packages.",
+          "timestamp": "2026-12-24T11:04:44Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/3e10ce96311520bf03fa45af4cca5730e64de034"
+        },
+        "date": 1798111340878,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 893.1505373546055,
+            "unit": "ns",
+            "range": "± 2.485958834342001",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 922.4611972570419,
+            "unit": "ns",
+            "range": "± 4.4043294645316875",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 811.6944482326508,
+            "unit": "ns",
+            "range": "± 4.317193199795502",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 7213.1640385219025,
+            "unit": "ns",
+            "range": "± 19.3643173366964",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 8001.971588134766,
+            "unit": "ns",
+            "range": "± 33.38267169942721",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 7300.6484614780975,
+            "unit": "ns",
+            "range": "± 36.475250134869604",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 75761.04725646973,
+            "unit": "ns",
+            "range": "± 1248.9003746130904",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 80999.36442565918,
+            "unit": "ns",
+            "range": "± 660.7080205731022",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 72151.21888950893,
+            "unit": "ns",
+            "range": "± 660.469197738484",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "3e10ce96311520bf03fa45af4cca5730e64de034",
+          "message": "fix(release): deploy docs after optional checks and recover prerelease smoke verification (#1055)\n\nRequire successful direct dependencies for the main Pages job. Validate the published CLI under a bounded archive limit, retain the installed template for preflight, and replay a failed public smoke check against the original protected producer without pushing packages.",
+          "timestamp": "2026-12-24T11:04:44Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/3e10ce96311520bf03fa45af4cca5730e64de034"
+        },
+        "date": 1798111340878,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 84.65452638268471,
+            "unit": "ns",
+            "range": "± 1.4543816829929472",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 92.3565868884325,
+            "unit": "ns",
+            "range": "± 1.2155355324830968",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 848.3555213610331,
+            "unit": "ns",
+            "range": "± 5.439884468262584",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 849.6095407009125,
+            "unit": "ns",
+            "range": "± 14.642718608500797",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8452.792149135044,
+            "unit": "ns",
+            "range": "± 13.926022351149584",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 8008.2268714904785,
+            "unit": "ns",
+            "range": "± 71.15369327563354",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "3e10ce96311520bf03fa45af4cca5730e64de034",
+          "message": "fix(release): deploy docs after optional checks and recover prerelease smoke verification (#1055)\n\nRequire successful direct dependencies for the main Pages job. Validate the published CLI under a bounded archive limit, retain the installed template for preflight, and replay a failed public smoke check against the original protected producer without pushing packages.",
+          "timestamp": "2026-12-24T11:04:44Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/3e10ce96311520bf03fa45af4cca5730e64de034"
+        },
+        "date": 1798111340878,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 87.01196548342705,
+            "unit": "ns",
+            "range": "± 0.3677630022286132",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 95.16805301606655,
+            "unit": "ns",
+            "range": "± 0.8168585095760993",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 775.6124509572983,
+            "unit": "ns",
+            "range": "± 6.397893747956101",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 910.4965747594833,
+            "unit": "ns",
+            "range": "± 16.573134609290857",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7502.160063743591,
+            "unit": "ns",
+            "range": "± 118.87692891570018",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8996.035251617432,
+            "unit": "ns",
+            "range": "± 118.32517178471421",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "3e10ce96311520bf03fa45af4cca5730e64de034",
+          "message": "fix(release): deploy docs after optional checks and recover prerelease smoke verification (#1055)\n\nRequire successful direct dependencies for the main Pages job. Validate the published CLI under a bounded archive limit, retain the installed template for preflight, and replay a failed public smoke check against the original protected producer without pushing packages.",
+          "timestamp": "2026-12-24T11:04:44Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/3e10ce96311520bf03fa45af4cca5730e64de034"
+        },
+        "date": 1798111340878,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1061.4108825411115,
+            "unit": "ns",
+            "range": "± 4.97886959100216",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 9407.735134124756,
+            "unit": "ns",
+            "range": "± 22.228902544949925",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 95923.96414620536,
+            "unit": "ns",
+            "range": "± 180.61547500213044",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "3e10ce96311520bf03fa45af4cca5730e64de034",
+          "message": "fix(release): deploy docs after optional checks and recover prerelease smoke verification (#1055)\n\nRequire successful direct dependencies for the main Pages job. Validate the published CLI under a bounded archive limit, retain the installed template for preflight, and replay a failed public smoke check against the original protected producer without pushing packages.",
+          "timestamp": "2026-12-24T11:04:44Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/3e10ce96311520bf03fa45af4cca5730e64de034"
+        },
+        "date": 1798111340878,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 291409544.13,
+            "unit": "ns",
+            "range": "± 5939427.764161461",
+            "bytesAllocated": 2643152
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 216316328.9,
+            "unit": "ns",
+            "range": "± 3995273.2371709645",
+            "bytesAllocated": 2324424
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 206452985.07,
+            "unit": "ns",
+            "range": "± 3479519.7521357336",
+            "bytesAllocated": 1290112
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 301308405.89,
+            "unit": "ns",
+            "range": "± 4170743.4109352734",
+            "bytesAllocated": 2674752
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 216556237.14,
+            "unit": "ns",
+            "range": "± 4135146.7821358293",
+            "bytesAllocated": 2360488
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 197314483.42,
+            "unit": "ns",
+            "range": "± 3146891.9766986454",
+            "bytesAllocated": 1318912
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 382604496.73,
+            "unit": "ns",
+            "range": "± 7506081.177030325",
+            "bytesAllocated": 4766112
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 315074473.57,
+            "unit": "ns",
+            "range": "± 6919360.2622431815",
+            "bytesAllocated": 4411416
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 290695236.75,
+            "unit": "ns",
+            "range": "± 3194111.4144153884",
+            "bytesAllocated": 3373424
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 249757679.73,
+            "unit": "ns",
+            "range": "± 4437235.958133164",
+            "bytesAllocated": 2215720
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 181736949.58,
+            "unit": "ns",
+            "range": "± 3367615.391571639",
+            "bytesAllocated": 1939872
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 190490256.51,
+            "unit": "ns",
+            "range": "± 2863817.6101967664",
+            "bytesAllocated": 1420576
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 173487876.05,
+            "unit": "ns",
+            "range": "± 6109014.098496013",
+            "bytesAllocated": 972784
           }
         ]
       }
