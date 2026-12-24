@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798071483401,
+  "lastUpdated": 1798076410302,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -151121,6 +151121,531 @@
             "unit": "ns",
             "range": "± 364.58529716867315",
             "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "78a705e9d2fa230b8840897d7e143fcd76154841",
+          "message": "fix(deps): update pnpm to 11.29.1 for Web and CI (#1038)",
+          "timestamp": "2026-12-24T01:23:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/78a705e9d2fa230b8840897d7e143fcd76154841"
+        },
+        "date": 1798076410302,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 156921797.14,
+            "unit": "ns",
+            "range": "± 9236582.029265843",
+            "bytesAllocated": 1959944
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 163063969.26,
+            "unit": "ns",
+            "range": "± 8247717.841622289",
+            "bytesAllocated": 1943240
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "78a705e9d2fa230b8840897d7e143fcd76154841",
+          "message": "fix(deps): update pnpm to 11.29.1 for Web and CI (#1038)",
+          "timestamp": "2026-12-24T01:23:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/78a705e9d2fa230b8840897d7e143fcd76154841"
+        },
+        "date": 1798076410302,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 1.5172278018934386,
+            "unit": "ns",
+            "range": "± 0.02164337969828922",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 556.0458915233612,
+            "unit": "ns",
+            "range": "± 13.565145498747572",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 22.785769697278738,
+            "unit": "ns",
+            "range": "± 0.8760858724480958",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 5213.706142425537,
+            "unit": "ns",
+            "range": "± 92.16726691648574",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 256.52246218919754,
+            "unit": "ns",
+            "range": "± 1.5071494351353072",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 52293.106427873885,
+            "unit": "ns",
+            "range": "± 1145.5594645506098",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "78a705e9d2fa230b8840897d7e143fcd76154841",
+          "message": "fix(deps): update pnpm to 11.29.1 for Web and CI (#1038)",
+          "timestamp": "2026-12-24T01:23:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/78a705e9d2fa230b8840897d7e143fcd76154841"
+        },
+        "date": 1798076410302,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 611.3870676585606,
+            "unit": "ns",
+            "range": "± 6.600677720536874",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 671.4293072223663,
+            "unit": "ns",
+            "range": "± 8.128348696348027",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 565.6438572406769,
+            "unit": "ns",
+            "range": "± 4.091127490177125",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 5194.089528764997,
+            "unit": "ns",
+            "range": "± 66.13097426217169",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 6172.252461433411,
+            "unit": "ns",
+            "range": "± 200.44596399897392",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 5110.327207292829,
+            "unit": "ns",
+            "range": "± 50.22453046273084",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 49950.5344543457,
+            "unit": "ns",
+            "range": "± 814.9516712623007",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 59198.392097473145,
+            "unit": "ns",
+            "range": "± 1608.6681178557274",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 51120.607744489396,
+            "unit": "ns",
+            "range": "± 208.95690927848364",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "78a705e9d2fa230b8840897d7e143fcd76154841",
+          "message": "fix(deps): update pnpm to 11.29.1 for Web and CI (#1038)",
+          "timestamp": "2026-12-24T01:23:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/78a705e9d2fa230b8840897d7e143fcd76154841"
+        },
+        "date": 1798076410302,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 67.78335304558277,
+            "unit": "ns",
+            "range": "± 1.4768562825508513",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 72.9856104850769,
+            "unit": "ns",
+            "range": "± 1.405789398661989",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 635.1756541728973,
+            "unit": "ns",
+            "range": "± 23.945755276601762",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 641.5780111551285,
+            "unit": "ns",
+            "range": "± 3.8288937258924096",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 6235.8664808273315,
+            "unit": "ns",
+            "range": "± 99.69074960322503",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 6518.370909690857,
+            "unit": "ns",
+            "range": "± 205.32291135087104",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "78a705e9d2fa230b8840897d7e143fcd76154841",
+          "message": "fix(deps): update pnpm to 11.29.1 for Web and CI (#1038)",
+          "timestamp": "2026-12-24T01:23:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/78a705e9d2fa230b8840897d7e143fcd76154841"
+        },
+        "date": 1798076410302,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 63.695226771490915,
+            "unit": "ns",
+            "range": "± 1.8458883519929068",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 73.3608820608684,
+            "unit": "ns",
+            "range": "± 1.179421097187216",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 601.8402676582336,
+            "unit": "ns",
+            "range": "± 23.890248019651054",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 672.6435467004776,
+            "unit": "ns",
+            "range": "± 10.606960521030382",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 6087.249534606934,
+            "unit": "ns",
+            "range": "± 204.26344456033843",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 6784.302810668945,
+            "unit": "ns",
+            "range": "± 85.73998372515797",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "78a705e9d2fa230b8840897d7e143fcd76154841",
+          "message": "fix(deps): update pnpm to 11.29.1 for Web and CI (#1038)",
+          "timestamp": "2026-12-24T01:23:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/78a705e9d2fa230b8840897d7e143fcd76154841"
+        },
+        "date": 1798076410302,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 751.2617654800415,
+            "unit": "ns",
+            "range": "± 13.42314227519921",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 7053.661973953247,
+            "unit": "ns",
+            "range": "± 106.04567536929478",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 65062.08335876465,
+            "unit": "ns",
+            "range": "± 576.8129254612257",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "78a705e9d2fa230b8840897d7e143fcd76154841",
+          "message": "fix(deps): update pnpm to 11.29.1 for Web and CI (#1038)",
+          "timestamp": "2026-12-24T01:23:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/78a705e9d2fa230b8840897d7e143fcd76154841"
+        },
+        "date": 1798076410302,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 267449379.62,
+            "unit": "ns",
+            "range": "± 10007583.001235953",
+            "bytesAllocated": 2641128
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 198704603.34,
+            "unit": "ns",
+            "range": "± 10618364.72984763",
+            "bytesAllocated": 2422248
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 192026523.11,
+            "unit": "ns",
+            "range": "± 8221099.538244686",
+            "bytesAllocated": 1271248
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 268692198.16,
+            "unit": "ns",
+            "range": "± 12767056.62827748",
+            "bytesAllocated": 2633056
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 188615644.55,
+            "unit": "ns",
+            "range": "± 8601211.674486594",
+            "bytesAllocated": 2379016
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 172576443.49,
+            "unit": "ns",
+            "range": "± 9115604.417240782",
+            "bytesAllocated": 1316736
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 347776337.54,
+            "unit": "ns",
+            "range": "± 18826781.70765995",
+            "bytesAllocated": 4718616
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 287220610.51,
+            "unit": "ns",
+            "range": "± 18582389.737897076",
+            "bytesAllocated": 4428568
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 268972523.06,
+            "unit": "ns",
+            "range": "± 17723069.943487618",
+            "bytesAllocated": 3404872
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 223384437.68,
+            "unit": "ns",
+            "range": "± 14700394.557114203",
+            "bytesAllocated": 2214032
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 161895853.19,
+            "unit": "ns",
+            "range": "± 9913440.124161491",
+            "bytesAllocated": 1939688
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 162944037.1,
+            "unit": "ns",
+            "range": "± 8514617.439181121",
+            "bytesAllocated": 1402928
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 144135246.67,
+            "unit": "ns",
+            "range": "± 10894949.462045142",
+            "bytesAllocated": 861080
           }
         ]
       }
