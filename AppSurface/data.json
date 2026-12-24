@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798086998440,
+  "lastUpdated": 1798090088975,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -152696,6 +152696,531 @@
             "unit": "ns",
             "range": "± 3000.376838461562",
             "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "349f8835e4d68133b51ec7bda8c2a915a3c4f3fa",
+          "message": "build(deps): update gRPC, Secret Manager, CliFx and Scalar (#1039)",
+          "timestamp": "2026-12-24T05:10:36Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/349f8835e4d68133b51ec7bda8c2a915a3c4f3fa"
+        },
+        "date": 1798090088975,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 181134782.04,
+            "unit": "ns",
+            "range": "± 3293035.302603286",
+            "bytesAllocated": 1843216
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 188742872.08,
+            "unit": "ns",
+            "range": "± 2587447.7245208947",
+            "bytesAllocated": 2026752
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "349f8835e4d68133b51ec7bda8c2a915a3c4f3fa",
+          "message": "build(deps): update gRPC, Secret Manager, CliFx and Scalar (#1039)",
+          "timestamp": "2026-12-24T05:10:36Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/349f8835e4d68133b51ec7bda8c2a915a3c4f3fa"
+        },
+        "date": 1798090088975,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 2.510572221662317,
+            "unit": "ns",
+            "range": "± 0.002270257567975898",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 835.1334623609271,
+            "unit": "ns",
+            "range": "± 4.88040246933925",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 28.373092732259206,
+            "unit": "ns",
+            "range": "± 0.027199699311555182",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 7441.314199447632,
+            "unit": "ns",
+            "range": "± 95.38764480388919",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 281.2256392751421,
+            "unit": "ns",
+            "range": "± 0.4317950115066941",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 71906.40049525669,
+            "unit": "ns",
+            "range": "± 263.62786413862153",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "349f8835e4d68133b51ec7bda8c2a915a3c4f3fa",
+          "message": "build(deps): update gRPC, Secret Manager, CliFx and Scalar (#1039)",
+          "timestamp": "2026-12-24T05:10:36Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/349f8835e4d68133b51ec7bda8c2a915a3c4f3fa"
+        },
+        "date": 1798090088975,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 812.118730545044,
+            "unit": "ns",
+            "range": "± 4.844696485942681",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 919.1577637536185,
+            "unit": "ns",
+            "range": "± 7.006966397340562",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 818.2473072324481,
+            "unit": "ns",
+            "range": "± 5.288027518918053",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 7448.976643562317,
+            "unit": "ns",
+            "range": "± 38.511920346557076",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 8259.048021589007,
+            "unit": "ns",
+            "range": "± 26.308235928615666",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 7480.95061819894,
+            "unit": "ns",
+            "range": "± 67.44987144355213",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 74485.14533996582,
+            "unit": "ns",
+            "range": "± 289.1856466076882",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 80678.69440569196,
+            "unit": "ns",
+            "range": "± 346.7660928258949",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 72704.61905343192,
+            "unit": "ns",
+            "range": "± 234.51095084477913",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "349f8835e4d68133b51ec7bda8c2a915a3c4f3fa",
+          "message": "build(deps): update gRPC, Secret Manager, CliFx and Scalar (#1039)",
+          "timestamp": "2026-12-24T05:10:36Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/349f8835e4d68133b51ec7bda8c2a915a3c4f3fa"
+        },
+        "date": 1798090088975,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 84.70343135297298,
+            "unit": "ns",
+            "range": "± 1.640722568040443",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 93.430819272995,
+            "unit": "ns",
+            "range": "± 2.089622885807401",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 836.8663712739944,
+            "unit": "ns",
+            "range": "± 10.881461342605348",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 932.8328030109406,
+            "unit": "ns",
+            "range": "± 13.222733100010243",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8436.594863891602,
+            "unit": "ns",
+            "range": "± 67.00905719475392",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 8011.550067901611,
+            "unit": "ns",
+            "range": "± 116.83622166265778",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "349f8835e4d68133b51ec7bda8c2a915a3c4f3fa",
+          "message": "build(deps): update gRPC, Secret Manager, CliFx and Scalar (#1039)",
+          "timestamp": "2026-12-24T05:10:36Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/349f8835e4d68133b51ec7bda8c2a915a3c4f3fa"
+        },
+        "date": 1798090088975,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1072.2499351501465,
+            "unit": "ns",
+            "range": "± 7.890924453562695",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 9363.131177902222,
+            "unit": "ns",
+            "range": "± 58.60018577643564",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 102643.80095563616,
+            "unit": "ns",
+            "range": "± 538.6434959532803",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "349f8835e4d68133b51ec7bda8c2a915a3c4f3fa",
+          "message": "build(deps): update gRPC, Secret Manager, CliFx and Scalar (#1039)",
+          "timestamp": "2026-12-24T05:10:36Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/349f8835e4d68133b51ec7bda8c2a915a3c4f3fa"
+        },
+        "date": 1798090088975,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 82.2138888835907,
+            "unit": "ns",
+            "range": "± 1.2140228443040715",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 104.09117630124092,
+            "unit": "ns",
+            "range": "± 1.7824872197578105",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 842.9366388320923,
+            "unit": "ns",
+            "range": "± 5.510996664057876",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 903.7528814588275,
+            "unit": "ns",
+            "range": "± 3.995336292008879",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7763.902414321899,
+            "unit": "ns",
+            "range": "± 84.89943884486571",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8760.815725326538,
+            "unit": "ns",
+            "range": "± 158.32853821717265",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "349f8835e4d68133b51ec7bda8c2a915a3c4f3fa",
+          "message": "build(deps): update gRPC, Secret Manager, CliFx and Scalar (#1039)",
+          "timestamp": "2026-12-24T05:10:36Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/349f8835e4d68133b51ec7bda8c2a915a3c4f3fa"
+        },
+        "date": 1798090088975,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 304549372.52,
+            "unit": "ns",
+            "range": "± 7020144.247595348",
+            "bytesAllocated": 2641544
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 225490327.55,
+            "unit": "ns",
+            "range": "± 4713655.432645771",
+            "bytesAllocated": 2320792
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 210183103.76,
+            "unit": "ns",
+            "range": "± 4245113.569295545",
+            "bytesAllocated": 1290832
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 298881489.14,
+            "unit": "ns",
+            "range": "± 5922632.468784267",
+            "bytesAllocated": 2676760
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 223735416.93,
+            "unit": "ns",
+            "range": "± 4915515.936859706",
+            "bytesAllocated": 2380048
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 207034044.94,
+            "unit": "ns",
+            "range": "± 4702929.2353374995",
+            "bytesAllocated": 1298560
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 396743215.44,
+            "unit": "ns",
+            "range": "± 6349014.855239954",
+            "bytesAllocated": 4713416
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 324381632.73,
+            "unit": "ns",
+            "range": "± 6505525.502436756",
+            "bytesAllocated": 4435848
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 303060021.62,
+            "unit": "ns",
+            "range": "± 8339322.2632775325",
+            "bytesAllocated": 3390528
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 253924538.39,
+            "unit": "ns",
+            "range": "± 6565140.4758066265",
+            "bytesAllocated": 2198968
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 184673479.86,
+            "unit": "ns",
+            "range": "± 4061907.467569256",
+            "bytesAllocated": 1855864
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 190274443.41,
+            "unit": "ns",
+            "range": "± 4565065.913639695",
+            "bytesAllocated": 1430688
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 162479850.62,
+            "unit": "ns",
+            "range": "± 3349819.975599379",
+            "bytesAllocated": 870352
           }
         ]
       }
