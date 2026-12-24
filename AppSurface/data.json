@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798129798680,
+  "lastUpdated": 1798130598870,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -157421,6 +157421,531 @@
             "unit": "ns",
             "range": "± 4058265.3020693576",
             "bytesAllocated": 860256
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8bd59b22ea241c02ce40b75faf07d05d5c652de0",
+          "message": "test(evidence): qualify output parent substitution and allocation cancellation on Linux (#779) (#1049)",
+          "timestamp": "2026-12-24T16:11:11Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/8bd59b22ea241c02ce40b75faf07d05d5c652de0"
+        },
+        "date": 1798130598870,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 231546601.97,
+            "unit": "ns",
+            "range": "± 2398366.147720604",
+            "bytesAllocated": 1859928
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 243690936.03,
+            "unit": "ns",
+            "range": "± 3470287.9485576344",
+            "bytesAllocated": 2042400
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8bd59b22ea241c02ce40b75faf07d05d5c652de0",
+          "message": "test(evidence): qualify output parent substitution and allocation cancellation on Linux (#779) (#1049)",
+          "timestamp": "2026-12-24T16:11:11Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/8bd59b22ea241c02ce40b75faf07d05d5c652de0"
+        },
+        "date": 1798130598870,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 1074.3961097172328,
+            "unit": "ns",
+            "range": "± 3.3644590320291834",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1207.7763898032051,
+            "unit": "ns",
+            "range": "± 6.773045489918071",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 1112.7999681745257,
+            "unit": "ns",
+            "range": "± 4.010852325819777",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 10213.942859649658,
+            "unit": "ns",
+            "range": "± 75.7676724744508",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 11397.883865356445,
+            "unit": "ns",
+            "range": "± 78.88887049089156",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 9567.178327287946,
+            "unit": "ns",
+            "range": "± 28.221931623376882",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 95817.50039672852,
+            "unit": "ns",
+            "range": "± 660.9564997303356",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 107606.55989074707,
+            "unit": "ns",
+            "range": "± 501.73940573710155",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 95881.74800109863,
+            "unit": "ns",
+            "range": "± 497.36878760390067",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8bd59b22ea241c02ce40b75faf07d05d5c652de0",
+          "message": "test(evidence): qualify output parent substitution and allocation cancellation on Linux (#779) (#1049)",
+          "timestamp": "2026-12-24T16:11:11Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/8bd59b22ea241c02ce40b75faf07d05d5c652de0"
+        },
+        "date": 1798130598870,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.2435523314135417,
+            "unit": "ns",
+            "range": "± 0.005216452623153581",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 1088.047069311142,
+            "unit": "ns",
+            "range": "± 3.64555504569079",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 36.76772378385067,
+            "unit": "ns",
+            "range": "± 0.21918092839155942",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 9370.413266863141,
+            "unit": "ns",
+            "range": "± 24.682513295137102",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 363.8488745689392,
+            "unit": "ns",
+            "range": "± 2.5594823388358896",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 99469.76881408691,
+            "unit": "ns",
+            "range": "± 824.4575542344953",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8bd59b22ea241c02ce40b75faf07d05d5c652de0",
+          "message": "test(evidence): qualify output parent substitution and allocation cancellation on Linux (#779) (#1049)",
+          "timestamp": "2026-12-24T16:11:11Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/8bd59b22ea241c02ce40b75faf07d05d5c652de0"
+        },
+        "date": 1798130598870,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 114.86821971833706,
+            "unit": "ns",
+            "range": "± 2.352725932146128",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 124.00346449017525,
+            "unit": "ns",
+            "range": "± 3.8718190473664804",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1114.134881734848,
+            "unit": "ns",
+            "range": "± 10.328368080991513",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1080.4756562709808,
+            "unit": "ns",
+            "range": "± 8.341869656518915",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 10587.085174560547,
+            "unit": "ns",
+            "range": "± 353.9356113502026",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10584.84036908831,
+            "unit": "ns",
+            "range": "± 59.68613187357555",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8bd59b22ea241c02ce40b75faf07d05d5c652de0",
+          "message": "test(evidence): qualify output parent substitution and allocation cancellation on Linux (#779) (#1049)",
+          "timestamp": "2026-12-24T16:11:11Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/8bd59b22ea241c02ce40b75faf07d05d5c652de0"
+        },
+        "date": 1798130598870,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 101.81681016087532,
+            "unit": "ns",
+            "range": "± 1.5037209566728937",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 117.14442144121442,
+            "unit": "ns",
+            "range": "± 0.9413430964031637",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1077.3186078071594,
+            "unit": "ns",
+            "range": "± 16.825636266868873",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1144.802994966507,
+            "unit": "ns",
+            "range": "± 19.16239931880487",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9765.586490631104,
+            "unit": "ns",
+            "range": "± 175.28468851440186",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 11295.958275931222,
+            "unit": "ns",
+            "range": "± 137.16085459816142",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8bd59b22ea241c02ce40b75faf07d05d5c652de0",
+          "message": "test(evidence): qualify output parent substitution and allocation cancellation on Linux (#779) (#1049)",
+          "timestamp": "2026-12-24T16:11:11Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/8bd59b22ea241c02ce40b75faf07d05d5c652de0"
+        },
+        "date": 1798130598870,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1451.7455160617828,
+            "unit": "ns",
+            "range": "± 10.181131089280427",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 12386.5368913923,
+            "unit": "ns",
+            "range": "± 60.06457898974784",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 126692.97101702009,
+            "unit": "ns",
+            "range": "± 649.1744393415918",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8bd59b22ea241c02ce40b75faf07d05d5c652de0",
+          "message": "test(evidence): qualify output parent substitution and allocation cancellation on Linux (#779) (#1049)",
+          "timestamp": "2026-12-24T16:11:11Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/8bd59b22ea241c02ce40b75faf07d05d5c652de0"
+        },
+        "date": 1798130598870,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 371941176.72,
+            "unit": "ns",
+            "range": "± 4454326.554386334",
+            "bytesAllocated": 2644728
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 281077820.75,
+            "unit": "ns",
+            "range": "± 3565149.882423314",
+            "bytesAllocated": 2322952
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 260285598.6,
+            "unit": "ns",
+            "range": "± 5135290.255089201",
+            "bytesAllocated": 1287816
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 372554265.02,
+            "unit": "ns",
+            "range": "± 5493957.380314029",
+            "bytesAllocated": 2644544
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 276956485.55,
+            "unit": "ns",
+            "range": "± 3107201.2113040774",
+            "bytesAllocated": 2478656
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 259022606.53,
+            "unit": "ns",
+            "range": "± 3943834.9789175647",
+            "bytesAllocated": 1315976
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 496478875.28,
+            "unit": "ns",
+            "range": "± 10365745.961660419",
+            "bytesAllocated": 4736952
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 405116613.17,
+            "unit": "ns",
+            "range": "± 5770932.335470325",
+            "bytesAllocated": 4451616
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 377522179.83,
+            "unit": "ns",
+            "range": "± 4423176.683584141",
+            "bytesAllocated": 3371952
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 322815453,
+            "unit": "ns",
+            "range": "± 4444872.971565268",
+            "bytesAllocated": 2216624
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 236975865.26,
+            "unit": "ns",
+            "range": "± 3291548.703461169",
+            "bytesAllocated": 1951936
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 242717581.97,
+            "unit": "ns",
+            "range": "± 3752848.8979421784",
+            "bytesAllocated": 1404168
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 208587138.74,
+            "unit": "ns",
+            "range": "± 3543716.1809977805",
+            "bytesAllocated": 873632
           }
         ]
       }
