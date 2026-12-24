@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798128872963,
+  "lastUpdated": 1798129798680,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -156896,6 +156896,531 @@
             "unit": "ns",
             "range": "± 3013818.8197017424",
             "bytesAllocated": 840856
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "0c70dc5c91f25f8639dc990c93654f1731e26929",
+          "message": "build(deps): update the .NET test SDK and test loggers (#1056)",
+          "timestamp": "2026-12-24T16:04:06Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/0c70dc5c91f25f8639dc990c93654f1731e26929"
+        },
+        "date": 1798129798680,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6973P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 181759618.23,
+            "unit": "ns",
+            "range": "± 5703375.854889042",
+            "bytesAllocated": 1845880
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 193553708.71,
+            "unit": "ns",
+            "range": "± 6515272.5974433385",
+            "bytesAllocated": 2036208
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "0c70dc5c91f25f8639dc990c93654f1731e26929",
+          "message": "build(deps): update the .NET test SDK and test loggers (#1056)",
+          "timestamp": "2026-12-24T16:04:06Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/0c70dc5c91f25f8639dc990c93654f1731e26929"
+        },
+        "date": 1798129798680,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6973P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 726.3088006973267,
+            "unit": "ns",
+            "range": "± 16.289109670390133",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 819.3628494739532,
+            "unit": "ns",
+            "range": "± 21.95738813273622",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 728.6817742586136,
+            "unit": "ns",
+            "range": "± 17.56085535420491",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 6386.315686907087,
+            "unit": "ns",
+            "range": "± 46.2771019308787",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 7129.185482978821,
+            "unit": "ns",
+            "range": "± 120.92298143894008",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 6451.339561462402,
+            "unit": "ns",
+            "range": "± 164.6924647334511",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 62590.15978240967,
+            "unit": "ns",
+            "range": "± 2326.191056274485",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 71653.98753356934,
+            "unit": "ns",
+            "range": "± 2266.9782772113035",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 64145.937423706055,
+            "unit": "ns",
+            "range": "± 2397.6550513262923",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "0c70dc5c91f25f8639dc990c93654f1731e26929",
+          "message": "build(deps): update the .NET test SDK and test loggers (#1056)",
+          "timestamp": "2026-12-24T16:04:06Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/0c70dc5c91f25f8639dc990c93654f1731e26929"
+        },
+        "date": 1798129798680,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6973P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.2234914302825928,
+            "unit": "ns",
+            "range": "± 0.02314766581766298",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 720.1858341693878,
+            "unit": "ns",
+            "range": "± 35.782999453081416",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 34.866223111748695,
+            "unit": "ns",
+            "range": "± 1.704445173441601",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 6545.555272102356,
+            "unit": "ns",
+            "range": "± 182.1965371395251",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 284.8382621407509,
+            "unit": "ns",
+            "range": "± 7.975166210233503",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 64013.75923156738,
+            "unit": "ns",
+            "range": "± 2044.3966596465539",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "0c70dc5c91f25f8639dc990c93654f1731e26929",
+          "message": "build(deps): update the .NET test SDK and test loggers (#1056)",
+          "timestamp": "2026-12-24T16:04:06Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/0c70dc5c91f25f8639dc990c93654f1731e26929"
+        },
+        "date": 1798129798680,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6973P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 93.96959064688001,
+            "unit": "ns",
+            "range": "± 0.7208361010922463",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 96.15013401210308,
+            "unit": "ns",
+            "range": "± 3.3792706850357086",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 829.6451443433762,
+            "unit": "ns",
+            "range": "± 25.627922217113603",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 711.7811031341553,
+            "unit": "ns",
+            "range": "± 18.005901930038373",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8247.194091796875,
+            "unit": "ns",
+            "range": "± 118.32359276881384",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 7618.6473751068115,
+            "unit": "ns",
+            "range": "± 377.43967182789396",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "0c70dc5c91f25f8639dc990c93654f1731e26929",
+          "message": "build(deps): update the .NET test SDK and test loggers (#1056)",
+          "timestamp": "2026-12-24T16:04:06Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/0c70dc5c91f25f8639dc990c93654f1731e26929"
+        },
+        "date": 1798129798680,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6973P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 80.24802395701408,
+            "unit": "ns",
+            "range": "± 3.6059883172548735",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 89.12428596615791,
+            "unit": "ns",
+            "range": "± 3.734292254593232",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 772.0617122650146,
+            "unit": "ns",
+            "range": "± 18.819609780173504",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 779.5563389062881,
+            "unit": "ns",
+            "range": "± 39.348034815604926",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 6162.0217208862305,
+            "unit": "ns",
+            "range": "± 52.95580127257352",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8726.8010597229,
+            "unit": "ns",
+            "range": "± 471.18950526284686",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "0c70dc5c91f25f8639dc990c93654f1731e26929",
+          "message": "build(deps): update the .NET test SDK and test loggers (#1056)",
+          "timestamp": "2026-12-24T16:04:06Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/0c70dc5c91f25f8639dc990c93654f1731e26929"
+        },
+        "date": 1798129798680,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6973P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 945.7943078279495,
+            "unit": "ns",
+            "range": "± 12.205363407075023",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 8578.386169433594,
+            "unit": "ns",
+            "range": "± 351.5177566271899",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 78317.06113978794,
+            "unit": "ns",
+            "range": "± 1219.474557439924",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "0c70dc5c91f25f8639dc990c93654f1731e26929",
+          "message": "build(deps): update the .NET test SDK and test loggers (#1056)",
+          "timestamp": "2026-12-24T16:04:06Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/0c70dc5c91f25f8639dc990c93654f1731e26929"
+        },
+        "date": 1798129798680,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6973P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 275129452.01,
+            "unit": "ns",
+            "range": "± 13837133.582835305",
+            "bytesAllocated": 2641176
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 213063063.15,
+            "unit": "ns",
+            "range": "± 6032631.099395268",
+            "bytesAllocated": 2323864
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 196692191.86,
+            "unit": "ns",
+            "range": "± 4958623.199008733",
+            "bytesAllocated": 1290072
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 284751884.92,
+            "unit": "ns",
+            "range": "± 7918941.239411878",
+            "bytesAllocated": 2649840
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 215601273.43,
+            "unit": "ns",
+            "range": "± 5868782.253802444",
+            "bytesAllocated": 2372064
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 201158696.58,
+            "unit": "ns",
+            "range": "± 4652759.584752046",
+            "bytesAllocated": 1317448
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 384295451.75,
+            "unit": "ns",
+            "range": "± 10450790.11927713",
+            "bytesAllocated": 4737360
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 322069847.47,
+            "unit": "ns",
+            "range": "± 9601495.199669275",
+            "bytesAllocated": 4413816
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 307010748.7,
+            "unit": "ns",
+            "range": "± 10662625.225525698",
+            "bytesAllocated": 3379408
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 250732485.38,
+            "unit": "ns",
+            "range": "± 6640771.0184145",
+            "bytesAllocated": 2216696
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 180459918.88,
+            "unit": "ns",
+            "range": "± 6914265.713329901",
+            "bytesAllocated": 1853728
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 185701219.32,
+            "unit": "ns",
+            "range": "± 4375235.402026284",
+            "bytesAllocated": 1334448
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 162020290.24,
+            "unit": "ns",
+            "range": "± 4058265.3020693576",
+            "bytesAllocated": 860256
           }
         ]
       }
