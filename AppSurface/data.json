@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798130598870,
+  "lastUpdated": 1798133940891,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -157946,6 +157946,531 @@
             "unit": "ns",
             "range": "± 3543716.1809977805",
             "bytesAllocated": 873632
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "651809f9a9b85272541c9aec50e3402887f42cdd",
+          "message": "build(deps): update PostgreSQL testing to Testcontainers 4.17.0 (#1057)",
+          "timestamp": "2026-12-24T17:21:32Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/651809f9a9b85272541c9aec50e3402887f42cdd"
+        },
+        "date": 1798133940891,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 191361532.53,
+            "unit": "ns",
+            "range": "± 8912026.73600736",
+            "bytesAllocated": 1864064
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 199949010.86,
+            "unit": "ns",
+            "range": "± 5654042.709916516",
+            "bytesAllocated": 1940000
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "651809f9a9b85272541c9aec50e3402887f42cdd",
+          "message": "build(deps): update PostgreSQL testing to Testcontainers 4.17.0 (#1057)",
+          "timestamp": "2026-12-24T17:21:32Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/651809f9a9b85272541c9aec50e3402887f42cdd"
+        },
+        "date": 1798133940891,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 812.1403760910034,
+            "unit": "ns",
+            "range": "± 2.2617134482621184",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 912.7882475852966,
+            "unit": "ns",
+            "range": "± 4.2951689557474175",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 817.3648609433856,
+            "unit": "ns",
+            "range": "± 1.6607861940298825",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 7319.24193246024,
+            "unit": "ns",
+            "range": "± 13.383459384529477",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 7968.2618408203125,
+            "unit": "ns",
+            "range": "± 14.506045904242619",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 7230.273287773132,
+            "unit": "ns",
+            "range": "± 29.014823922896856",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 75953.36778259277,
+            "unit": "ns",
+            "range": "± 1260.3685099927068",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 82239.72903878348,
+            "unit": "ns",
+            "range": "± 145.21538029307513",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 73104.33993530273,
+            "unit": "ns",
+            "range": "± 372.29001126424106",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "651809f9a9b85272541c9aec50e3402887f42cdd",
+          "message": "build(deps): update PostgreSQL testing to Testcontainers 4.17.0 (#1057)",
+          "timestamp": "2026-12-24T17:21:32Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/651809f9a9b85272541c9aec50e3402887f42cdd"
+        },
+        "date": 1798133940891,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 2.5109091671183705,
+            "unit": "ns",
+            "range": "± 0.002513529910846018",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 830.0921069383621,
+            "unit": "ns",
+            "range": "± 6.3355820408142325",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 28.400831827095576,
+            "unit": "ns",
+            "range": "± 0.017548462332039483",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 7524.301707676479,
+            "unit": "ns",
+            "range": "± 22.007407258078135",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 280.8707755633763,
+            "unit": "ns",
+            "range": "± 0.25316822561673025",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 73219.05628967285,
+            "unit": "ns",
+            "range": "± 337.15017754747987",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "651809f9a9b85272541c9aec50e3402887f42cdd",
+          "message": "build(deps): update PostgreSQL testing to Testcontainers 4.17.0 (#1057)",
+          "timestamp": "2026-12-24T17:21:32Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/651809f9a9b85272541c9aec50e3402887f42cdd"
+        },
+        "date": 1798133940891,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 85.8011875897646,
+            "unit": "ns",
+            "range": "± 0.7259065626829686",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 92.87478997877666,
+            "unit": "ns",
+            "range": "± 0.20712533997876922",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 824.469445501055,
+            "unit": "ns",
+            "range": "± 3.0917016508125843",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 836.689985871315,
+            "unit": "ns",
+            "range": "± 4.701723291431461",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8409.945878982544,
+            "unit": "ns",
+            "range": "± 77.78360957496854",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 7996.292640686035,
+            "unit": "ns",
+            "range": "± 135.09982658134123",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "651809f9a9b85272541c9aec50e3402887f42cdd",
+          "message": "build(deps): update PostgreSQL testing to Testcontainers 4.17.0 (#1057)",
+          "timestamp": "2026-12-24T17:21:32Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/651809f9a9b85272541c9aec50e3402887f42cdd"
+        },
+        "date": 1798133940891,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 80.70906791090965,
+            "unit": "ns",
+            "range": "± 0.3943758950326908",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 95.37550595402718,
+            "unit": "ns",
+            "range": "± 1.5032508238670663",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 754.0016899108887,
+            "unit": "ns",
+            "range": "± 6.987294194793172",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 890.5344836371286,
+            "unit": "ns",
+            "range": "± 7.415712421352602",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7503.216288975307,
+            "unit": "ns",
+            "range": "± 50.861155079411645",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8868.345310211182,
+            "unit": "ns",
+            "range": "± 21.290542722077905",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "651809f9a9b85272541c9aec50e3402887f42cdd",
+          "message": "build(deps): update PostgreSQL testing to Testcontainers 4.17.0 (#1057)",
+          "timestamp": "2026-12-24T17:21:32Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/651809f9a9b85272541c9aec50e3402887f42cdd"
+        },
+        "date": 1798133940891,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1054.8917827606201,
+            "unit": "ns",
+            "range": "± 6.767250945041189",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 9242.969295501709,
+            "unit": "ns",
+            "range": "± 58.199693758114044",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 90329.71730041504,
+            "unit": "ns",
+            "range": "± 354.37290516391454",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "651809f9a9b85272541c9aec50e3402887f42cdd",
+          "message": "build(deps): update PostgreSQL testing to Testcontainers 4.17.0 (#1057)",
+          "timestamp": "2026-12-24T17:21:32Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/651809f9a9b85272541c9aec50e3402887f42cdd"
+        },
+        "date": 1798133940891,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 286351130.34,
+            "unit": "ns",
+            "range": "± 4688993.3002381325",
+            "bytesAllocated": 2641696
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 213037596.17,
+            "unit": "ns",
+            "range": "± 3239368.831610728",
+            "bytesAllocated": 2323896
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 196193609.15,
+            "unit": "ns",
+            "range": "± 2738551.9677941995",
+            "bytesAllocated": 1289400
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 290327941.21,
+            "unit": "ns",
+            "range": "± 5221299.610274103",
+            "bytesAllocated": 2652144
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 215166850.49,
+            "unit": "ns",
+            "range": "± 4862982.786044905",
+            "bytesAllocated": 2361944
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 202492119.8,
+            "unit": "ns",
+            "range": "± 6493115.571918867",
+            "bytesAllocated": 1317064
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 398610008.17,
+            "unit": "ns",
+            "range": "± 20887742.858479388",
+            "bytesAllocated": 4733408
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 314646602.99,
+            "unit": "ns",
+            "range": "± 7613230.298819945",
+            "bytesAllocated": 4418816
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 304293497.23,
+            "unit": "ns",
+            "range": "± 15849656.232773114",
+            "bytesAllocated": 3392184
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 256190547.5,
+            "unit": "ns",
+            "range": "± 9873289.055713724",
+            "bytesAllocated": 2201904
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 185552950.37,
+            "unit": "ns",
+            "range": "± 7051367.2757066805",
+            "bytesAllocated": 1837896
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 191270841.85,
+            "unit": "ns",
+            "range": "± 5831568.052850744",
+            "bytesAllocated": 1417144
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 162320585.26,
+            "unit": "ns",
+            "range": "± 3104426.73887562",
+            "bytesAllocated": 873520
           }
         ]
       }
