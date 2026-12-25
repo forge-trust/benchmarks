@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798181765309,
+  "lastUpdated": 1798192533503,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -161096,6 +161096,531 @@
             "unit": "ns",
             "range": "± 2420932.735853317",
             "bytesAllocated": 861208
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c3cf0e29848ca7ee0c963d1e2e167d19d4036d51",
+          "message": "feat(keycloak): support supervised PostgreSQL workloads in public AppHosts (#1061)\n\nRefs #1007.",
+          "timestamp": "2026-12-25T09:38:17Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c3cf0e29848ca7ee0c963d1e2e167d19d4036d51"
+        },
+        "date": 1798192533503,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6973P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 158150964.33,
+            "unit": "ns",
+            "range": "± 7987422.409703086",
+            "bytesAllocated": 1860648
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 164979131.52,
+            "unit": "ns",
+            "range": "± 4656415.363306975",
+            "bytesAllocated": 1946208
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c3cf0e29848ca7ee0c963d1e2e167d19d4036d51",
+          "message": "feat(keycloak): support supervised PostgreSQL workloads in public AppHosts (#1061)\n\nRefs #1007.",
+          "timestamp": "2026-12-25T09:38:17Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c3cf0e29848ca7ee0c963d1e2e167d19d4036d51"
+        },
+        "date": 1798192533503,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6973P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 706.3684278726578,
+            "unit": "ns",
+            "range": "± 18.009059751828488",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 768.1568093299866,
+            "unit": "ns",
+            "range": "± 3.8505933629527527",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 690.1600403785706,
+            "unit": "ns",
+            "range": "± 8.912356011293166",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 6285.05251566569,
+            "unit": "ns",
+            "range": "± 27.86950928440532",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 6659.287908554077,
+            "unit": "ns",
+            "range": "± 76.34118832724629",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 6073.904178619385,
+            "unit": "ns",
+            "range": "± 244.04542192287866",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 63664.49367523193,
+            "unit": "ns",
+            "range": "± 2033.5707055658067",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 64578.76867675781,
+            "unit": "ns",
+            "range": "± 1622.549513473019",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 57424.55796305338,
+            "unit": "ns",
+            "range": "± 413.9191376844483",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c3cf0e29848ca7ee0c963d1e2e167d19d4036d51",
+          "message": "feat(keycloak): support supervised PostgreSQL workloads in public AppHosts (#1061)\n\nRefs #1007.",
+          "timestamp": "2026-12-25T09:38:17Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c3cf0e29848ca7ee0c963d1e2e167d19d4036d51"
+        },
+        "date": 1798192533503,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6973P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 254087823.56,
+            "unit": "ns",
+            "range": "± 10583284.25712152",
+            "bytesAllocated": 2640272
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 192129735.21,
+            "unit": "ns",
+            "range": "± 10317721.73217516",
+            "bytesAllocated": 2323712
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 175064776.44,
+            "unit": "ns",
+            "range": "± 3984916.1025201553",
+            "bytesAllocated": 1272504
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 253819755.65,
+            "unit": "ns",
+            "range": "± 9206711.382829316",
+            "bytesAllocated": 2650296
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 188669615.67,
+            "unit": "ns",
+            "range": "± 6970417.694067193",
+            "bytesAllocated": 2378208
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 172124731.6,
+            "unit": "ns",
+            "range": "± 6916721.745853809",
+            "bytesAllocated": 1394256
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 340141845.93,
+            "unit": "ns",
+            "range": "± 14680583.886461494",
+            "bytesAllocated": 4743288
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 285696743.86,
+            "unit": "ns",
+            "range": "± 11910968.640834032",
+            "bytesAllocated": 4438648
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 265772298.42,
+            "unit": "ns",
+            "range": "± 7949993.732404722",
+            "bytesAllocated": 3368048
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 213138191.28,
+            "unit": "ns",
+            "range": "± 6702303.0697357375",
+            "bytesAllocated": 2213680
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 155807271.65,
+            "unit": "ns",
+            "range": "± 10516504.062147355",
+            "bytesAllocated": 1841368
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 166123699.96,
+            "unit": "ns",
+            "range": "± 8749045.01175134",
+            "bytesAllocated": 1334632
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 138775419.53,
+            "unit": "ns",
+            "range": "± 3879776.818939121",
+            "bytesAllocated": 861160
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c3cf0e29848ca7ee0c963d1e2e167d19d4036d51",
+          "message": "feat(keycloak): support supervised PostgreSQL workloads in public AppHosts (#1061)\n\nRefs #1007.",
+          "timestamp": "2026-12-25T09:38:17Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c3cf0e29848ca7ee0c963d1e2e167d19d4036d51"
+        },
+        "date": 1798192533503,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6973P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 96.0735639844622,
+            "unit": "ns",
+            "range": "± 0.5584141391086687",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 105.43728594481945,
+            "unit": "ns",
+            "range": "± 1.458023932342259",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 958.6178797483444,
+            "unit": "ns",
+            "range": "± 30.592457909040863",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 913.32701587677,
+            "unit": "ns",
+            "range": "± 37.2955371498964",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9401.413968767438,
+            "unit": "ns",
+            "range": "± 253.4372362204141",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 8381.622840881348,
+            "unit": "ns",
+            "range": "± 87.0079061636012",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c3cf0e29848ca7ee0c963d1e2e167d19d4036d51",
+          "message": "feat(keycloak): support supervised PostgreSQL workloads in public AppHosts (#1061)\n\nRefs #1007.",
+          "timestamp": "2026-12-25T09:38:17Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c3cf0e29848ca7ee0c963d1e2e167d19d4036d51"
+        },
+        "date": 1798192533503,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6973P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 77.31115908282143,
+            "unit": "ns",
+            "range": "± 1.6466729526519863",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 104.41163310408592,
+            "unit": "ns",
+            "range": "± 3.9199812429763243",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 748.4134209156036,
+            "unit": "ns",
+            "range": "± 29.12941267501038",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 850.6470556259155,
+            "unit": "ns",
+            "range": "± 10.428233276008505",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7375.494984218052,
+            "unit": "ns",
+            "range": "± 48.891555410071746",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 9224.552289962769,
+            "unit": "ns",
+            "range": "± 81.5293894199911",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c3cf0e29848ca7ee0c963d1e2e167d19d4036d51",
+          "message": "feat(keycloak): support supervised PostgreSQL workloads in public AppHosts (#1061)\n\nRefs #1007.",
+          "timestamp": "2026-12-25T09:38:17Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c3cf0e29848ca7ee0c963d1e2e167d19d4036d51"
+        },
+        "date": 1798192533503,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6973P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 936.5845579419818,
+            "unit": "ns",
+            "range": "± 4.1044292381177785",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 8489.311016082764,
+            "unit": "ns",
+            "range": "± 464.7521107388014",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 82989.30381774902,
+            "unit": "ns",
+            "range": "± 4367.5825991800275",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c3cf0e29848ca7ee0c963d1e2e167d19d4036d51",
+          "message": "feat(keycloak): support supervised PostgreSQL workloads in public AppHosts (#1061)\n\nRefs #1007.",
+          "timestamp": "2026-12-25T09:38:17Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c3cf0e29848ca7ee0c963d1e2e167d19d4036d51"
+        },
+        "date": 1798192533503,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6973P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.229628348723054,
+            "unit": "ns",
+            "range": "± 0.2733522590628697",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 712.0598497390747,
+            "unit": "ns",
+            "range": "± 40.01424884738202",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 35.6730310767889,
+            "unit": "ns",
+            "range": "± 2.4584745806974913",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 6010.45184135437,
+            "unit": "ns",
+            "range": "± 79.44382801728382",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 268.45454970995587,
+            "unit": "ns",
+            "range": "± 0.9354432674668811",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 59019.51621791295,
+            "unit": "ns",
+            "range": "± 738.736729530896",
+            "bytesAllocated": 168272
           }
         ]
       }
