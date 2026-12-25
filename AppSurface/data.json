@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798192723304,
+  "lastUpdated": 1798192790020,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -162157,12 +162157,12 @@
           "committer": {
             "username": "web-flow"
           },
-          "sha": "929571ef87337da72564ea594f1d60921a43fa26",
-          "message": "feat(keycloak): expose the Alpine runtime lifecycle and retain acceptance history (#1066)\n\nRefs #991.",
-          "timestamp": "2026-12-25T09:37:49Z",
-          "url": "https://github.com/forge-trust/AppSurface/commit/929571ef87337da72564ea594f1d60921a43fa26"
+          "sha": "48d225156e63b8c5e14bc991419cdf176317ad0a",
+          "message": "test(keycloak): pin consumer replay inputs and verify ordered acceptance evidence (#1062)\n\nRefs #888.",
+          "timestamp": "2026-12-25T09:38:35Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/48d225156e63b8c5e14bc991419cdf176317ad0a"
         },
-        "date": 1798192723304,
+        "date": 1798192790020,
         "metadata": {
           "environment": {
             "Architecture": "X64",
@@ -162172,24 +162172,24 @@
             "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
             "PhysicalCoreCount": 2,
             "PhysicalProcessorCount": 1,
-            "ProcessorName": "AMD EPYC 7763",
+            "ProcessorName": "AMD EPYC 9V74",
             "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
           }
         },
         "benches": [
           {
             "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
-            "value": 243292556.88,
+            "value": 183163654.77,
             "unit": "ns",
-            "range": "± 7364676.479621962",
-            "bytesAllocated": 1972288
+            "range": "± 3939113.007423681",
+            "bytesAllocated": 1859840
           },
           {
             "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
-            "value": 254482113.46,
+            "value": 189374399.93,
             "unit": "ns",
-            "range": "± 5600200.934921096",
-            "bytesAllocated": 1945264
+            "range": "± 3152538.519709523",
+            "bytesAllocated": 1945064
           }
         ]
       },
@@ -162201,12 +162201,12 @@
           "committer": {
             "username": "web-flow"
           },
-          "sha": "929571ef87337da72564ea594f1d60921a43fa26",
-          "message": "feat(keycloak): expose the Alpine runtime lifecycle and retain acceptance history (#1066)\n\nRefs #991.",
-          "timestamp": "2026-12-25T09:37:49Z",
-          "url": "https://github.com/forge-trust/AppSurface/commit/929571ef87337da72564ea594f1d60921a43fa26"
+          "sha": "48d225156e63b8c5e14bc991419cdf176317ad0a",
+          "message": "test(keycloak): pin consumer replay inputs and verify ordered acceptance evidence (#1062)\n\nRefs #888.",
+          "timestamp": "2026-12-25T09:38:35Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/48d225156e63b8c5e14bc991419cdf176317ad0a"
         },
-        "date": 1798192723304,
+        "date": 1798192790020,
         "metadata": {
           "environment": {
             "Architecture": "X64",
@@ -162216,72 +162216,72 @@
             "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
             "PhysicalCoreCount": 2,
             "PhysicalProcessorCount": 1,
-            "ProcessorName": "AMD EPYC 7763",
+            "ProcessorName": "AMD EPYC 9V74",
             "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
           }
         },
         "benches": [
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
-            "value": 1082.7676873207092,
+            "value": 870.3431564569473,
             "unit": "ns",
-            "range": "± 12.267174180605851",
+            "range": "± 5.6786975099640085",
             "bytesAllocated": 1952
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
-            "value": 1279.1214912959508,
+            "value": 944.7497577667236,
             "unit": "ns",
-            "range": "± 6.682806794087438",
+            "range": "± 6.985018628719491",
             "bytesAllocated": 1952
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
-            "value": 1101.2103922367096,
+            "value": 905.7400458199637,
             "unit": "ns",
-            "range": "± 6.979881007510059",
+            "range": "± 4.332052147323894",
             "bytesAllocated": 1952
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
-            "value": 9966.204332351685,
+            "value": 7486.613653182983,
             "unit": "ns",
-            "range": "± 116.47357078978514",
+            "range": "± 30.50684035441141",
             "bytesAllocated": 17072
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
-            "value": 11699.892974853516,
+            "value": 8392.677326202393,
             "unit": "ns",
-            "range": "± 115.06170673758305",
+            "range": "± 71.45920530725027",
             "bytesAllocated": 17072
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
-            "value": 9727.821514129639,
+            "value": 7525.595371246338,
             "unit": "ns",
-            "range": "± 81.96978607627868",
+            "range": "± 42.446051667452736",
             "bytesAllocated": 17072
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
-            "value": 97233.81744384766,
+            "value": 75391.79636928013,
             "unit": "ns",
-            "range": "± 676.673050795324",
+            "range": "± 325.4714958357838",
             "bytesAllocated": 168272
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
-            "value": 119222.46696472168,
+            "value": 83603.72024536133,
             "unit": "ns",
-            "range": "± 597.6087515403987",
+            "range": "± 487.1845080300741",
             "bytesAllocated": 168272
           },
           {
             "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
-            "value": 95407.1395111084,
+            "value": 77878.85416085379,
             "unit": "ns",
-            "range": "± 353.6479196876635",
+            "range": "± 282.3719753928282",
             "bytesAllocated": 168272
           }
         ]
@@ -162294,12 +162294,12 @@
           "committer": {
             "username": "web-flow"
           },
-          "sha": "929571ef87337da72564ea594f1d60921a43fa26",
-          "message": "feat(keycloak): expose the Alpine runtime lifecycle and retain acceptance history (#1066)\n\nRefs #991.",
-          "timestamp": "2026-12-25T09:37:49Z",
-          "url": "https://github.com/forge-trust/AppSurface/commit/929571ef87337da72564ea594f1d60921a43fa26"
+          "sha": "48d225156e63b8c5e14bc991419cdf176317ad0a",
+          "message": "test(keycloak): pin consumer replay inputs and verify ordered acceptance evidence (#1062)\n\nRefs #888.",
+          "timestamp": "2026-12-25T09:38:35Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/48d225156e63b8c5e14bc991419cdf176317ad0a"
         },
-        "date": 1798192723304,
+        "date": 1798192790020,
         "metadata": {
           "environment": {
             "Architecture": "X64",
@@ -162309,51 +162309,51 @@
             "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
             "PhysicalCoreCount": 2,
             "PhysicalProcessorCount": 1,
-            "ProcessorName": "AMD EPYC 7763",
+            "ProcessorName": "AMD EPYC 9V74",
             "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
           }
         },
         "benches": [
           {
             "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
-            "value": 3.320487393066287,
+            "value": 2.5106317860384784,
             "unit": "ns",
-            "range": "± 0.03469009471672683",
+            "range": "± 0.0027033148625098488",
             "bytesAllocated": 0
           },
           {
             "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
-            "value": 1103.0339884757996,
+            "value": 909.9663645880563,
             "unit": "ns",
-            "range": "± 12.660463646331037",
+            "range": "± 4.272501270048212",
             "bytesAllocated": 1952
           },
           {
             "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
-            "value": 38.64907534917196,
+            "value": 27.93045288324356,
             "unit": "ns",
-            "range": "± 0.032945140597096544",
+            "range": "± 0.06288455987102642",
             "bytesAllocated": 0
           },
           {
             "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
-            "value": 9903.327822004047,
+            "value": 7612.041386740549,
             "unit": "ns",
-            "range": "± 33.44539888651382",
+            "range": "± 24.807126510942677",
             "bytesAllocated": 17072
           },
           {
             "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
-            "value": 320.57129323482513,
+            "value": 280.929658140455,
             "unit": "ns",
-            "range": "± 2.30925533097426",
+            "range": "± 0.25036988420448425",
             "bytesAllocated": 0
           },
           {
             "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
-            "value": 96917.5376739502,
+            "value": 77948.19521658761,
             "unit": "ns",
-            "range": "± 779.2130797900111",
+            "range": "± 1127.2731177370267",
             "bytesAllocated": 168272
           }
         ]
@@ -162366,12 +162366,12 @@
           "committer": {
             "username": "web-flow"
           },
-          "sha": "929571ef87337da72564ea594f1d60921a43fa26",
-          "message": "feat(keycloak): expose the Alpine runtime lifecycle and retain acceptance history (#1066)\n\nRefs #991.",
-          "timestamp": "2026-12-25T09:37:49Z",
-          "url": "https://github.com/forge-trust/AppSurface/commit/929571ef87337da72564ea594f1d60921a43fa26"
+          "sha": "48d225156e63b8c5e14bc991419cdf176317ad0a",
+          "message": "test(keycloak): pin consumer replay inputs and verify ordered acceptance evidence (#1062)\n\nRefs #888.",
+          "timestamp": "2026-12-25T09:38:35Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/48d225156e63b8c5e14bc991419cdf176317ad0a"
         },
-        "date": 1798192723304,
+        "date": 1798192790020,
         "metadata": {
           "environment": {
             "Architecture": "X64",
@@ -162381,51 +162381,51 @@
             "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
             "PhysicalCoreCount": 2,
             "PhysicalProcessorCount": 1,
-            "ProcessorName": "AMD EPYC 7763",
+            "ProcessorName": "AMD EPYC 9V74",
             "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
           }
         },
         "benches": [
           {
             "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
-            "value": 111.19245426356792,
+            "value": 86.7303688270705,
             "unit": "ns",
-            "range": "± 1.3160981202439932",
+            "range": "± 0.6284789664216485",
             "bytesAllocated": 344
           },
           {
             "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
-            "value": 117.17594863474369,
+            "value": 96.2715113312006,
             "unit": "ns",
-            "range": "± 1.792031669320051",
+            "range": "± 1.426363560163923",
             "bytesAllocated": 368
           },
           {
             "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
-            "value": 1074.3386647701263,
+            "value": 836.9662322998047,
             "unit": "ns",
-            "range": "± 18.73475781259146",
+            "range": "± 8.955673150890538",
             "bytesAllocated": 3224
           },
           {
             "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
-            "value": 1053.1143054962158,
+            "value": 849.4351581335068,
             "unit": "ns",
-            "range": "± 19.78555289762281",
+            "range": "± 16.922770368909678",
             "bytesAllocated": 3248
           },
           {
             "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
-            "value": 10369.211631774902,
+            "value": 9615.506889343262,
             "unit": "ns",
-            "range": "± 105.58926044128923",
+            "range": "± 133.63395010892634",
             "bytesAllocated": 32024
           },
           {
             "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
-            "value": 10993.02638053894,
+            "value": 8957.129667282104,
             "unit": "ns",
-            "range": "± 245.9826792113866",
+            "range": "± 349.17539090537105",
             "bytesAllocated": 32048
           }
         ]
@@ -162438,12 +162438,12 @@
           "committer": {
             "username": "web-flow"
           },
-          "sha": "929571ef87337da72564ea594f1d60921a43fa26",
-          "message": "feat(keycloak): expose the Alpine runtime lifecycle and retain acceptance history (#1066)\n\nRefs #991.",
-          "timestamp": "2026-12-25T09:37:49Z",
-          "url": "https://github.com/forge-trust/AppSurface/commit/929571ef87337da72564ea594f1d60921a43fa26"
+          "sha": "48d225156e63b8c5e14bc991419cdf176317ad0a",
+          "message": "test(keycloak): pin consumer replay inputs and verify ordered acceptance evidence (#1062)\n\nRefs #888.",
+          "timestamp": "2026-12-25T09:38:35Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/48d225156e63b8c5e14bc991419cdf176317ad0a"
         },
-        "date": 1798192723304,
+        "date": 1798192790020,
         "metadata": {
           "environment": {
             "Architecture": "X64",
@@ -162453,172 +162453,51 @@
             "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
             "PhysicalCoreCount": 2,
             "PhysicalProcessorCount": 1,
-            "ProcessorName": "AMD EPYC 7763",
-            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
-          }
-        },
-        "benches": [
-          {
-            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
-            "value": 387137982.85,
-            "unit": "ns",
-            "range": "± 8318363.325213947",
-            "bytesAllocated": 2638152
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
-            "value": 288207881.1,
-            "unit": "ns",
-            "range": "± 7374026.305238906",
-            "bytesAllocated": 2422032
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
-            "value": 269663059.02,
-            "unit": "ns",
-            "range": "± 5932337.697484878",
-            "bytesAllocated": 1288560
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
-            "value": 389839450.25,
-            "unit": "ns",
-            "range": "± 9637156.480600238",
-            "bytesAllocated": 2644536
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
-            "value": 289492220.25,
-            "unit": "ns",
-            "range": "± 8513103.44181403",
-            "bytesAllocated": 2477120
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
-            "value": 267671312.98,
-            "unit": "ns",
-            "range": "± 5848290.216938976",
-            "bytesAllocated": 1317184
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
-            "value": 512588717.69,
-            "unit": "ns",
-            "range": "± 10674415.974120688",
-            "bytesAllocated": 4741880
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
-            "value": 423290877.59,
-            "unit": "ns",
-            "range": "± 10809323.870347554",
-            "bytesAllocated": 4434576
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
-            "value": 392648516.73,
-            "unit": "ns",
-            "range": "± 8784452.565543124",
-            "bytesAllocated": 3369040
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
-            "value": 337190726.07,
-            "unit": "ns",
-            "range": "± 6525414.430545771",
-            "bytesAllocated": 2196184
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
-            "value": 245357589.79,
-            "unit": "ns",
-            "range": "± 4287472.820416388",
-            "bytesAllocated": 1850256
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
-            "value": 252464467.98,
-            "unit": "ns",
-            "range": "± 4722210.371189773",
-            "bytesAllocated": 1336112
-          },
-          {
-            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
-            "value": 218296172.65,
-            "unit": "ns",
-            "range": "± 4159635.0297667165",
-            "bytesAllocated": 872496
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "username": "akrock"
-          },
-          "committer": {
-            "username": "web-flow"
-          },
-          "sha": "929571ef87337da72564ea594f1d60921a43fa26",
-          "message": "feat(keycloak): expose the Alpine runtime lifecycle and retain acceptance history (#1066)\n\nRefs #991.",
-          "timestamp": "2026-12-25T09:37:49Z",
-          "url": "https://github.com/forge-trust/AppSurface/commit/929571ef87337da72564ea594f1d60921a43fa26"
-        },
-        "date": 1798192723304,
-        "metadata": {
-          "environment": {
-            "Architecture": "X64",
-            "BenchmarkDotNetVersion": "0.15.8",
-            "DotNetCliVersion": "10.0.405",
-            "LogicalCoreCount": 4,
-            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
-            "PhysicalCoreCount": 2,
-            "PhysicalProcessorCount": 1,
-            "ProcessorName": "AMD EPYC 7763",
+            "ProcessorName": "AMD EPYC 9V74",
             "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
           }
         },
         "benches": [
           {
             "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
-            "value": 105.12455597945622,
+            "value": 83.41346541047096,
             "unit": "ns",
-            "range": "± 0.4285362241717235",
+            "range": "± 1.0587429069924057",
             "bytesAllocated": 264
           },
           {
             "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
-            "value": 125.31263372302055,
+            "value": 100.68024066516331,
             "unit": "ns",
-            "range": "± 1.6207136446026202",
+            "range": "± 0.6388547893115772",
             "bytesAllocated": 424
           },
           {
             "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
-            "value": 1012.2124779224396,
+            "value": 794.3098012208939,
             "unit": "ns",
-            "range": "± 10.615402940277287",
+            "range": "± 11.69792602008807",
             "bytesAllocated": 2424
           },
           {
             "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
-            "value": 1179.9909057617188,
+            "value": 906.6027945109776,
             "unit": "ns",
-            "range": "± 7.622793260188449",
+            "range": "± 11.429590041760925",
             "bytesAllocated": 4024
           },
           {
             "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
-            "value": 9329.387147903442,
+            "value": 7489.364053726196,
             "unit": "ns",
-            "range": "± 203.56743892683878",
+            "range": "± 149.9727484236413",
             "bytesAllocated": 24024
           },
           {
             "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
-            "value": 11001.302163260323,
+            "value": 9205.847898483276,
             "unit": "ns",
-            "range": "± 214.34850878926918",
+            "range": "± 98.73708941875448",
             "bytesAllocated": 40024
           }
         ]
@@ -162631,12 +162510,12 @@
           "committer": {
             "username": "web-flow"
           },
-          "sha": "929571ef87337da72564ea594f1d60921a43fa26",
-          "message": "feat(keycloak): expose the Alpine runtime lifecycle and retain acceptance history (#1066)\n\nRefs #991.",
-          "timestamp": "2026-12-25T09:37:49Z",
-          "url": "https://github.com/forge-trust/AppSurface/commit/929571ef87337da72564ea594f1d60921a43fa26"
+          "sha": "48d225156e63b8c5e14bc991419cdf176317ad0a",
+          "message": "test(keycloak): pin consumer replay inputs and verify ordered acceptance evidence (#1062)\n\nRefs #888.",
+          "timestamp": "2026-12-25T09:38:35Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/48d225156e63b8c5e14bc991419cdf176317ad0a"
         },
-        "date": 1798192723304,
+        "date": 1798192790020,
         "metadata": {
           "environment": {
             "Architecture": "X64",
@@ -162646,30 +162525,151 @@
             "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
             "PhysicalCoreCount": 2,
             "PhysicalProcessorCount": 1,
-            "ProcessorName": "AMD EPYC 7763",
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 304692165.53,
+            "unit": "ns",
+            "range": "± 6015997.126912336",
+            "bytesAllocated": 2640304
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 230087489.29,
+            "unit": "ns",
+            "range": "± 7605717.18879635",
+            "bytesAllocated": 2324792
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 211402902.67,
+            "unit": "ns",
+            "range": "± 7742997.945692548",
+            "bytesAllocated": 1286616
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 294855361.71,
+            "unit": "ns",
+            "range": "± 7983904.5275022015",
+            "bytesAllocated": 2631272
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 238200994.65,
+            "unit": "ns",
+            "range": "± 7123547.861433776",
+            "bytesAllocated": 2377184
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 210995793.86,
+            "unit": "ns",
+            "range": "± 6111398.100199661",
+            "bytesAllocated": 1318240
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 402644797.01,
+            "unit": "ns",
+            "range": "± 14540695.63591053",
+            "bytesAllocated": 4740008
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 336636259.69,
+            "unit": "ns",
+            "range": "± 13157525.100416351",
+            "bytesAllocated": 4413296
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 314207897.74,
+            "unit": "ns",
+            "range": "± 13636642.73166488",
+            "bytesAllocated": 3367368
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 269429786.28,
+            "unit": "ns",
+            "range": "± 7030472.165658067",
+            "bytesAllocated": 2216544
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 199164134.03,
+            "unit": "ns",
+            "range": "± 3737897.3132050973",
+            "bytesAllocated": 1826888
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 194945828.72,
+            "unit": "ns",
+            "range": "± 4364913.968391739",
+            "bytesAllocated": 1403784
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 161973282.26,
+            "unit": "ns",
+            "range": "± 2587097.443934624",
+            "bytesAllocated": 843504
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "48d225156e63b8c5e14bc991419cdf176317ad0a",
+          "message": "test(keycloak): pin consumer replay inputs and verify ordered acceptance evidence (#1062)\n\nRefs #888.",
+          "timestamp": "2026-12-25T09:38:35Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/48d225156e63b8c5e14bc991419cdf176317ad0a"
+        },
+        "date": 1798192790020,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
             "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
           }
         },
         "benches": [
           {
             "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
-            "value": 1534.3088736534119,
+            "value": 1126.2520975385394,
             "unit": "ns",
-            "range": "± 8.170020135047668",
+            "range": "± 4.141210023672319",
             "bytesAllocated": 2696
           },
           {
             "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
-            "value": 13046.926300048828,
+            "value": 9603.124376296997,
             "unit": "ns",
-            "range": "± 79.18053024750945",
+            "range": "± 65.07660564922745",
             "bytesAllocated": 23576
           },
           {
             "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
-            "value": 130581.09204101562,
+            "value": 93798.29444885254,
             "unit": "ns",
-            "range": "± 683.244822807014",
+            "range": "± 433.07009786889233",
             "bytesAllocated": 232376
           }
         ]
