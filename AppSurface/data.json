@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798159728697,
+  "lastUpdated": 1798166036393,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -159521,6 +159521,531 @@
             "unit": "ns",
             "range": "± 1433.53048565489",
             "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "97179a004451cf3e347b628e9d8c32ecf05d5017",
+          "message": "perf(ci): run Roslyn path checks in the shared Release build (#1021)",
+          "timestamp": "2026-12-25T02:19:06Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/97179a004451cf3e347b628e9d8c32ecf05d5017"
+        },
+        "date": 1798166036393,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 163967309.87,
+            "unit": "ns",
+            "range": "± 7415295.602024937",
+            "bytesAllocated": 1842944
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 156235074.74,
+            "unit": "ns",
+            "range": "± 10710418.296902549",
+            "bytesAllocated": 2042856
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "97179a004451cf3e347b628e9d8c32ecf05d5017",
+          "message": "perf(ci): run Roslyn path checks in the shared Release build (#1021)",
+          "timestamp": "2026-12-25T02:19:06Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/97179a004451cf3e347b628e9d8c32ecf05d5017"
+        },
+        "date": 1798166036393,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 1.4671186250634491,
+            "unit": "ns",
+            "range": "± 0.026006655059378162",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 523.090765953064,
+            "unit": "ns",
+            "range": "± 6.568316950873963",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 20.927609894956863,
+            "unit": "ns",
+            "range": "± 0.14852194196233823",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 4454.919632502964,
+            "unit": "ns",
+            "range": "± 41.00364238312009",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 239.0460802912712,
+            "unit": "ns",
+            "range": "± 2.5652924964033046",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 51862.20748901367,
+            "unit": "ns",
+            "range": "± 390.4339810299516",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "97179a004451cf3e347b628e9d8c32ecf05d5017",
+          "message": "perf(ci): run Roslyn path checks in the shared Release build (#1021)",
+          "timestamp": "2026-12-25T02:19:06Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/97179a004451cf3e347b628e9d8c32ecf05d5017"
+        },
+        "date": 1798166036393,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 60.95125715434551,
+            "unit": "ns",
+            "range": "± 0.7433384750520076",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 67.59254954755306,
+            "unit": "ns",
+            "range": "± 1.7112506730722756",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 580.354929787772,
+            "unit": "ns",
+            "range": "± 4.099365213211125",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 594.2840840816498,
+            "unit": "ns",
+            "range": "± 9.965795086004718",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 5616.223814964294,
+            "unit": "ns",
+            "range": "± 37.4344355775418",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 5932.740797996521,
+            "unit": "ns",
+            "range": "± 29.008879424375355",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "97179a004451cf3e347b628e9d8c32ecf05d5017",
+          "message": "perf(ci): run Roslyn path checks in the shared Release build (#1021)",
+          "timestamp": "2026-12-25T02:19:06Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/97179a004451cf3e347b628e9d8c32ecf05d5017"
+        },
+        "date": 1798166036393,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 59.85095390677452,
+            "unit": "ns",
+            "range": "± 0.8659593219180954",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 69.72760638594627,
+            "unit": "ns",
+            "range": "± 1.3475341585589085",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 576.8017653056553,
+            "unit": "ns",
+            "range": "± 3.041749230629363",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 633.6583994456699,
+            "unit": "ns",
+            "range": "± 10.76652944846592",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 5572.307431221008,
+            "unit": "ns",
+            "range": "± 68.58614275913196",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 6033.605213165283,
+            "unit": "ns",
+            "range": "± 33.15205983816515",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "97179a004451cf3e347b628e9d8c32ecf05d5017",
+          "message": "perf(ci): run Roslyn path checks in the shared Release build (#1021)",
+          "timestamp": "2026-12-25T02:19:06Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/97179a004451cf3e347b628e9d8c32ecf05d5017"
+        },
+        "date": 1798166036393,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 232453817.75,
+            "unit": "ns",
+            "range": "± 10255272.48952057",
+            "bytesAllocated": 2642976
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 176270698.49,
+            "unit": "ns",
+            "range": "± 8322456.492702973",
+            "bytesAllocated": 2303088
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 158415582.41,
+            "unit": "ns",
+            "range": "± 8588118.87313373",
+            "bytesAllocated": 1410560
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 224540912.33,
+            "unit": "ns",
+            "range": "± 6271911.672713184",
+            "bytesAllocated": 2636104
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 179241969.49,
+            "unit": "ns",
+            "range": "± 8829333.201296084",
+            "bytesAllocated": 2377944
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 158131134.82,
+            "unit": "ns",
+            "range": "± 4856393.8446603",
+            "bytesAllocated": 1318208
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 307761420.11,
+            "unit": "ns",
+            "range": "± 10454362.919811431",
+            "bytesAllocated": 4719136
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 256719430.71,
+            "unit": "ns",
+            "range": "± 11877409.971942538",
+            "bytesAllocated": 4436096
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 244068910.72,
+            "unit": "ns",
+            "range": "± 8852660.579557475",
+            "bytesAllocated": 3373552
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 208436338.5,
+            "unit": "ns",
+            "range": "± 13220115.53001262",
+            "bytesAllocated": 2196048
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 152619247.01,
+            "unit": "ns",
+            "range": "± 10315854.089199377",
+            "bytesAllocated": 1841384
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 160166386.97,
+            "unit": "ns",
+            "range": "± 11862299.185861846",
+            "bytesAllocated": 1421536
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 146080766.68,
+            "unit": "ns",
+            "range": "± 8918615.975363966",
+            "bytesAllocated": 860128
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "97179a004451cf3e347b628e9d8c32ecf05d5017",
+          "message": "perf(ci): run Roslyn path checks in the shared Release build (#1021)",
+          "timestamp": "2026-12-25T02:19:06Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/97179a004451cf3e347b628e9d8c32ecf05d5017"
+        },
+        "date": 1798166036393,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 522.5357897622245,
+            "unit": "ns",
+            "range": "± 6.400612088337744",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 594.0773030519485,
+            "unit": "ns",
+            "range": "± 11.061598907386454",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 510.2529864311218,
+            "unit": "ns",
+            "range": "± 7.132250760244462",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 4832.528678894043,
+            "unit": "ns",
+            "range": "± 67.89310980213901",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 5294.121928623745,
+            "unit": "ns",
+            "range": "± 121.26750521539697",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 4682.299847194126,
+            "unit": "ns",
+            "range": "± 122.09253054443492",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 44038.79139055525,
+            "unit": "ns",
+            "range": "± 847.238081401573",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 53654.0397644043,
+            "unit": "ns",
+            "range": "± 1625.8522272600019",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 46387.67845662435,
+            "unit": "ns",
+            "range": "± 195.33280921470404",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "97179a004451cf3e347b628e9d8c32ecf05d5017",
+          "message": "perf(ci): run Roslyn path checks in the shared Release build (#1021)",
+          "timestamp": "2026-12-25T02:19:06Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/97179a004451cf3e347b628e9d8c32ecf05d5017"
+        },
+        "date": 1798166036393,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 679.9473133087158,
+            "unit": "ns",
+            "range": "± 6.550193864271824",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 6032.013352530344,
+            "unit": "ns",
+            "range": "± 98.69514439929266",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 60893.07273864746,
+            "unit": "ns",
+            "range": "± 742.19353295967",
+            "bytesAllocated": 232376
           }
         ]
       }
