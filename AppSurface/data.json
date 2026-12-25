@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798212899433,
+  "lastUpdated": 1798231600898,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -163195,6 +163195,531 @@
             "value": 122550.95861816406,
             "unit": "ns",
             "range": "± 1137.5029118345772",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "4fe19f54c82dc953d39dff02f1fe11e35e412db9",
+          "message": "build(deps): update Keycloak archive processing to ZstdSharp.Port 0.9.1 (#1076)",
+          "timestamp": "2026-12-25T20:28:41Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/4fe19f54c82dc953d39dff02f1fe11e35e412db9"
+        },
+        "date": 1798231600898,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 191414611.34,
+            "unit": "ns",
+            "range": "± 3388906.521473571",
+            "bytesAllocated": 1859680
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 201871741.15,
+            "unit": "ns",
+            "range": "± 2672570.574572907",
+            "bytesAllocated": 1928432
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "4fe19f54c82dc953d39dff02f1fe11e35e412db9",
+          "message": "build(deps): update Keycloak archive processing to ZstdSharp.Port 0.9.1 (#1076)",
+          "timestamp": "2026-12-25T20:28:41Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/4fe19f54c82dc953d39dff02f1fe11e35e412db9"
+        },
+        "date": 1798231600898,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 771.3462641239166,
+            "unit": "ns",
+            "range": "± 14.078812369020676",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 909.4132310152054,
+            "unit": "ns",
+            "range": "± 7.565284984974105",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 776.5640809195382,
+            "unit": "ns",
+            "range": "± 11.230798617786782",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 7099.224925041199,
+            "unit": "ns",
+            "range": "± 39.30501272972116",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 7717.731643676758,
+            "unit": "ns",
+            "range": "± 114.78551978081494",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 6741.25929069519,
+            "unit": "ns",
+            "range": "± 139.7792629044603",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 67410.99014282227,
+            "unit": "ns",
+            "range": "± 1580.5105460126179",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 84107.84632873535,
+            "unit": "ns",
+            "range": "± 2256.246507496174",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 66909.55752563477,
+            "unit": "ns",
+            "range": "± 1144.9213765921788",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "4fe19f54c82dc953d39dff02f1fe11e35e412db9",
+          "message": "build(deps): update Keycloak archive processing to ZstdSharp.Port 0.9.1 (#1076)",
+          "timestamp": "2026-12-25T20:28:41Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/4fe19f54c82dc953d39dff02f1fe11e35e412db9"
+        },
+        "date": 1798231600898,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.836716931845461,
+            "unit": "ns",
+            "range": "± 0.04853371407750282",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 803.1220378875732,
+            "unit": "ns",
+            "range": "± 23.942552402721365",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 31.557253785431385,
+            "unit": "ns",
+            "range": "± 0.22394903346600956",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 6961.341912269592,
+            "unit": "ns",
+            "range": "± 197.0035638489894",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 336.36137813329697,
+            "unit": "ns",
+            "range": "± 1.076866939172264",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 71694.56480407715,
+            "unit": "ns",
+            "range": "± 1473.0286502231904",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "4fe19f54c82dc953d39dff02f1fe11e35e412db9",
+          "message": "build(deps): update Keycloak archive processing to ZstdSharp.Port 0.9.1 (#1076)",
+          "timestamp": "2026-12-25T20:28:41Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/4fe19f54c82dc953d39dff02f1fe11e35e412db9"
+        },
+        "date": 1798231600898,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 100.16477592289448,
+            "unit": "ns",
+            "range": "± 2.4752450372746297",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 121.78590476512909,
+            "unit": "ns",
+            "range": "± 1.363890871864947",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 968.7281587123871,
+            "unit": "ns",
+            "range": "± 21.61911239991568",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1080.444099187851,
+            "unit": "ns",
+            "range": "± 12.370562475700426",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 10857.109627859933,
+            "unit": "ns",
+            "range": "± 206.47724918395238",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 8379.163097381592,
+            "unit": "ns",
+            "range": "± 193.61818811925542",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "4fe19f54c82dc953d39dff02f1fe11e35e412db9",
+          "message": "build(deps): update Keycloak archive processing to ZstdSharp.Port 0.9.1 (#1076)",
+          "timestamp": "2026-12-25T20:28:41Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/4fe19f54c82dc953d39dff02f1fe11e35e412db9"
+        },
+        "date": 1798231600898,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 298527691.6,
+            "unit": "ns",
+            "range": "± 5059331.439652717",
+            "bytesAllocated": 2642728
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 226701426.71,
+            "unit": "ns",
+            "range": "± 5669024.344161062",
+            "bytesAllocated": 2322952
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 208232515.75,
+            "unit": "ns",
+            "range": "± 10204303.656575616",
+            "bytesAllocated": 1288320
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 299757581.75,
+            "unit": "ns",
+            "range": "± 5801860.793730226",
+            "bytesAllocated": 2635752
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 225723803.66,
+            "unit": "ns",
+            "range": "± 2943923.374822354",
+            "bytesAllocated": 2378168
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 207508750.76,
+            "unit": "ns",
+            "range": "± 3993436.6238510227",
+            "bytesAllocated": 1312128
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 406416615.22,
+            "unit": "ns",
+            "range": "± 9422269.105013274",
+            "bytesAllocated": 4735456
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 338893196.54,
+            "unit": "ns",
+            "range": "± 5178848.535410545",
+            "bytesAllocated": 4430024
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 322102508.9,
+            "unit": "ns",
+            "range": "± 4213400.347964727",
+            "bytesAllocated": 3368360
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 261601560,
+            "unit": "ns",
+            "range": "± 4494292.311003007",
+            "bytesAllocated": 2224888
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 192801620.26,
+            "unit": "ns",
+            "range": "± 5434822.898956228",
+            "bytesAllocated": 1839552
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 200019134.96,
+            "unit": "ns",
+            "range": "± 2698433.128805666",
+            "bytesAllocated": 1420824
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 172259401.36,
+            "unit": "ns",
+            "range": "± 3346606.130333256",
+            "bytesAllocated": 953928
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "4fe19f54c82dc953d39dff02f1fe11e35e412db9",
+          "message": "build(deps): update Keycloak archive processing to ZstdSharp.Port 0.9.1 (#1076)",
+          "timestamp": "2026-12-25T20:28:41Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/4fe19f54c82dc953d39dff02f1fe11e35e412db9"
+        },
+        "date": 1798231600898,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 87.24038937687874,
+            "unit": "ns",
+            "range": "± 1.126970261599104",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 109.0189309567213,
+            "unit": "ns",
+            "range": "± 2.5111986796044867",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 788.1637692451477,
+            "unit": "ns",
+            "range": "± 18.922936806855436",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1141.6392748355865,
+            "unit": "ns",
+            "range": "± 38.1815259753626",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8315.869161605835,
+            "unit": "ns",
+            "range": "± 311.4081085574042",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 11397.189514160156,
+            "unit": "ns",
+            "range": "± 273.7903380415439",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "4fe19f54c82dc953d39dff02f1fe11e35e412db9",
+          "message": "build(deps): update Keycloak archive processing to ZstdSharp.Port 0.9.1 (#1076)",
+          "timestamp": "2026-12-25T20:28:41Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/4fe19f54c82dc953d39dff02f1fe11e35e412db9"
+        },
+        "date": 1798231600898,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1157.1260792868477,
+            "unit": "ns",
+            "range": "± 19.070392366642814",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 10158.873271397182,
+            "unit": "ns",
+            "range": "± 105.60132684313737",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 99655.48161315918,
+            "unit": "ns",
+            "range": "± 1632.215156179103",
             "bytesAllocated": 232376
           }
         ]
