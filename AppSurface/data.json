@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798166036393,
+  "lastUpdated": 1798168051310,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -160045,6 +160045,531 @@
             "value": 60893.07273864746,
             "unit": "ns",
             "range": "± 742.19353295967",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "a3affdd34e06719701a5fad6e381a87a0d5f36dd",
+          "message": "perf(testing): stop watching configuration files by default in managed tests (#1013)",
+          "timestamp": "2026-12-25T02:51:15Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/a3affdd34e06719701a5fad6e381a87a0d5f36dd"
+        },
+        "date": 1798168051310,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 159957391.68,
+            "unit": "ns",
+            "range": "± 2112220.695372526",
+            "bytesAllocated": 1860736
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 168739133.39,
+            "unit": "ns",
+            "range": "± 2013908.0245693612",
+            "bytesAllocated": 1945920
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "a3affdd34e06719701a5fad6e381a87a0d5f36dd",
+          "message": "perf(testing): stop watching configuration files by default in managed tests (#1013)",
+          "timestamp": "2026-12-25T02:51:15Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/a3affdd34e06719701a5fad6e381a87a0d5f36dd"
+        },
+        "date": 1798168051310,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 250256514.32,
+            "unit": "ns",
+            "range": "± 3581813.1182922963",
+            "bytesAllocated": 2624056
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 192061805.65,
+            "unit": "ns",
+            "range": "± 3965211.020609103",
+            "bytesAllocated": 2306600
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 172847725.46,
+            "unit": "ns",
+            "range": "± 2432180.486478953",
+            "bytesAllocated": 1267336
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 253050813.06,
+            "unit": "ns",
+            "range": "± 3250003.5309029208",
+            "bytesAllocated": 2673896
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 194740628.18,
+            "unit": "ns",
+            "range": "± 3599210.7392986794",
+            "bytesAllocated": 2372608
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 177611955.07,
+            "unit": "ns",
+            "range": "± 1742912.6080671686",
+            "bytesAllocated": 1317880
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 341351605.06,
+            "unit": "ns",
+            "range": "± 4249061.490957998",
+            "bytesAllocated": 4740488
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 288416200.69,
+            "unit": "ns",
+            "range": "± 4828684.719845873",
+            "bytesAllocated": 4412384
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 273429214.68,
+            "unit": "ns",
+            "range": "± 3975664.2267373754",
+            "bytesAllocated": 3367896
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 223898101.09,
+            "unit": "ns",
+            "range": "± 3379417.717573317",
+            "bytesAllocated": 2216400
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 162997112.57,
+            "unit": "ns",
+            "range": "± 1810555.1057735835",
+            "bytesAllocated": 1826672
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 169308810.04,
+            "unit": "ns",
+            "range": "± 3029813.622380475",
+            "bytesAllocated": 1417584
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 144759708.54,
+            "unit": "ns",
+            "range": "± 1688101.418099243",
+            "bytesAllocated": 938816
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "a3affdd34e06719701a5fad6e381a87a0d5f36dd",
+          "message": "perf(testing): stop watching configuration files by default in managed tests (#1013)",
+          "timestamp": "2026-12-25T02:51:15Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/a3affdd34e06719701a5fad6e381a87a0d5f36dd"
+        },
+        "date": 1798168051310,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 744.8185007572174,
+            "unit": "ns",
+            "range": "± 9.042147942772925",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 770.9565895795822,
+            "unit": "ns",
+            "range": "± 4.870256344346185",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 701.3400642871857,
+            "unit": "ns",
+            "range": "± 7.022592382813785",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 6141.204842567444,
+            "unit": "ns",
+            "range": "± 42.02558271596852",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 7144.122491836548,
+            "unit": "ns",
+            "range": "± 37.31296167630386",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 6194.371696472168,
+            "unit": "ns",
+            "range": "± 45.99228112324383",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 59511.1989440918,
+            "unit": "ns",
+            "range": "± 281.4161432097478",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 66476.42182922363,
+            "unit": "ns",
+            "range": "± 283.8363116096609",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 58760.201171875,
+            "unit": "ns",
+            "range": "± 256.55773619741655",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "a3affdd34e06719701a5fad6e381a87a0d5f36dd",
+          "message": "perf(testing): stop watching configuration files by default in managed tests (#1013)",
+          "timestamp": "2026-12-25T02:51:15Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/a3affdd34e06719701a5fad6e381a87a0d5f36dd"
+        },
+        "date": 1798168051310,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.2960210953439986,
+            "unit": "ns",
+            "range": "± 0.00842352916272356",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 685.1620526313782,
+            "unit": "ns",
+            "range": "± 10.686463383406522",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 35.303185276687145,
+            "unit": "ns",
+            "range": "± 0.1007948383215209",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 6498.307643890381,
+            "unit": "ns",
+            "range": "± 83.9296740715445",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 281.75913538251604,
+            "unit": "ns",
+            "range": "± 0.6181914527028759",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 60354.003898620605,
+            "unit": "ns",
+            "range": "± 588.0605420109482",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "a3affdd34e06719701a5fad6e381a87a0d5f36dd",
+          "message": "perf(testing): stop watching configuration files by default in managed tests (#1013)",
+          "timestamp": "2026-12-25T02:51:15Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/a3affdd34e06719701a5fad6e381a87a0d5f36dd"
+        },
+        "date": 1798168051310,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 87.64552642405033,
+            "unit": "ns",
+            "range": "± 2.123900907930827",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 99.38037668168545,
+            "unit": "ns",
+            "range": "± 3.6971467498787374",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 862.5742456912994,
+            "unit": "ns",
+            "range": "± 56.543914027297355",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 765.5093381404877,
+            "unit": "ns",
+            "range": "± 15.325587962077416",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9233.614459991455,
+            "unit": "ns",
+            "range": "± 91.2345514335484",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 9131.118658065796,
+            "unit": "ns",
+            "range": "± 217.580679199345",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "a3affdd34e06719701a5fad6e381a87a0d5f36dd",
+          "message": "perf(testing): stop watching configuration files by default in managed tests (#1013)",
+          "timestamp": "2026-12-25T02:51:15Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/a3affdd34e06719701a5fad6e381a87a0d5f36dd"
+        },
+        "date": 1798168051310,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 79.81622724235058,
+            "unit": "ns",
+            "range": "± 2.7864057142855922",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 84.86556449532509,
+            "unit": "ns",
+            "range": "± 2.001787352617468",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 657.1864846944809,
+            "unit": "ns",
+            "range": "± 18.365186685165057",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 796.0895349979401,
+            "unit": "ns",
+            "range": "± 12.558020552366383",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7834.675016403198,
+            "unit": "ns",
+            "range": "± 326.07315959199485",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8826.079990386963,
+            "unit": "ns",
+            "range": "± 213.40145417297774",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "a3affdd34e06719701a5fad6e381a87a0d5f36dd",
+          "message": "perf(testing): stop watching configuration files by default in managed tests (#1013)",
+          "timestamp": "2026-12-25T02:51:15Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/a3affdd34e06719701a5fad6e381a87a0d5f36dd"
+        },
+        "date": 1798168051310,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 955.0768628120422,
+            "unit": "ns",
+            "range": "± 4.928770978424106",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 8476.488836288452,
+            "unit": "ns",
+            "range": "± 37.0331642547477",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 78680.37167358398,
+            "unit": "ns",
+            "range": "± 344.8728637745117",
             "bytesAllocated": 232376
           }
         ]
