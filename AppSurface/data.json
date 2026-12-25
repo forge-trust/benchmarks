@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798151555118,
+  "lastUpdated": 1798159728697,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -158996,6 +158996,531 @@
             "unit": "ns",
             "range": "± 3141774.9934653873",
             "bytesAllocated": 956072
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1e8761a9ed64443f4b7136e06f25dea6b71d8a53",
+          "message": "build(deps): update Playwright browser tests to 1.66.1 (#1059)",
+          "timestamp": "2026-12-25T00:32:00Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1e8761a9ed64443f4b7136e06f25dea6b71d8a53"
+        },
+        "date": 1798159728697,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 175532123.87,
+            "unit": "ns",
+            "range": "± 2068604.1889594875",
+            "bytesAllocated": 1863720
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 184283686.35,
+            "unit": "ns",
+            "range": "± 3655753.675053617",
+            "bytesAllocated": 2054080
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1e8761a9ed64443f4b7136e06f25dea6b71d8a53",
+          "message": "build(deps): update Playwright browser tests to 1.66.1 (#1059)",
+          "timestamp": "2026-12-25T00:32:00Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1e8761a9ed64443f4b7136e06f25dea6b71d8a53"
+        },
+        "date": 1798159728697,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 279454689.88,
+            "unit": "ns",
+            "range": "± 4342037.987521017",
+            "bytesAllocated": 2641888
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 210997660.81,
+            "unit": "ns",
+            "range": "± 6944086.911518119",
+            "bytesAllocated": 2323896
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 193612861.59,
+            "unit": "ns",
+            "range": "± 3329872.6342823817",
+            "bytesAllocated": 1286584
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 279493886.73,
+            "unit": "ns",
+            "range": "± 2926021.8972445857",
+            "bytesAllocated": 2626704
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 211751360.14,
+            "unit": "ns",
+            "range": "± 4049464.7274309676",
+            "bytesAllocated": 2359480
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 193881543.43,
+            "unit": "ns",
+            "range": "± 3663800.8007307216",
+            "bytesAllocated": 1317296
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 380305951.95,
+            "unit": "ns",
+            "range": "± 7451277.849164867",
+            "bytesAllocated": 4713592
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 315179908.28,
+            "unit": "ns",
+            "range": "± 4537661.182188313",
+            "bytesAllocated": 4411248
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 296689103.12,
+            "unit": "ns",
+            "range": "± 4432033.376708751",
+            "bytesAllocated": 3365808
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 239823052.55,
+            "unit": "ns",
+            "range": "± 3115027.446058636",
+            "bytesAllocated": 2212656
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 176814709.52,
+            "unit": "ns",
+            "range": "± 3232248.952151297",
+            "bytesAllocated": 1843784
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 183376753.22,
+            "unit": "ns",
+            "range": "± 5076730.9318176545",
+            "bytesAllocated": 1420584
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 157012305.58,
+            "unit": "ns",
+            "range": "± 2169919.92081293",
+            "bytesAllocated": 863208
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1e8761a9ed64443f4b7136e06f25dea6b71d8a53",
+          "message": "build(deps): update Playwright browser tests to 1.66.1 (#1059)",
+          "timestamp": "2026-12-25T00:32:00Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1e8761a9ed64443f4b7136e06f25dea6b71d8a53"
+        },
+        "date": 1798159728697,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 80.57035247768674,
+            "unit": "ns",
+            "range": "± 0.8122805401180666",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 80.47980553763253,
+            "unit": "ns",
+            "range": "± 0.28956680382769495",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 734.273277759552,
+            "unit": "ns",
+            "range": "± 18.05086586337115",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 883.7230402231216,
+            "unit": "ns",
+            "range": "± 17.100297395816018",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8045.145568847656,
+            "unit": "ns",
+            "range": "± 104.31828259804638",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 8312.816373825073,
+            "unit": "ns",
+            "range": "± 88.6757486543457",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1e8761a9ed64443f4b7136e06f25dea6b71d8a53",
+          "message": "build(deps): update Playwright browser tests to 1.66.1 (#1059)",
+          "timestamp": "2026-12-25T00:32:00Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1e8761a9ed64443f4b7136e06f25dea6b71d8a53"
+        },
+        "date": 1798159728697,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.496786524142538,
+            "unit": "ns",
+            "range": "± 0.0037558122351590006",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 760.7144887447357,
+            "unit": "ns",
+            "range": "± 25.016585631625976",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 27.95158874243498,
+            "unit": "ns",
+            "range": "± 0.009507625057044557",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 6698.685210227966,
+            "unit": "ns",
+            "range": "± 177.5983786277563",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 310.34967592784335,
+            "unit": "ns",
+            "range": "± 0.44176513810939266",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 63512.92247009277,
+            "unit": "ns",
+            "range": "± 1024.676495315534",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1e8761a9ed64443f4b7136e06f25dea6b71d8a53",
+          "message": "build(deps): update Playwright browser tests to 1.66.1 (#1059)",
+          "timestamp": "2026-12-25T00:32:00Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1e8761a9ed64443f4b7136e06f25dea6b71d8a53"
+        },
+        "date": 1798159728697,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1003.4353139059884,
+            "unit": "ns",
+            "range": "± 7.545125544242985",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 8692.602628435407,
+            "unit": "ns",
+            "range": "± 152.93307229210754",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 87281.28390066964,
+            "unit": "ns",
+            "range": "± 836.544974734374",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1e8761a9ed64443f4b7136e06f25dea6b71d8a53",
+          "message": "build(deps): update Playwright browser tests to 1.66.1 (#1059)",
+          "timestamp": "2026-12-25T00:32:00Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1e8761a9ed64443f4b7136e06f25dea6b71d8a53"
+        },
+        "date": 1798159728697,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 83.08460981505257,
+            "unit": "ns",
+            "range": "± 1.4670089903636834",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 88.89306904375553,
+            "unit": "ns",
+            "range": "± 0.782264069756132",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 746.1257685252598,
+            "unit": "ns",
+            "range": "± 4.156834497963799",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 836.0406494140625,
+            "unit": "ns",
+            "range": "± 16.341278139835435",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8079.411060333252,
+            "unit": "ns",
+            "range": "± 139.81896799572382",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8456.65703201294,
+            "unit": "ns",
+            "range": "± 128.05781095065052",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1e8761a9ed64443f4b7136e06f25dea6b71d8a53",
+          "message": "build(deps): update Playwright browser tests to 1.66.1 (#1059)",
+          "timestamp": "2026-12-25T00:32:00Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1e8761a9ed64443f4b7136e06f25dea6b71d8a53"
+        },
+        "date": 1798159728697,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 800.7447748184204,
+            "unit": "ns",
+            "range": "± 7.158207652775541",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 911.367958188057,
+            "unit": "ns",
+            "range": "± 14.177288109348899",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 763.8197882175446,
+            "unit": "ns",
+            "range": "± 11.121164969965104",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 6982.1974811553955,
+            "unit": "ns",
+            "range": "± 65.14840978157571",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 8018.192232404436,
+            "unit": "ns",
+            "range": "± 57.96109423376224",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 6797.109734535217,
+            "unit": "ns",
+            "range": "± 121.35023498108228",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 66968.5132446289,
+            "unit": "ns",
+            "range": "± 1303.9583482857236",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 79563.22400774274,
+            "unit": "ns",
+            "range": "± 586.3854605950945",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 63604.65348815918,
+            "unit": "ns",
+            "range": "± 1433.53048565489",
+            "bytesAllocated": 168272
           }
         ]
       }
