@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798331161427,
+  "lastUpdated": 1798332189987,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -165820,6 +165820,531 @@
             "value": 130748.0910295759,
             "unit": "ns",
             "range": "± 762.7981927472637",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c3c1928d552f3fa1b730b933e41d1746113c6454",
+          "message": "perf(evidence): reduce repeated builds, package restores and Git reads (#1070)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-27T00:23:59Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c3c1928d552f3fa1b730b933e41d1746113c6454"
+        },
+        "date": 1798332189987,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 213728081.6,
+            "unit": "ns",
+            "range": "± 2595575.9950293354",
+            "bytesAllocated": 1863608
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 226755927.94,
+            "unit": "ns",
+            "range": "± 5963930.381384351",
+            "bytesAllocated": 1943368
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c3c1928d552f3fa1b730b933e41d1746113c6454",
+          "message": "perf(evidence): reduce repeated builds, package restores and Git reads (#1070)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-27T00:23:59Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c3c1928d552f3fa1b730b933e41d1746113c6454"
+        },
+        "date": 1798332189987,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 924.33964407444,
+            "unit": "ns",
+            "range": "± 4.609829223662338",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1041.5545528956823,
+            "unit": "ns",
+            "range": "± 3.687233235512264",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 908.5918264389038,
+            "unit": "ns",
+            "range": "± 6.702111052046988",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 8200.447801589966,
+            "unit": "ns",
+            "range": "± 28.95654625613785",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 9240.760749816895,
+            "unit": "ns",
+            "range": "± 17.762490448738404",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 8008.585599626814,
+            "unit": "ns",
+            "range": "± 25.841568559555746",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 80099.92686462402,
+            "unit": "ns",
+            "range": "± 369.26698986177945",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 93317.76719447544,
+            "unit": "ns",
+            "range": "± 131.41432474207872",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 77778.92245483398,
+            "unit": "ns",
+            "range": "± 444.0854502436968",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c3c1928d552f3fa1b730b933e41d1746113c6454",
+          "message": "perf(evidence): reduce repeated builds, package restores and Git reads (#1070)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-27T00:23:59Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c3c1928d552f3fa1b730b933e41d1746113c6454"
+        },
+        "date": 1798332189987,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 4.176922753453255,
+            "unit": "ns",
+            "range": "± 0.010888608309964215",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 962.5958570752825,
+            "unit": "ns",
+            "range": "± 3.0688729918709585",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 33.507220417261124,
+            "unit": "ns",
+            "range": "± 0.13845270693586326",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 8317.310873849052,
+            "unit": "ns",
+            "range": "± 65.32487458046657",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 369.82270658016205,
+            "unit": "ns",
+            "range": "± 0.9869727507309684",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 80837.13347516741,
+            "unit": "ns",
+            "range": "± 503.8353375189039",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c3c1928d552f3fa1b730b933e41d1746113c6454",
+          "message": "perf(evidence): reduce repeated builds, package restores and Git reads (#1070)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-27T00:23:59Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c3c1928d552f3fa1b730b933e41d1746113c6454"
+        },
+        "date": 1798332189987,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 336376239.51,
+            "unit": "ns",
+            "range": "± 4282354.280179965",
+            "bytesAllocated": 2641792
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 254617767.79,
+            "unit": "ns",
+            "range": "± 5356879.550187268",
+            "bytesAllocated": 2320928
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 235203083.65,
+            "unit": "ns",
+            "range": "± 3639988.5322875283",
+            "bytesAllocated": 1289704
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 336820605.93,
+            "unit": "ns",
+            "range": "± 3832777.522665869",
+            "bytesAllocated": 2654536
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 257971213.29,
+            "unit": "ns",
+            "range": "± 4892754.382867731",
+            "bytesAllocated": 2378344
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 234916658.34,
+            "unit": "ns",
+            "range": "± 2793669.540621711",
+            "bytesAllocated": 1302320
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 457539144.04,
+            "unit": "ns",
+            "range": "± 6737820.576525043",
+            "bytesAllocated": 4715512
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 376393027.36,
+            "unit": "ns",
+            "range": "± 6606166.510126067",
+            "bytesAllocated": 4410520
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 358644620.3,
+            "unit": "ns",
+            "range": "± 5060887.7033252325",
+            "bytesAllocated": 3367816
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 291079191.61,
+            "unit": "ns",
+            "range": "± 6357802.280375272",
+            "bytesAllocated": 2209888
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 214286434.37,
+            "unit": "ns",
+            "range": "± 5610549.652181306",
+            "bytesAllocated": 1844848
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 221338535.09,
+            "unit": "ns",
+            "range": "± 2359416.978492695",
+            "bytesAllocated": 1402784
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 191460343.8,
+            "unit": "ns",
+            "range": "± 6042297.892889141",
+            "bytesAllocated": 837736
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c3c1928d552f3fa1b730b933e41d1746113c6454",
+          "message": "perf(evidence): reduce repeated builds, package restores and Git reads (#1070)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-27T00:23:59Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c3c1928d552f3fa1b730b933e41d1746113c6454"
+        },
+        "date": 1798332189987,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 122.88929930329323,
+            "unit": "ns",
+            "range": "± 0.9955430395382745",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 133.3371567428112,
+            "unit": "ns",
+            "range": "± 0.74282464048542",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1107.3680894374847,
+            "unit": "ns",
+            "range": "± 5.059194526236952",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1194.740923166275,
+            "unit": "ns",
+            "range": "± 8.396465918561576",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 11330.876287460327,
+            "unit": "ns",
+            "range": "± 44.334434831707064",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10263.267919540405,
+            "unit": "ns",
+            "range": "± 72.73392917793905",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c3c1928d552f3fa1b730b933e41d1746113c6454",
+          "message": "perf(evidence): reduce repeated builds, package restores and Git reads (#1070)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-27T00:23:59Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c3c1928d552f3fa1b730b933e41d1746113c6454"
+        },
+        "date": 1798332189987,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 109.56394515718732,
+            "unit": "ns",
+            "range": "± 0.45472122381851493",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 131.45120349526405,
+            "unit": "ns",
+            "range": "± 1.1007268219390176",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 899.834486416408,
+            "unit": "ns",
+            "range": "± 5.7112308770023255",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1259.091221673148,
+            "unit": "ns",
+            "range": "± 11.426905516936149",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9153.357360839844,
+            "unit": "ns",
+            "range": "± 70.16847961704968",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 11662.82987322126,
+            "unit": "ns",
+            "range": "± 83.22883581891926",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "c3c1928d552f3fa1b730b933e41d1746113c6454",
+          "message": "perf(evidence): reduce repeated builds, package restores and Git reads (#1070)\n\nCo-authored-by: OpenAI Codex <noreply@openai.com>",
+          "timestamp": "2026-12-27T00:23:59Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/c3c1928d552f3fa1b730b933e41d1746113c6454"
+        },
+        "date": 1798332189987,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1272.8786948067802,
+            "unit": "ns",
+            "range": "± 7.652183299948687",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 11000.57396371024,
+            "unit": "ns",
+            "range": "± 80.70230183044416",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 109801.6379699707,
+            "unit": "ns",
+            "range": "± 427.67749888618766",
             "bytesAllocated": 232376
           }
         ]
