@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798345722011,
+  "lastUpdated": 1798381212477,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -166871,6 +166871,531 @@
             "unit": "ns",
             "range": "± 243.4443109285176",
             "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "e7d5f036554c409dc57d1b8469eb8039cdcba923",
+          "message": "build(deps): update the Google Secret Manager client to 3.1.0 (#1084)",
+          "timestamp": "2026-12-27T14:04:21Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/e7d5f036554c409dc57d1b8469eb8039cdcba923"
+        },
+        "date": 1798381212477,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 151742270.53,
+            "unit": "ns",
+            "range": "± 2373294.5621635336",
+            "bytesAllocated": 1863560
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 157131897.37,
+            "unit": "ns",
+            "range": "± 2149881.6127962177",
+            "bytesAllocated": 2044440
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "e7d5f036554c409dc57d1b8469eb8039cdcba923",
+          "message": "build(deps): update the Google Secret Manager client to 3.1.0 (#1084)",
+          "timestamp": "2026-12-27T14:04:21Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/e7d5f036554c409dc57d1b8469eb8039cdcba923"
+        },
+        "date": 1798381212477,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 695.5526880536761,
+            "unit": "ns",
+            "range": "± 2.3102327122938595",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 777.9391198158264,
+            "unit": "ns",
+            "range": "± 5.585354069266237",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 704.5555094310215,
+            "unit": "ns",
+            "range": "± 2.9248078980507177",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 6107.006707191467,
+            "unit": "ns",
+            "range": "± 28.829205182493435",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 6805.105183601379,
+            "unit": "ns",
+            "range": "± 40.90690565056494",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 6026.510555267334,
+            "unit": "ns",
+            "range": "± 70.59909388557824",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 58242.86820765904,
+            "unit": "ns",
+            "range": "± 129.1049115147087",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 65118.97223772322,
+            "unit": "ns",
+            "range": "± 188.37627366547432",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 58880.4363054548,
+            "unit": "ns",
+            "range": "± 388.8268842707461",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "e7d5f036554c409dc57d1b8469eb8039cdcba923",
+          "message": "build(deps): update the Google Secret Manager client to 3.1.0 (#1084)",
+          "timestamp": "2026-12-27T14:04:21Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/e7d5f036554c409dc57d1b8469eb8039cdcba923"
+        },
+        "date": 1798381212477,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.286785955540836,
+            "unit": "ns",
+            "range": "± 0.01325538711219184",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 675.1413348061698,
+            "unit": "ns",
+            "range": "± 3.141150926412076",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 35.28940666999136,
+            "unit": "ns",
+            "range": "± 0.1300973002082667",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 5929.678092002869,
+            "unit": "ns",
+            "range": "± 28.966115739549554",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 281.43994760513306,
+            "unit": "ns",
+            "range": "± 0.24161009620627735",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 65589.99099731445,
+            "unit": "ns",
+            "range": "± 360.3296813638132",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "e7d5f036554c409dc57d1b8469eb8039cdcba923",
+          "message": "build(deps): update the Google Secret Manager client to 3.1.0 (#1084)",
+          "timestamp": "2026-12-27T14:04:21Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/e7d5f036554c409dc57d1b8469eb8039cdcba923"
+        },
+        "date": 1798381212477,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 100.69325210154057,
+            "unit": "ns",
+            "range": "± 1.1105481618535864",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 84.36347341537476,
+            "unit": "ns",
+            "range": "± 0.30156050486080377",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 723.9492116655622,
+            "unit": "ns",
+            "range": "± 5.346221874695359",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 681.0955914258957,
+            "unit": "ns",
+            "range": "± 14.628535682647367",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7065.51754283905,
+            "unit": "ns",
+            "range": "± 49.591442146702406",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 8084.068921770368,
+            "unit": "ns",
+            "range": "± 55.545880382687834",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "e7d5f036554c409dc57d1b8469eb8039cdcba923",
+          "message": "build(deps): update the Google Secret Manager client to 3.1.0 (#1084)",
+          "timestamp": "2026-12-27T14:04:21Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/e7d5f036554c409dc57d1b8469eb8039cdcba923"
+        },
+        "date": 1798381212477,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 81.80509568750858,
+            "unit": "ns",
+            "range": "± 3.36174912779732",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 97.09211593866348,
+            "unit": "ns",
+            "range": "± 1.0929760862327846",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 723.4164528165545,
+            "unit": "ns",
+            "range": "± 15.129584795623225",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 915.5785789489746,
+            "unit": "ns",
+            "range": "± 5.570761080038736",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8089.14462184906,
+            "unit": "ns",
+            "range": "± 117.69888621174874",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8114.154327392578,
+            "unit": "ns",
+            "range": "± 42.07384649291113",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "e7d5f036554c409dc57d1b8469eb8039cdcba923",
+          "message": "build(deps): update the Google Secret Manager client to 3.1.0 (#1084)",
+          "timestamp": "2026-12-27T14:04:21Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/e7d5f036554c409dc57d1b8469eb8039cdcba923"
+        },
+        "date": 1798381212477,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 940.3932005167007,
+            "unit": "ns",
+            "range": "± 7.156271048117189",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 8120.254047393799,
+            "unit": "ns",
+            "range": "± 47.39183914756067",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 79553.6519317627,
+            "unit": "ns",
+            "range": "± 502.8681237229798",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "e7d5f036554c409dc57d1b8469eb8039cdcba923",
+          "message": "build(deps): update the Google Secret Manager client to 3.1.0 (#1084)",
+          "timestamp": "2026-12-27T14:04:21Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/e7d5f036554c409dc57d1b8469eb8039cdcba923"
+        },
+        "date": 1798381212477,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 246291850.62,
+            "unit": "ns",
+            "range": "± 2899063.7469663545",
+            "bytesAllocated": 2663840
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 190745000.69,
+            "unit": "ns",
+            "range": "± 5192516.40384357",
+            "bytesAllocated": 2322472
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 169085857.75,
+            "unit": "ns",
+            "range": "± 2985696.2077625548",
+            "bytesAllocated": 1366512
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 246264853.61,
+            "unit": "ns",
+            "range": "± 3612900.630005828",
+            "bytesAllocated": 2653232
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 190514890.19,
+            "unit": "ns",
+            "range": "± 4149439.1986544067",
+            "bytesAllocated": 2378128
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 167062202.19,
+            "unit": "ns",
+            "range": "± 2626173.5336236996",
+            "bytesAllocated": 1377112
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 332692991.59,
+            "unit": "ns",
+            "range": "± 4570740.251449243",
+            "bytesAllocated": 4716928
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 277208008.43,
+            "unit": "ns",
+            "range": "± 4186616.923122618",
+            "bytesAllocated": 4406736
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 258500854.93,
+            "unit": "ns",
+            "range": "± 3485790.4547154782",
+            "bytesAllocated": 3389888
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 211155160.59,
+            "unit": "ns",
+            "range": "± 4989668.455377412",
+            "bytesAllocated": 2215768
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 152927628.71,
+            "unit": "ns",
+            "range": "± 2261554.951827222",
+            "bytesAllocated": 1837680
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 156420112.97,
+            "unit": "ns",
+            "range": "± 2198160.9952672967",
+            "bytesAllocated": 1420256
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 134444097.24,
+            "unit": "ns",
+            "range": "± 1993341.3438727607",
+            "bytesAllocated": 873160
           }
         ]
       }
