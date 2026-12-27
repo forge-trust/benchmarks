@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798322345413,
+  "lastUpdated": 1798331161427,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -165296,6 +165296,531 @@
             "unit": "ns",
             "range": "± 1346771.758181832",
             "bytesAllocated": 873680
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "6f5e57de1f1fac1e83151e6beb04853d9c107bef",
+          "message": "build(deps): update the Docs HTML and CSS parsers (#1082)",
+          "timestamp": "2026-12-27T00:05:42Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/6f5e57de1f1fac1e83151e6beb04853d9c107bef"
+        },
+        "date": 1798331161427,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 229961409.34,
+            "unit": "ns",
+            "range": "± 5354200.1586603",
+            "bytesAllocated": 1875896
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 242003192.65,
+            "unit": "ns",
+            "range": "± 3504328.072063109",
+            "bytesAllocated": 1937920
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "6f5e57de1f1fac1e83151e6beb04853d9c107bef",
+          "message": "build(deps): update the Docs HTML and CSS parsers (#1082)",
+          "timestamp": "2026-12-27T00:05:42Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/6f5e57de1f1fac1e83151e6beb04853d9c107bef"
+        },
+        "date": 1798331161427,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 372474411.94,
+            "unit": "ns",
+            "range": "± 5504641.358948422",
+            "bytesAllocated": 2643488
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 275562089.72,
+            "unit": "ns",
+            "range": "± 5248888.981924945",
+            "bytesAllocated": 2324656
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 254448420.73,
+            "unit": "ns",
+            "range": "± 5206331.505816833",
+            "bytesAllocated": 1289904
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 381278381.89,
+            "unit": "ns",
+            "range": "± 22647290.32421084",
+            "bytesAllocated": 2651608
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 274974740.27,
+            "unit": "ns",
+            "range": "± 4848369.0232658135",
+            "bytesAllocated": 2378024
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 254084001.83,
+            "unit": "ns",
+            "range": "± 4926562.95799358",
+            "bytesAllocated": 1414752
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 512871047.19,
+            "unit": "ns",
+            "range": "± 25281813.52787423",
+            "bytesAllocated": 4719128
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 398606469.46,
+            "unit": "ns",
+            "range": "± 7257021.7271231245",
+            "bytesAllocated": 4411264
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 374627095.52,
+            "unit": "ns",
+            "range": "± 7160972.740995737",
+            "bytesAllocated": 3369064
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 321593578.57,
+            "unit": "ns",
+            "range": "± 4945650.658018304",
+            "bytesAllocated": 2199312
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 233824141.46,
+            "unit": "ns",
+            "range": "± 6352782.039822545",
+            "bytesAllocated": 1956648
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 241441515.12,
+            "unit": "ns",
+            "range": "± 3835053.3616623725",
+            "bytesAllocated": 1421680
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 208114492.47,
+            "unit": "ns",
+            "range": "± 5355701.8171051545",
+            "bytesAllocated": 873424
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "6f5e57de1f1fac1e83151e6beb04853d9c107bef",
+          "message": "build(deps): update the Docs HTML and CSS parsers (#1082)",
+          "timestamp": "2026-12-27T00:05:42Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/6f5e57de1f1fac1e83151e6beb04853d9c107bef"
+        },
+        "date": 1798331161427,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.407547186527933,
+            "unit": "ns",
+            "range": "± 0.0051058912147140135",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 1084.2108089923859,
+            "unit": "ns",
+            "range": "± 13.33388522967023",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 38.776506036520004,
+            "unit": "ns",
+            "range": "± 0.2244274961065272",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 9471.046561104911,
+            "unit": "ns",
+            "range": "± 86.19389568078864",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 318.82627132960727,
+            "unit": "ns",
+            "range": "± 1.4226943288895497",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 93368.32002258301,
+            "unit": "ns",
+            "range": "± 932.1814428729655",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "6f5e57de1f1fac1e83151e6beb04853d9c107bef",
+          "message": "build(deps): update the Docs HTML and CSS parsers (#1082)",
+          "timestamp": "2026-12-27T00:05:42Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/6f5e57de1f1fac1e83151e6beb04853d9c107bef"
+        },
+        "date": 1798331161427,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 1075.5393884181976,
+            "unit": "ns",
+            "range": "± 5.721586245926749",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1269.1075353622437,
+            "unit": "ns",
+            "range": "± 10.26063583455935",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 1059.5577700138092,
+            "unit": "ns",
+            "range": "± 14.118659392150704",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 9911.496583938599,
+            "unit": "ns",
+            "range": "± 197.8234327280779",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 11700.781875610352,
+            "unit": "ns",
+            "range": "± 65.32602436272273",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 9264.78455543518,
+            "unit": "ns",
+            "range": "± 180.70695734635117",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 95757.93139648438,
+            "unit": "ns",
+            "range": "± 946.0169463242473",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 108843.48331124442,
+            "unit": "ns",
+            "range": "± 566.9430906579875",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 91881.82545689175,
+            "unit": "ns",
+            "range": "± 734.668437692434",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "6f5e57de1f1fac1e83151e6beb04853d9c107bef",
+          "message": "build(deps): update the Docs HTML and CSS parsers (#1082)",
+          "timestamp": "2026-12-27T00:05:42Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/6f5e57de1f1fac1e83151e6beb04853d9c107bef"
+        },
+        "date": 1798331161427,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 107.26737426008496,
+            "unit": "ns",
+            "range": "± 0.5969297904213398",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 113.08235236576625,
+            "unit": "ns",
+            "range": "± 0.5493491312874943",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1030.8096136365618,
+            "unit": "ns",
+            "range": "± 5.993875741422876",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1024.6337022781372,
+            "unit": "ns",
+            "range": "± 20.371031555804873",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9924.984298706055,
+            "unit": "ns",
+            "range": "± 108.67810973794751",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10202.757472446987,
+            "unit": "ns",
+            "range": "± 97.77061581598393",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "6f5e57de1f1fac1e83151e6beb04853d9c107bef",
+          "message": "build(deps): update the Docs HTML and CSS parsers (#1082)",
+          "timestamp": "2026-12-27T00:05:42Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/6f5e57de1f1fac1e83151e6beb04853d9c107bef"
+        },
+        "date": 1798331161427,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 102.23210516571999,
+            "unit": "ns",
+            "range": "± 1.3007365919629805",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 131.57116065706526,
+            "unit": "ns",
+            "range": "± 1.0190593730370336",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 983.983610868454,
+            "unit": "ns",
+            "range": "± 16.211223529524293",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1090.2966825962067,
+            "unit": "ns",
+            "range": "± 8.39558566083279",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9191.020283290318,
+            "unit": "ns",
+            "range": "± 65.61997020928587",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 10768.737452915737,
+            "unit": "ns",
+            "range": "± 74.38578639379098",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "6f5e57de1f1fac1e83151e6beb04853d9c107bef",
+          "message": "build(deps): update the Docs HTML and CSS parsers (#1082)",
+          "timestamp": "2026-12-27T00:05:42Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/6f5e57de1f1fac1e83151e6beb04853d9c107bef"
+        },
+        "date": 1798331161427,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1486.002587556839,
+            "unit": "ns",
+            "range": "± 5.702135900605074",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 14278.585384368896,
+            "unit": "ns",
+            "range": "± 108.69228135750691",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 130748.0910295759,
+            "unit": "ns",
+            "range": "± 762.7981927472637",
+            "bytesAllocated": 232376
           }
         ]
       }
