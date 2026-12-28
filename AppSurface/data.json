@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798472834254,
+  "lastUpdated": 1798492135133,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -168971,6 +168971,531 @@
             "unit": "ns",
             "range": "± 4109251.1479421915",
             "bytesAllocated": 862104
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5f4c447193047eb51f3dcffde4982d9b2a0ff9b4",
+          "message": "build(deps): update the Tailwind standalone CLI to 4.3.5 (#1086)",
+          "timestamp": "2026-12-28T20:51:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5f4c447193047eb51f3dcffde4982d9b2a0ff9b4"
+        },
+        "date": 1798492135133,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 172801357.39,
+            "unit": "ns",
+            "range": "± 1746992.7838819467",
+            "bytesAllocated": 1874608
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 181873224.71,
+            "unit": "ns",
+            "range": "± 3466895.1363922954",
+            "bytesAllocated": 1943304
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5f4c447193047eb51f3dcffde4982d9b2a0ff9b4",
+          "message": "build(deps): update the Tailwind standalone CLI to 4.3.5 (#1086)",
+          "timestamp": "2026-12-28T20:51:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5f4c447193047eb51f3dcffde4982d9b2a0ff9b4"
+        },
+        "date": 1798492135133,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 702.2169860601425,
+            "unit": "ns",
+            "range": "± 1.5109124112222216",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 810.1866385936737,
+            "unit": "ns",
+            "range": "± 6.479689525482015",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 701.4645466804504,
+            "unit": "ns",
+            "range": "± 12.022546423631525",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 6193.580596923828,
+            "unit": "ns",
+            "range": "± 21.36468000214438",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 6766.148822784424,
+            "unit": "ns",
+            "range": "± 34.723469350763025",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 5923.416792869568,
+            "unit": "ns",
+            "range": "± 35.50052012423779",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 58248.26473236084,
+            "unit": "ns",
+            "range": "± 189.58792658407458",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 69152.18409946987,
+            "unit": "ns",
+            "range": "± 297.34041137727354",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 58715.49614715576,
+            "unit": "ns",
+            "range": "± 785.1541714829775",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5f4c447193047eb51f3dcffde4982d9b2a0ff9b4",
+          "message": "build(deps): update the Tailwind standalone CLI to 4.3.5 (#1086)",
+          "timestamp": "2026-12-28T20:51:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5f4c447193047eb51f3dcffde4982d9b2a0ff9b4"
+        },
+        "date": 1798492135133,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.5017416486516595,
+            "unit": "ns",
+            "range": "± 0.006344752327897703",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 702.2645446232387,
+            "unit": "ns",
+            "range": "± 1.4852423840489268",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 28.092682495713234,
+            "unit": "ns",
+            "range": "± 0.10700562116366115",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 6110.5328731536865,
+            "unit": "ns",
+            "range": "± 68.16181098720766",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 310.51220989227295,
+            "unit": "ns",
+            "range": "± 0.6705780917544636",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 61839.76922607422,
+            "unit": "ns",
+            "range": "± 709.0157159106657",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5f4c447193047eb51f3dcffde4982d9b2a0ff9b4",
+          "message": "build(deps): update the Tailwind standalone CLI to 4.3.5 (#1086)",
+          "timestamp": "2026-12-28T20:51:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5f4c447193047eb51f3dcffde4982d9b2a0ff9b4"
+        },
+        "date": 1798492135133,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 88.43496492505074,
+            "unit": "ns",
+            "range": "± 0.32942175626040104",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 79.6201456785202,
+            "unit": "ns",
+            "range": "± 0.25895688412489276",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 774.7512481212616,
+            "unit": "ns",
+            "range": "± 3.626559847420082",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 867.8199679851532,
+            "unit": "ns",
+            "range": "± 4.392530998028669",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8676.07740020752,
+            "unit": "ns",
+            "range": "± 38.676007590671745",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 7117.6406326293945,
+            "unit": "ns",
+            "range": "± 43.648734437242446",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5f4c447193047eb51f3dcffde4982d9b2a0ff9b4",
+          "message": "build(deps): update the Tailwind standalone CLI to 4.3.5 (#1086)",
+          "timestamp": "2026-12-28T20:51:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5f4c447193047eb51f3dcffde4982d9b2a0ff9b4"
+        },
+        "date": 1798492135133,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 977.2204422950745,
+            "unit": "ns",
+            "range": "± 6.411395820754159",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 8526.140971592495,
+            "unit": "ns",
+            "range": "± 35.637350957428445",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 83545.17797851562,
+            "unit": "ns",
+            "range": "± 411.2119499370814",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5f4c447193047eb51f3dcffde4982d9b2a0ff9b4",
+          "message": "build(deps): update the Tailwind standalone CLI to 4.3.5 (#1086)",
+          "timestamp": "2026-12-28T20:51:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5f4c447193047eb51f3dcffde4982d9b2a0ff9b4"
+        },
+        "date": 1798492135133,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 81.48315666615963,
+            "unit": "ns",
+            "range": "± 0.5123553433378489",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 93.46906104258129,
+            "unit": "ns",
+            "range": "± 0.6816696844157777",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 633.1232776641846,
+            "unit": "ns",
+            "range": "± 5.41977669136744",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 920.376336642674,
+            "unit": "ns",
+            "range": "± 7.018058411382819",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 6604.32310295105,
+            "unit": "ns",
+            "range": "± 44.41092246245589",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8183.6150188446045,
+            "unit": "ns",
+            "range": "± 55.759608370522116",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5f4c447193047eb51f3dcffde4982d9b2a0ff9b4",
+          "message": "build(deps): update the Tailwind standalone CLI to 4.3.5 (#1086)",
+          "timestamp": "2026-12-28T20:51:57Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5f4c447193047eb51f3dcffde4982d9b2a0ff9b4"
+        },
+        "date": 1798492135133,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 278426092.96,
+            "unit": "ns",
+            "range": "± 5282738.0742185665",
+            "bytesAllocated": 2642880
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 211043156.25,
+            "unit": "ns",
+            "range": "± 6655786.840350211",
+            "bytesAllocated": 2306816
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 192184888.67,
+            "unit": "ns",
+            "range": "± 3099221.7186093936",
+            "bytesAllocated": 1349000
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 276038613.61,
+            "unit": "ns",
+            "range": "± 5455938.5940523725",
+            "bytesAllocated": 2652528
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 207347286.05,
+            "unit": "ns",
+            "range": "± 2245039.317452158",
+            "bytesAllocated": 2402672
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 190747351.55,
+            "unit": "ns",
+            "range": "± 3697751.9040846187",
+            "bytesAllocated": 1317216
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 376418057.5,
+            "unit": "ns",
+            "range": "± 6935005.6308688",
+            "bytesAllocated": 4716784
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 313340946.54,
+            "unit": "ns",
+            "range": "± 4542379.250303427",
+            "bytesAllocated": 4424016
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 295132417.81,
+            "unit": "ns",
+            "range": "± 3566399.5661333012",
+            "bytesAllocated": 3384616
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 237374960.3,
+            "unit": "ns",
+            "range": "± 4407808.470223181",
+            "bytesAllocated": 2214424
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 173057922.6,
+            "unit": "ns",
+            "range": "± 2121949.3127319547",
+            "bytesAllocated": 1838840
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 179458576.11,
+            "unit": "ns",
+            "range": "± 2525001.5215084404",
+            "bytesAllocated": 1420632
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 154544458.9,
+            "unit": "ns",
+            "range": "± 2904814.526332529",
+            "bytesAllocated": 842816
           }
         ]
       }
