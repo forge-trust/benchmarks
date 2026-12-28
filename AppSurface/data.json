@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798396656580,
+  "lastUpdated": 1798430871956,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -167921,6 +167921,531 @@
             "unit": "ns",
             "range": "± 134.07389328204792",
             "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5d466ca4307338eb64ca59eabf15c5ff26470ad3",
+          "message": "feat(evidence): scope Config, Google Secret Manager and Autofac coverage (#1080)",
+          "timestamp": "2026-12-28T03:52:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5d466ca4307338eb64ca59eabf15c5ff26470ad3"
+        },
+        "date": 1798430871956,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 682.0556019374302,
+            "unit": "ns",
+            "range": "± 2.0624855203132655",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 789.165318608284,
+            "unit": "ns",
+            "range": "± 4.223361918888186",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 708.7560517787933,
+            "unit": "ns",
+            "range": "± 1.9499074383413286",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 6233.039690290178,
+            "unit": "ns",
+            "range": "± 15.503625941692603",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 6862.054128374372,
+            "unit": "ns",
+            "range": "± 52.74309492306532",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 6239.284964425223,
+            "unit": "ns",
+            "range": "± 41.31810290509748",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 61732.83653913225,
+            "unit": "ns",
+            "range": "± 161.66662965823872",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 66861.45072937012,
+            "unit": "ns",
+            "range": "± 322.9053357334561",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 60337.77479771205,
+            "unit": "ns",
+            "range": "± 117.5087381468987",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5d466ca4307338eb64ca59eabf15c5ff26470ad3",
+          "message": "feat(evidence): scope Config, Google Secret Manager and Autofac coverage (#1080)",
+          "timestamp": "2026-12-28T03:52:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5d466ca4307338eb64ca59eabf15c5ff26470ad3"
+        },
+        "date": 1798430871956,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.2918570237234235,
+            "unit": "ns",
+            "range": "± 0.00941396654685702",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 683.2343336343765,
+            "unit": "ns",
+            "range": "± 1.8022692714685142",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 34.865980476140976,
+            "unit": "ns",
+            "range": "± 0.16988275666700275",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 5931.216850280762,
+            "unit": "ns",
+            "range": "± 65.60599534756504",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 281.2338406443596,
+            "unit": "ns",
+            "range": "± 0.399539382702063",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 60212.399658203125,
+            "unit": "ns",
+            "range": "± 410.44949226437575",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5d466ca4307338eb64ca59eabf15c5ff26470ad3",
+          "message": "feat(evidence): scope Config, Google Secret Manager and Autofac coverage (#1080)",
+          "timestamp": "2026-12-28T03:52:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5d466ca4307338eb64ca59eabf15c5ff26470ad3"
+        },
+        "date": 1798430871956,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 86.96579344570637,
+            "unit": "ns",
+            "range": "± 1.3785278281766677",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 85.97052450478077,
+            "unit": "ns",
+            "range": "± 1.1983314600415498",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 694.8473407030106,
+            "unit": "ns",
+            "range": "± 6.943334047459208",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 684.6314799785614,
+            "unit": "ns",
+            "range": "± 13.290007200384466",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8482.53984260559,
+            "unit": "ns",
+            "range": "± 232.04932802829632",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 7663.166088104248,
+            "unit": "ns",
+            "range": "± 61.19000744202011",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5d466ca4307338eb64ca59eabf15c5ff26470ad3",
+          "message": "feat(evidence): scope Config, Google Secret Manager and Autofac coverage (#1080)",
+          "timestamp": "2026-12-28T03:52:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5d466ca4307338eb64ca59eabf15c5ff26470ad3"
+        },
+        "date": 1798430871956,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 60.612966895103455,
+            "unit": "ns",
+            "range": "± 0.05891724471902917",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 77.38914120197296,
+            "unit": "ns",
+            "range": "± 0.4827350122409416",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 591.6694635152817,
+            "unit": "ns",
+            "range": "± 3.426201448066339",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 805.9279667990548,
+            "unit": "ns",
+            "range": "± 3.5844628018430114",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 6556.454104423523,
+            "unit": "ns",
+            "range": "± 116.65411103308281",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 7620.614504814148,
+            "unit": "ns",
+            "range": "± 462.3042294278457",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5d466ca4307338eb64ca59eabf15c5ff26470ad3",
+          "message": "feat(evidence): scope Config, Google Secret Manager and Autofac coverage (#1080)",
+          "timestamp": "2026-12-28T03:52:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5d466ca4307338eb64ca59eabf15c5ff26470ad3"
+        },
+        "date": 1798430871956,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 252761175.5,
+            "unit": "ns",
+            "range": "± 3091176.1523382124",
+            "bytesAllocated": 2627328
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 191222365.87,
+            "unit": "ns",
+            "range": "± 4329040.10949153",
+            "bytesAllocated": 2305576
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 171799061.92,
+            "unit": "ns",
+            "range": "± 2443529.8332919762",
+            "bytesAllocated": 1365008
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 245739877.7,
+            "unit": "ns",
+            "range": "± 4168075.8219768433",
+            "bytesAllocated": 2635272
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 188440955.48,
+            "unit": "ns",
+            "range": "± 3657979.619119614",
+            "bytesAllocated": 2377808
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 170547895.51,
+            "unit": "ns",
+            "range": "± 2181203.296917235",
+            "bytesAllocated": 1316144
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 333219475.86,
+            "unit": "ns",
+            "range": "± 4849875.381352655",
+            "bytesAllocated": 4718296
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 277004919.86,
+            "unit": "ns",
+            "range": "± 4631986.1824688",
+            "bytesAllocated": 4433568
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 261426965.37,
+            "unit": "ns",
+            "range": "± 4123382.7442179946",
+            "bytesAllocated": 3368128
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 214159655.57,
+            "unit": "ns",
+            "range": "± 4352101.828354627",
+            "bytesAllocated": 2218936
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 155037181.54,
+            "unit": "ns",
+            "range": "± 2213113.8063402725",
+            "bytesAllocated": 1824160
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 162337268.83,
+            "unit": "ns",
+            "range": "± 1944378.2553422411",
+            "bytesAllocated": 1419464
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 141429338.25,
+            "unit": "ns",
+            "range": "± 1824191.6383311874",
+            "bytesAllocated": 861776
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5d466ca4307338eb64ca59eabf15c5ff26470ad3",
+          "message": "feat(evidence): scope Config, Google Secret Manager and Autofac coverage (#1080)",
+          "timestamp": "2026-12-28T03:52:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5d466ca4307338eb64ca59eabf15c5ff26470ad3"
+        },
+        "date": 1798430871956,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 919.780920624733,
+            "unit": "ns",
+            "range": "± 6.151735126216515",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 7608.5760288238525,
+            "unit": "ns",
+            "range": "± 426.1123351183666",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 74477.39970397949,
+            "unit": "ns",
+            "range": "± 1405.583034754666",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5d466ca4307338eb64ca59eabf15c5ff26470ad3",
+          "message": "feat(evidence): scope Config, Google Secret Manager and Autofac coverage (#1080)",
+          "timestamp": "2026-12-28T03:52:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5d466ca4307338eb64ca59eabf15c5ff26470ad3"
+        },
+        "date": 1798430871956,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 159486332.88,
+            "unit": "ns",
+            "range": "± 2481131.0041098506",
+            "bytesAllocated": 1858120
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 165326432.08,
+            "unit": "ns",
+            "range": "± 2177391.7407270004",
+            "bytesAllocated": 1955408
           }
         ]
       }
