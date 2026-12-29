@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798565857863,
+  "lastUpdated": 1798572827761,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -170546,6 +170546,531 @@
             "unit": "ns",
             "range": "± 962.8722382057581",
             "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "297516f0403695d65b92a15d15d3a9411d128f7f",
+          "message": "build(deps): update the LikeC4 viewer to IBM Plex Sans 6.0.1 (#1088)",
+          "timestamp": "2026-12-29T19:16:01Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/297516f0403695d65b92a15d15d3a9411d128f7f"
+        },
+        "date": 1798572827761,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 181995000.15,
+            "unit": "ns",
+            "range": "± 2921399.283181334",
+            "bytesAllocated": 1859808
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 191803027.36,
+            "unit": "ns",
+            "range": "± 3910493.8909519804",
+            "bytesAllocated": 2040744
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "297516f0403695d65b92a15d15d3a9411d128f7f",
+          "message": "build(deps): update the LikeC4 viewer to IBM Plex Sans 6.0.1 (#1088)",
+          "timestamp": "2026-12-29T19:16:01Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/297516f0403695d65b92a15d15d3a9411d128f7f"
+        },
+        "date": 1798572827761,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 930.3826636075974,
+            "unit": "ns",
+            "range": "± 27.45868266518094",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 972.0878887176514,
+            "unit": "ns",
+            "range": "± 10.286374394040887",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 823.182997584343,
+            "unit": "ns",
+            "range": "± 9.12566448878301",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 7554.90580368042,
+            "unit": "ns",
+            "range": "± 65.26729784390571",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 8179.941541671753,
+            "unit": "ns",
+            "range": "± 32.79154869364334",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 7323.357834815979,
+            "unit": "ns",
+            "range": "± 72.74092388680236",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 74015.56568908691,
+            "unit": "ns",
+            "range": "± 1435.7980409549045",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 81204.49760437012,
+            "unit": "ns",
+            "range": "± 736.7357668444547",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 73384.32792663574,
+            "unit": "ns",
+            "range": "± 987.0286421012332",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "297516f0403695d65b92a15d15d3a9411d128f7f",
+          "message": "build(deps): update the LikeC4 viewer to IBM Plex Sans 6.0.1 (#1088)",
+          "timestamp": "2026-12-29T19:16:01Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/297516f0403695d65b92a15d15d3a9411d128f7f"
+        },
+        "date": 1798572827761,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 2.5354296695441008,
+            "unit": "ns",
+            "range": "± 0.0349796589164479",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 845.7695238930838,
+            "unit": "ns",
+            "range": "± 5.661649559611907",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 28.40507758408785,
+            "unit": "ns",
+            "range": "± 0.039007344110629574",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 7791.453919410706,
+            "unit": "ns",
+            "range": "± 70.26434069250831",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 280.95318603515625,
+            "unit": "ns",
+            "range": "± 0.22560618121883413",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 75583.53921944754,
+            "unit": "ns",
+            "range": "± 397.5028497409816",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "297516f0403695d65b92a15d15d3a9411d128f7f",
+          "message": "build(deps): update the LikeC4 viewer to IBM Plex Sans 6.0.1 (#1088)",
+          "timestamp": "2026-12-29T19:16:01Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/297516f0403695d65b92a15d15d3a9411d128f7f"
+        },
+        "date": 1798572827761,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 87.41288055692401,
+            "unit": "ns",
+            "range": "± 1.4656413693678367",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 94.4426622192065,
+            "unit": "ns",
+            "range": "± 0.29162555291016734",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 804.4046306610107,
+            "unit": "ns",
+            "range": "± 20.59726707575135",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 849.2969487054007,
+            "unit": "ns",
+            "range": "± 10.130155276711399",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8454.199197769165,
+            "unit": "ns",
+            "range": "± 126.94393448338154",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 8140.536855697632,
+            "unit": "ns",
+            "range": "± 121.09973653351314",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "297516f0403695d65b92a15d15d3a9411d128f7f",
+          "message": "build(deps): update the LikeC4 viewer to IBM Plex Sans 6.0.1 (#1088)",
+          "timestamp": "2026-12-29T19:16:01Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/297516f0403695d65b92a15d15d3a9411d128f7f"
+        },
+        "date": 1798572827761,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1060.404284477234,
+            "unit": "ns",
+            "range": "± 6.830503169228379",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 10650.011577606201,
+            "unit": "ns",
+            "range": "± 59.72156574850642",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 101864.56637573242,
+            "unit": "ns",
+            "range": "± 1101.8170163440782",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "297516f0403695d65b92a15d15d3a9411d128f7f",
+          "message": "build(deps): update the LikeC4 viewer to IBM Plex Sans 6.0.1 (#1088)",
+          "timestamp": "2026-12-29T19:16:01Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/297516f0403695d65b92a15d15d3a9411d128f7f"
+        },
+        "date": 1798572827761,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 78.21522971987724,
+            "unit": "ns",
+            "range": "± 1.4384998013674746",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 105.36919964849949,
+            "unit": "ns",
+            "range": "± 2.7732861775925897",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 777.7039164304733,
+            "unit": "ns",
+            "range": "± 9.381890425240295",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 927.6240257024765,
+            "unit": "ns",
+            "range": "± 10.554369525471463",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8538.56459236145,
+            "unit": "ns",
+            "range": "± 120.412660512662",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8989.206296920776,
+            "unit": "ns",
+            "range": "± 113.13411601073932",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "297516f0403695d65b92a15d15d3a9411d128f7f",
+          "message": "build(deps): update the LikeC4 viewer to IBM Plex Sans 6.0.1 (#1088)",
+          "timestamp": "2026-12-29T19:16:01Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/297516f0403695d65b92a15d15d3a9411d128f7f"
+        },
+        "date": 1798572827761,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 307761073.79,
+            "unit": "ns",
+            "range": "± 8881719.610166566",
+            "bytesAllocated": 2626856
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 235306865.78,
+            "unit": "ns",
+            "range": "± 7853052.663544492",
+            "bytesAllocated": 2324424
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 217797878.3,
+            "unit": "ns",
+            "range": "± 4975487.527277138",
+            "bytesAllocated": 1313968
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 316463688.38,
+            "unit": "ns",
+            "range": "± 5234269.773947874",
+            "bytesAllocated": 2651768
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 233645090.13,
+            "unit": "ns",
+            "range": "± 7372913.904739575",
+            "bytesAllocated": 2376968
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 206855886.04,
+            "unit": "ns",
+            "range": "± 4084457.7359842807",
+            "bytesAllocated": 1312128
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 419902378.48,
+            "unit": "ns",
+            "range": "± 10284442.639231604",
+            "bytesAllocated": 4744584
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 322991127.93,
+            "unit": "ns",
+            "range": "± 8511212.396263333",
+            "bytesAllocated": 4413776
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 305375124.67,
+            "unit": "ns",
+            "range": "± 8800584.5788932",
+            "bytesAllocated": 3367176
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 259186192.65,
+            "unit": "ns",
+            "range": "± 4579204.150837016",
+            "bytesAllocated": 2217152
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 186029797.06,
+            "unit": "ns",
+            "range": "± 2950853.6026765835",
+            "bytesAllocated": 1841616
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 193133139.26,
+            "unit": "ns",
+            "range": "± 4144679.682981157",
+            "bytesAllocated": 1420440
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 162973817.66,
+            "unit": "ns",
+            "range": "± 4923075.616434099",
+            "bytesAllocated": 855712
           }
         ]
       }
