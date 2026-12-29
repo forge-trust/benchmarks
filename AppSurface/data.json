@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798492135133,
+  "lastUpdated": 1798562510599,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -169496,6 +169496,531 @@
             "unit": "ns",
             "range": "± 2904814.526332529",
             "bytesAllocated": 842816
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5c15ccfc2a31f03130e79a7872accb402b2d96bd",
+          "message": "build(deps): update Web and Docs to TypeScript 6.0.3 (#1087)",
+          "timestamp": "2026-12-29T16:21:50Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5c15ccfc2a31f03130e79a7872accb402b2d96bd"
+        },
+        "date": 1798562510599,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 226141400.22,
+            "unit": "ns",
+            "range": "± 3015319.649361428",
+            "bytesAllocated": 1856032
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 239512097.37,
+            "unit": "ns",
+            "range": "± 3418833.122501073",
+            "bytesAllocated": 1958568
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5c15ccfc2a31f03130e79a7872accb402b2d96bd",
+          "message": "build(deps): update Web and Docs to TypeScript 6.0.3 (#1087)",
+          "timestamp": "2026-12-29T16:21:50Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5c15ccfc2a31f03130e79a7872accb402b2d96bd"
+        },
+        "date": 1798562510599,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 1081.1941683632988,
+            "unit": "ns",
+            "range": "± 11.48050840261625",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1216.6023733956474,
+            "unit": "ns",
+            "range": "± 6.1869446459677135",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 1055.2703094482422,
+            "unit": "ns",
+            "range": "± 3.717927112289082",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 9469.577769688198,
+            "unit": "ns",
+            "range": "± 35.42138459365721",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 10785.763076782227,
+            "unit": "ns",
+            "range": "± 33.37267891257294",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 10605.362195968628,
+            "unit": "ns",
+            "range": "± 157.23521729226587",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 92220.76187133789,
+            "unit": "ns",
+            "range": "± 253.99912237119383",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 107439.89222935268,
+            "unit": "ns",
+            "range": "± 1194.1150035803212",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 93154.98844909668,
+            "unit": "ns",
+            "range": "± 820.9258793613282",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5c15ccfc2a31f03130e79a7872accb402b2d96bd",
+          "message": "build(deps): update Web and Docs to TypeScript 6.0.3 (#1087)",
+          "timestamp": "2026-12-29T16:21:50Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5c15ccfc2a31f03130e79a7872accb402b2d96bd"
+        },
+        "date": 1798562510599,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.2134765858451524,
+            "unit": "ns",
+            "range": "± 0.003091612796659926",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 1267.2673770359584,
+            "unit": "ns",
+            "range": "± 5.6457004634924415",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 36.59877840110234,
+            "unit": "ns",
+            "range": "± 0.038006106617979755",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 9378.18546295166,
+            "unit": "ns",
+            "range": "± 21.42474878202873",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 362.45506361552646,
+            "unit": "ns",
+            "range": "± 0.530650926691503",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 93194.23182678223,
+            "unit": "ns",
+            "range": "± 908.1055958542938",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5c15ccfc2a31f03130e79a7872accb402b2d96bd",
+          "message": "build(deps): update Web and Docs to TypeScript 6.0.3 (#1087)",
+          "timestamp": "2026-12-29T16:21:50Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5c15ccfc2a31f03130e79a7872accb402b2d96bd"
+        },
+        "date": 1798562510599,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 113.03258535265923,
+            "unit": "ns",
+            "range": "± 2.1472140815136846",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 120.82445062696934,
+            "unit": "ns",
+            "range": "± 1.6378607543196702",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1080.4497292041779,
+            "unit": "ns",
+            "range": "± 8.125560119757255",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1085.56862449646,
+            "unit": "ns",
+            "range": "± 22.882783533119994",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 10358.242769241333,
+            "unit": "ns",
+            "range": "± 243.10144339603116",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10925.018668038505,
+            "unit": "ns",
+            "range": "± 139.15316372315814",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5c15ccfc2a31f03130e79a7872accb402b2d96bd",
+          "message": "build(deps): update Web and Docs to TypeScript 6.0.3 (#1087)",
+          "timestamp": "2026-12-29T16:21:50Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5c15ccfc2a31f03130e79a7872accb402b2d96bd"
+        },
+        "date": 1798562510599,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 366183811.4,
+            "unit": "ns",
+            "range": "± 5984925.348247952",
+            "bytesAllocated": 2626856
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 271344626.1,
+            "unit": "ns",
+            "range": "± 3633820.456726713",
+            "bytesAllocated": 2422832
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 249402146.91,
+            "unit": "ns",
+            "range": "± 3449703.032732698",
+            "bytesAllocated": 1289320
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 364196976.51,
+            "unit": "ns",
+            "range": "± 3712300.866893367",
+            "bytesAllocated": 2652712
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 272530374.69,
+            "unit": "ns",
+            "range": "± 4839518.478758285",
+            "bytesAllocated": 2379256
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 250361222.94,
+            "unit": "ns",
+            "range": "± 2977376.9672432174",
+            "bytesAllocated": 1317032
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 480991656.96,
+            "unit": "ns",
+            "range": "± 6398820.590040349",
+            "bytesAllocated": 4721216
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 394926376.96,
+            "unit": "ns",
+            "range": "± 6088056.937580063",
+            "bytesAllocated": 4412504
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 372181842.62,
+            "unit": "ns",
+            "range": "± 7110772.317944473",
+            "bytesAllocated": 3372616
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 314711865.53,
+            "unit": "ns",
+            "range": "± 3951303.723781694",
+            "bytesAllocated": 2215976
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 229179501.3,
+            "unit": "ns",
+            "range": "± 4127480.156927247",
+            "bytesAllocated": 1854576
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 240932365.99,
+            "unit": "ns",
+            "range": "± 2414539.330250844",
+            "bytesAllocated": 1415288
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 207967054.77,
+            "unit": "ns",
+            "range": "± 4589574.982184897",
+            "bytesAllocated": 872120
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5c15ccfc2a31f03130e79a7872accb402b2d96bd",
+          "message": "build(deps): update Web and Docs to TypeScript 6.0.3 (#1087)",
+          "timestamp": "2026-12-29T16:21:50Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5c15ccfc2a31f03130e79a7872accb402b2d96bd"
+        },
+        "date": 1798562510599,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 105.5880297422409,
+            "unit": "ns",
+            "range": "± 0.5930952187079794",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 117.93575947625297,
+            "unit": "ns",
+            "range": "± 1.9297309738577093",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1053.9371325969696,
+            "unit": "ns",
+            "range": "± 54.14304763289389",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1132.6545503139496,
+            "unit": "ns",
+            "range": "± 25.202293996220057",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 10037.650933401925,
+            "unit": "ns",
+            "range": "± 47.58852719543572",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 11534.891751970563,
+            "unit": "ns",
+            "range": "± 43.607011809893976",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5c15ccfc2a31f03130e79a7872accb402b2d96bd",
+          "message": "build(deps): update Web and Docs to TypeScript 6.0.3 (#1087)",
+          "timestamp": "2026-12-29T16:21:50Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/5c15ccfc2a31f03130e79a7872accb402b2d96bd"
+        },
+        "date": 1798562510599,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1574.2086889743805,
+            "unit": "ns",
+            "range": "± 18.534717544548347",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 12548.804473876953,
+            "unit": "ns",
+            "range": "± 46.78920020616113",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 123818.57437133789,
+            "unit": "ns",
+            "range": "± 696.9203594364197",
+            "bytesAllocated": 232376
           }
         ]
       }
