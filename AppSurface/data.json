@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798600671668,
+  "lastUpdated": 1798600965713,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -171596,6 +171596,531 @@
             "unit": "ns",
             "range": "± 5887835.854006847",
             "bytesAllocated": 873376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "b2602e648e0a2ec9369e9c26a23b388aff911d15",
+          "message": "feat(keycloak): add offline recovery for retained Alpine image builds (#1095)",
+          "timestamp": "2026-12-30T03:02:30Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/b2602e648e0a2ec9369e9c26a23b388aff911d15"
+        },
+        "date": 1798600965713,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 231075167.51,
+            "unit": "ns",
+            "range": "± 5350179.954908175",
+            "bytesAllocated": 1875448
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 243811735.61,
+            "unit": "ns",
+            "range": "± 4456699.556878654",
+            "bytesAllocated": 1957656
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "b2602e648e0a2ec9369e9c26a23b388aff911d15",
+          "message": "feat(keycloak): add offline recovery for retained Alpine image builds (#1095)",
+          "timestamp": "2026-12-30T03:02:30Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/b2602e648e0a2ec9369e9c26a23b388aff911d15"
+        },
+        "date": 1798600965713,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 370637938.28,
+            "unit": "ns",
+            "range": "± 7422450.100047105",
+            "bytesAllocated": 2644136
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 274243521.09,
+            "unit": "ns",
+            "range": "± 5009847.055065015",
+            "bytesAllocated": 2322872
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 254103326.32,
+            "unit": "ns",
+            "range": "± 7235654.790648709",
+            "bytesAllocated": 1290864
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 369320685.64,
+            "unit": "ns",
+            "range": "± 7422649.559361736",
+            "bytesAllocated": 2677848
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 273094407.99,
+            "unit": "ns",
+            "range": "± 4711092.323267436",
+            "bytesAllocated": 2379736
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 262377977.7,
+            "unit": "ns",
+            "range": "± 6279656.742018347",
+            "bytesAllocated": 1312128
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 481565673.77,
+            "unit": "ns",
+            "range": "± 5796939.815968143",
+            "bytesAllocated": 4763872
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 403198762.52,
+            "unit": "ns",
+            "range": "± 10877720.133649088",
+            "bytesAllocated": 4411680
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 393791483.49,
+            "unit": "ns",
+            "range": "± 11768431.28528885",
+            "bytesAllocated": 3367464
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 341196856.47,
+            "unit": "ns",
+            "range": "± 6528347.668923029",
+            "bytesAllocated": 2220392
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 246110879.23,
+            "unit": "ns",
+            "range": "± 4927109.382673141",
+            "bytesAllocated": 1841648
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 248975812.86,
+            "unit": "ns",
+            "range": "± 7447295.74870508",
+            "bytesAllocated": 1403544
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 206778971.21,
+            "unit": "ns",
+            "range": "± 5149907.6735875225",
+            "bytesAllocated": 959552
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "b2602e648e0a2ec9369e9c26a23b388aff911d15",
+          "message": "feat(keycloak): add offline recovery for retained Alpine image builds (#1095)",
+          "timestamp": "2026-12-30T03:02:30Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/b2602e648e0a2ec9369e9c26a23b388aff911d15"
+        },
+        "date": 1798600965713,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.292349847299712,
+            "unit": "ns",
+            "range": "± 0.004519460187553989",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 1110.1060395240784,
+            "unit": "ns",
+            "range": "± 4.611477237461378",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 38.9132267460227,
+            "unit": "ns",
+            "range": "± 0.2866335454909298",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 9936.613409042358,
+            "unit": "ns",
+            "range": "± 67.4669443476954",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 321.23933470249176,
+            "unit": "ns",
+            "range": "± 2.8444776783577805",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 95171.96341378348,
+            "unit": "ns",
+            "range": "± 356.5951563747328",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "b2602e648e0a2ec9369e9c26a23b388aff911d15",
+          "message": "feat(keycloak): add offline recovery for retained Alpine image builds (#1095)",
+          "timestamp": "2026-12-30T03:02:30Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/b2602e648e0a2ec9369e9c26a23b388aff911d15"
+        },
+        "date": 1798600965713,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 113.82939177751541,
+            "unit": "ns",
+            "range": "± 1.487874497690152",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 119.33883830479213,
+            "unit": "ns",
+            "range": "± 0.9269860373427573",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1112.0699435642787,
+            "unit": "ns",
+            "range": "± 9.143534222989194",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1091.6162235736847,
+            "unit": "ns",
+            "range": "± 8.150477910024874",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 10648.99681854248,
+            "unit": "ns",
+            "range": "± 78.50149391646671",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10941.368154525757,
+            "unit": "ns",
+            "range": "± 72.0504740840374",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "b2602e648e0a2ec9369e9c26a23b388aff911d15",
+          "message": "feat(keycloak): add offline recovery for retained Alpine image builds (#1095)",
+          "timestamp": "2026-12-30T03:02:30Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/b2602e648e0a2ec9369e9c26a23b388aff911d15"
+        },
+        "date": 1798600965713,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 1107.9759483337402,
+            "unit": "ns",
+            "range": "± 9.809989534419936",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1280.9469630718231,
+            "unit": "ns",
+            "range": "± 2.7009702466236325",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 1039.605456352234,
+            "unit": "ns",
+            "range": "± 10.290103337014452",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 9728.203759329659,
+            "unit": "ns",
+            "range": "± 65.94464934007938",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 11128.840608596802,
+            "unit": "ns",
+            "range": "± 123.86978207707361",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 9320.704936981201,
+            "unit": "ns",
+            "range": "± 187.5623820361811",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 94858.21788024902,
+            "unit": "ns",
+            "range": "± 482.75027487795444",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 110876.01510620117,
+            "unit": "ns",
+            "range": "± 1475.0017160395084",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 94534.31552124023,
+            "unit": "ns",
+            "range": "± 829.1963705726561",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "b2602e648e0a2ec9369e9c26a23b388aff911d15",
+          "message": "feat(keycloak): add offline recovery for retained Alpine image builds (#1095)",
+          "timestamp": "2026-12-30T03:02:30Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/b2602e648e0a2ec9369e9c26a23b388aff911d15"
+        },
+        "date": 1798600965713,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 103.85363013403756,
+            "unit": "ns",
+            "range": "± 0.5494594842236276",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 123.95084547996521,
+            "unit": "ns",
+            "range": "± 1.1562773373677842",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1007.4541702270508,
+            "unit": "ns",
+            "range": "± 11.700731360389032",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1198.3532633781433,
+            "unit": "ns",
+            "range": "± 8.199989781160928",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9846.287214006696,
+            "unit": "ns",
+            "range": "± 19.955094799328585",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 11684.089288711548,
+            "unit": "ns",
+            "range": "± 68.88715646250658",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "b2602e648e0a2ec9369e9c26a23b388aff911d15",
+          "message": "feat(keycloak): add offline recovery for retained Alpine image builds (#1095)",
+          "timestamp": "2026-12-30T03:02:30Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/b2602e648e0a2ec9369e9c26a23b388aff911d15"
+        },
+        "date": 1798600965713,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1481.8973109722137,
+            "unit": "ns",
+            "range": "± 10.52242037187279",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 13263.598300933838,
+            "unit": "ns",
+            "range": "± 115.42867986464718",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 130491.19723510742,
+            "unit": "ns",
+            "range": "± 603.8890541916882",
+            "bytesAllocated": 232376
           }
         ]
       }
