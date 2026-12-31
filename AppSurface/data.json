@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798726856843,
+  "lastUpdated": 1798727296468,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -173171,6 +173171,531 @@
             "unit": "ns",
             "range": "± 7107642.673700189",
             "bytesAllocated": 840856
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1f92eadf15c27b59452ae7feffc06cdd85acc2a3",
+          "message": "fix(keycloak): bind the Corretto module allowance to the verified Linux platform (#1098)",
+          "timestamp": "2026-12-31T14:09:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1f92eadf15c27b59452ae7feffc06cdd85acc2a3"
+        },
+        "date": 1798727296468,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 218151007.1,
+            "unit": "ns",
+            "range": "± 4887766.844347247",
+            "bytesAllocated": 1873080
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 230320033.04,
+            "unit": "ns",
+            "range": "± 4752402.756264852",
+            "bytesAllocated": 2043312
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1f92eadf15c27b59452ae7feffc06cdd85acc2a3",
+          "message": "fix(keycloak): bind the Corretto module allowance to the verified Linux platform (#1098)",
+          "timestamp": "2026-12-31T14:09:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1f92eadf15c27b59452ae7feffc06cdd85acc2a3"
+        },
+        "date": 1798727296468,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 946.3700844049454,
+            "unit": "ns",
+            "range": "± 6.437655477426555",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1042.6674169812884,
+            "unit": "ns",
+            "range": "± 11.906389679848846",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 924.9688344682966,
+            "unit": "ns",
+            "range": "± 2.9416925178460795",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 8325.798027038574,
+            "unit": "ns",
+            "range": "± 63.10346436609316",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 9187.364314488002,
+            "unit": "ns",
+            "range": "± 46.87472306470451",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 8243.92837524414,
+            "unit": "ns",
+            "range": "± 50.908854915476795",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 82604.97535705566,
+            "unit": "ns",
+            "range": "± 416.48774415927704",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 95214.37632751465,
+            "unit": "ns",
+            "range": "± 1327.5783169425877",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 84073.23585510254,
+            "unit": "ns",
+            "range": "± 560.0646035806054",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1f92eadf15c27b59452ae7feffc06cdd85acc2a3",
+          "message": "fix(keycloak): bind the Corretto module allowance to the verified Linux platform (#1098)",
+          "timestamp": "2026-12-31T14:09:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1f92eadf15c27b59452ae7feffc06cdd85acc2a3"
+        },
+        "date": 1798727296468,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 88.01936404407024,
+            "unit": "ns",
+            "range": "± 0.8197140516109652",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 95.78883148729801,
+            "unit": "ns",
+            "range": "± 1.2055886666584306",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 841.6125740323748,
+            "unit": "ns",
+            "range": "± 8.954220784701874",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 845.7985132762363,
+            "unit": "ns",
+            "range": "± 6.401505506040816",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8982.185012817383,
+            "unit": "ns",
+            "range": "± 60.127579976487986",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 8761.13207244873,
+            "unit": "ns",
+            "range": "± 150.34593211999885",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1f92eadf15c27b59452ae7feffc06cdd85acc2a3",
+          "message": "fix(keycloak): bind the Corretto module allowance to the verified Linux platform (#1098)",
+          "timestamp": "2026-12-31T14:09:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1f92eadf15c27b59452ae7feffc06cdd85acc2a3"
+        },
+        "date": 1798727296468,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 2.792654291726649,
+            "unit": "ns",
+            "range": "± 0.03636704808633986",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 917.6017333439419,
+            "unit": "ns",
+            "range": "± 5.2943626259271355",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 31.128374211490154,
+            "unit": "ns",
+            "range": "± 0.24733885104267367",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 8262.72029876709,
+            "unit": "ns",
+            "range": "± 67.34134389622359",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 317.0763648748398,
+            "unit": "ns",
+            "range": "± 2.5153968717057826",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 82316.49368286133,
+            "unit": "ns",
+            "range": "± 448.34920701271443",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1f92eadf15c27b59452ae7feffc06cdd85acc2a3",
+          "message": "fix(keycloak): bind the Corretto module allowance to the verified Linux platform (#1098)",
+          "timestamp": "2026-12-31T14:09:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1f92eadf15c27b59452ae7feffc06cdd85acc2a3"
+        },
+        "date": 1798727296468,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 84.55386886000633,
+            "unit": "ns",
+            "range": "± 1.312939578511915",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 99.04550632834435,
+            "unit": "ns",
+            "range": "± 1.657649158738388",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 809.8299949169159,
+            "unit": "ns",
+            "range": "± 21.275186459180087",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 926.8041551113129,
+            "unit": "ns",
+            "range": "± 14.802866849583687",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7941.019008636475,
+            "unit": "ns",
+            "range": "± 73.38798035817769",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 9161.41239275251,
+            "unit": "ns",
+            "range": "± 122.09989164103588",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1f92eadf15c27b59452ae7feffc06cdd85acc2a3",
+          "message": "fix(keycloak): bind the Corretto module allowance to the verified Linux platform (#1098)",
+          "timestamp": "2026-12-31T14:09:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1f92eadf15c27b59452ae7feffc06cdd85acc2a3"
+        },
+        "date": 1798727296468,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1068.0711426734924,
+            "unit": "ns",
+            "range": "± 15.58159826769688",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 10016.952163696289,
+            "unit": "ns",
+            "range": "± 145.17446154741813",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 97436.55293273926,
+            "unit": "ns",
+            "range": "± 2016.9824539064525",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "1f92eadf15c27b59452ae7feffc06cdd85acc2a3",
+          "message": "fix(keycloak): bind the Corretto module allowance to the verified Linux platform (#1098)",
+          "timestamp": "2026-12-31T14:09:14Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/1f92eadf15c27b59452ae7feffc06cdd85acc2a3"
+        },
+        "date": 1798727296468,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 333861819.43,
+            "unit": "ns",
+            "range": "± 5782492.056279967",
+            "bytesAllocated": 2645792
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 249410182.35,
+            "unit": "ns",
+            "range": "± 4372586.151158318",
+            "bytesAllocated": 2419248
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 232433482.18,
+            "unit": "ns",
+            "range": "± 6132268.367657995",
+            "bytesAllocated": 1289008
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 343430525.66,
+            "unit": "ns",
+            "range": "± 7406021.31202344",
+            "bytesAllocated": 2653048
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 263837531.08,
+            "unit": "ns",
+            "range": "± 5178446.533822576",
+            "bytesAllocated": 2361976
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 243434355.46,
+            "unit": "ns",
+            "range": "± 5931417.28917648",
+            "bytesAllocated": 1318184
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 454478648.32,
+            "unit": "ns",
+            "range": "± 7440729.316033714",
+            "bytesAllocated": 4744040
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 383403014.55,
+            "unit": "ns",
+            "range": "± 6503499.765663987",
+            "bytesAllocated": 4407912
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 359205856.19,
+            "unit": "ns",
+            "range": "± 5963525.211579552",
+            "bytesAllocated": 3408400
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 304225143.98,
+            "unit": "ns",
+            "range": "± 6380616.977738604",
+            "bytesAllocated": 2220184
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 218799647.7,
+            "unit": "ns",
+            "range": "± 6551561.140370043",
+            "bytesAllocated": 1842168
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 226103910.73,
+            "unit": "ns",
+            "range": "± 4758153.345281419",
+            "bytesAllocated": 1419592
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 197018397.13,
+            "unit": "ns",
+            "range": "± 3969566.4973303014",
+            "bytesAllocated": 858520
           }
         ]
       }
