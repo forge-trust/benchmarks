@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798600965713,
+  "lastUpdated": 1798725641886,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -172121,6 +172121,531 @@
             "unit": "ns",
             "range": "± 603.8890541916882",
             "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "836399aaa0f2e82a9f3b4adc088c2f62daf140b3",
+          "message": "test(evidence): qualify protected owner lifecycle on Linux (N13–N15) (#1096)",
+          "timestamp": "2026-12-31T13:44:27Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/836399aaa0f2e82a9f3b4adc088c2f62daf140b3"
+        },
+        "date": 1798725641886,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 696.9604288736979,
+            "unit": "ns",
+            "range": "± 2.341420208211282",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 780.3566496372223,
+            "unit": "ns",
+            "range": "± 4.606387300266932",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 727.7179411649704,
+            "unit": "ns",
+            "range": "± 4.431917740370143",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 6144.970472335815,
+            "unit": "ns",
+            "range": "± 49.132735007750185",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 6968.699920654297,
+            "unit": "ns",
+            "range": "± 41.776600675033144",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 6317.868640354702,
+            "unit": "ns",
+            "range": "± 40.49265624944593",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 63912.82225036621,
+            "unit": "ns",
+            "range": "± 499.6838983468737",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 67717.61706542969,
+            "unit": "ns",
+            "range": "± 274.55148686671777",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 61842.56471470424,
+            "unit": "ns",
+            "range": "± 151.3925648726085",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "836399aaa0f2e82a9f3b4adc088c2f62daf140b3",
+          "message": "test(evidence): qualify protected owner lifecycle on Linux (N13–N15) (#1096)",
+          "timestamp": "2026-12-31T13:44:27Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/836399aaa0f2e82a9f3b4adc088c2f62daf140b3"
+        },
+        "date": 1798725641886,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.288263545504638,
+            "unit": "ns",
+            "range": "± 0.006895056020724126",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 679.1914521853129,
+            "unit": "ns",
+            "range": "± 2.1070301879502202",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 34.96537137776613,
+            "unit": "ns",
+            "range": "± 0.07597357025678733",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 5947.038775444031,
+            "unit": "ns",
+            "range": "± 28.348294166974437",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 281.0117968831743,
+            "unit": "ns",
+            "range": "± 0.0958723674374882",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 59671.14224679129,
+            "unit": "ns",
+            "range": "± 305.8942976706845",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "836399aaa0f2e82a9f3b4adc088c2f62daf140b3",
+          "message": "test(evidence): qualify protected owner lifecycle on Linux (N13–N15) (#1096)",
+          "timestamp": "2026-12-31T13:44:27Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/836399aaa0f2e82a9f3b4adc088c2f62daf140b3"
+        },
+        "date": 1798725641886,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 101.84175927298409,
+            "unit": "ns",
+            "range": "± 0.4182775443190589",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 95.20330053567886,
+            "unit": "ns",
+            "range": "± 1.8651724246219759",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 921.472488284111,
+            "unit": "ns",
+            "range": "± 14.596285682507638",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 855.8825531005859,
+            "unit": "ns",
+            "range": "± 35.51525207946028",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8279.910502842495,
+            "unit": "ns",
+            "range": "± 62.440836947245685",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 7663.591744422913,
+            "unit": "ns",
+            "range": "± 158.71097384604553",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "836399aaa0f2e82a9f3b4adc088c2f62daf140b3",
+          "message": "test(evidence): qualify protected owner lifecycle on Linux (N13–N15) (#1096)",
+          "timestamp": "2026-12-31T13:44:27Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/836399aaa0f2e82a9f3b4adc088c2f62daf140b3"
+        },
+        "date": 1798725641886,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 159819981.67,
+            "unit": "ns",
+            "range": "± 1778726.9264455882",
+            "bytesAllocated": 1863592
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 168169154.78,
+            "unit": "ns",
+            "range": "± 2128231.4758456736",
+            "bytesAllocated": 2041400
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "836399aaa0f2e82a9f3b4adc088c2f62daf140b3",
+          "message": "test(evidence): qualify protected owner lifecycle on Linux (N13–N15) (#1096)",
+          "timestamp": "2026-12-31T13:44:27Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/836399aaa0f2e82a9f3b4adc088c2f62daf140b3"
+        },
+        "date": 1798725641886,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 947.5280584096909,
+            "unit": "ns",
+            "range": "± 5.590006726321505",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 8086.075662612915,
+            "unit": "ns",
+            "range": "± 30.448241463264694",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 80829.44703674316,
+            "unit": "ns",
+            "range": "± 153.71756736352674",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "836399aaa0f2e82a9f3b4adc088c2f62daf140b3",
+          "message": "test(evidence): qualify protected owner lifecycle on Linux (N13–N15) (#1096)",
+          "timestamp": "2026-12-31T13:44:27Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/836399aaa0f2e82a9f3b4adc088c2f62daf140b3"
+        },
+        "date": 1798725641886,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 74.65537819266319,
+            "unit": "ns",
+            "range": "± 1.1495291943934212",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 90.48506891727448,
+            "unit": "ns",
+            "range": "± 1.3076736826668895",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 830.1542630195618,
+            "unit": "ns",
+            "range": "± 2.4190664113314453",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 882.4713901281357,
+            "unit": "ns",
+            "range": "± 22.243775097145456",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7932.3553676605225,
+            "unit": "ns",
+            "range": "± 372.7341657269164",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 8214.784997940063,
+            "unit": "ns",
+            "range": "± 87.76293061531037",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "836399aaa0f2e82a9f3b4adc088c2f62daf140b3",
+          "message": "test(evidence): qualify protected owner lifecycle on Linux (N13–N15) (#1096)",
+          "timestamp": "2026-12-31T13:44:27Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/836399aaa0f2e82a9f3b4adc088c2f62daf140b3"
+        },
+        "date": 1798725641886,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 251804791.74,
+            "unit": "ns",
+            "range": "± 4735998.097762597",
+            "bytesAllocated": 2651144
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 191490806.93,
+            "unit": "ns",
+            "range": "± 3667488.5531097976",
+            "bytesAllocated": 2322736
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 173037280.94,
+            "unit": "ns",
+            "range": "± 2297723.6153741376",
+            "bytesAllocated": 1385552
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 256328013.42,
+            "unit": "ns",
+            "range": "± 4060146.690437737",
+            "bytesAllocated": 2652104
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 196939462.18,
+            "unit": "ns",
+            "range": "± 3323388.949117811",
+            "bytesAllocated": 2377840
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 177115006.24,
+            "unit": "ns",
+            "range": "± 2071828.1034631568",
+            "bytesAllocated": 1416200
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 345760656.74,
+            "unit": "ns",
+            "range": "± 3779508.9612126336",
+            "bytesAllocated": 4768376
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 286146201.94,
+            "unit": "ns",
+            "range": "± 3997941.5782972113",
+            "bytesAllocated": 4406792
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 271783507.18,
+            "unit": "ns",
+            "range": "± 3608486.0953505295",
+            "bytesAllocated": 3368736
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 221050419.67,
+            "unit": "ns",
+            "range": "± 3285018.297160657",
+            "bytesAllocated": 2200376
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 159249804.51,
+            "unit": "ns",
+            "range": "± 1729006.5957679455",
+            "bytesAllocated": 1842096
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 165787239.39,
+            "unit": "ns",
+            "range": "± 1885903.6677127227",
+            "bytesAllocated": 1417728
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 142272830.56,
+            "unit": "ns",
+            "range": "± 1826724.8547142823",
+            "bytesAllocated": 872400
           }
         ]
       }
