@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798823754820,
+  "lastUpdated": 1798839773092,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -175796,6 +175796,531 @@
             "unit": "ns",
             "range": "± 72.39914003787707",
             "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "7195375309d55be461c53596b06f135f5656207f",
+          "message": "build(deps): upgrade Scalar.AspNetCore to 3.6.0 (#1100)",
+          "timestamp": "2027-01-01T21:24:36Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/7195375309d55be461c53596b06f135f5656207f"
+        },
+        "date": 1798839773092,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 191007775.5,
+            "unit": "ns",
+            "range": "± 5064924.5546614",
+            "bytesAllocated": 1951512
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 201723170.3,
+            "unit": "ns",
+            "range": "± 5836799.477112022",
+            "bytesAllocated": 1925496
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "7195375309d55be461c53596b06f135f5656207f",
+          "message": "build(deps): upgrade Scalar.AspNetCore to 3.6.0 (#1100)",
+          "timestamp": "2027-01-01T21:24:36Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/7195375309d55be461c53596b06f135f5656207f"
+        },
+        "date": 1798839773092,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 2.514826787369592,
+            "unit": "ns",
+            "range": "± 0.00586137912859013",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 824.5081121921539,
+            "unit": "ns",
+            "range": "± 6.976153615026382",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 28.152068568127497,
+            "unit": "ns",
+            "range": "± 0.09045906268606135",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 7587.049406051636,
+            "unit": "ns",
+            "range": "± 62.11739534411852",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 280.87898564338684,
+            "unit": "ns",
+            "range": "± 0.2315258363819632",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 78492.06059047153,
+            "unit": "ns",
+            "range": "± 636.4875727965217",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "7195375309d55be461c53596b06f135f5656207f",
+          "message": "build(deps): upgrade Scalar.AspNetCore to 3.6.0 (#1100)",
+          "timestamp": "2027-01-01T21:24:36Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/7195375309d55be461c53596b06f135f5656207f"
+        },
+        "date": 1798839773092,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 88.84680460393429,
+            "unit": "ns",
+            "range": "± 1.074618125329747",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 93.83935849155698,
+            "unit": "ns",
+            "range": "± 1.0692922896604078",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 848.3052452802658,
+            "unit": "ns",
+            "range": "± 3.894152156080465",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 874.706245303154,
+            "unit": "ns",
+            "range": "± 24.749140522667552",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 8402.446649551392,
+            "unit": "ns",
+            "range": "± 74.78615479318849",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 8077.672769546509,
+            "unit": "ns",
+            "range": "± 130.9326559641211",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "7195375309d55be461c53596b06f135f5656207f",
+          "message": "build(deps): upgrade Scalar.AspNetCore to 3.6.0 (#1100)",
+          "timestamp": "2027-01-01T21:24:36Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/7195375309d55be461c53596b06f135f5656207f"
+        },
+        "date": 1798839773092,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1190.182582310268,
+            "unit": "ns",
+            "range": "± 11.051088352809558",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 10324.022944859096,
+            "unit": "ns",
+            "range": "± 71.5753928572151",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 95080.03114318848,
+            "unit": "ns",
+            "range": "± 684.8287125774747",
+            "bytesAllocated": 232376
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "7195375309d55be461c53596b06f135f5656207f",
+          "message": "build(deps): upgrade Scalar.AspNetCore to 3.6.0 (#1100)",
+          "timestamp": "2027-01-01T21:24:36Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/7195375309d55be461c53596b06f135f5656207f"
+        },
+        "date": 1798839773092,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 81.50423057377338,
+            "unit": "ns",
+            "range": "± 1.2435312442845443",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 96.57560332332339,
+            "unit": "ns",
+            "range": "± 1.4111337703754254",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 777.2638051169259,
+            "unit": "ns",
+            "range": "± 4.087767416429943",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 933.0280532836914,
+            "unit": "ns",
+            "range": "± 10.760488174145014",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 7577.563888549805,
+            "unit": "ns",
+            "range": "± 103.40703574199331",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 9147.083896636963,
+            "unit": "ns",
+            "range": "± 107.89861855857814",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "7195375309d55be461c53596b06f135f5656207f",
+          "message": "build(deps): upgrade Scalar.AspNetCore to 3.6.0 (#1100)",
+          "timestamp": "2027-01-01T21:24:36Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/7195375309d55be461c53596b06f135f5656207f"
+        },
+        "date": 1798839773092,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 818.5767858028412,
+            "unit": "ns",
+            "range": "± 4.682127348703907",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 956.7402105331421,
+            "unit": "ns",
+            "range": "± 6.385101863587371",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 827.7366147722516,
+            "unit": "ns",
+            "range": "± 1.585811119588716",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 7270.614625930786,
+            "unit": "ns",
+            "range": "± 38.679155828543124",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 8772.980499267578,
+            "unit": "ns",
+            "range": "± 88.32705624557066",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 7475.192952156067,
+            "unit": "ns",
+            "range": "± 35.75466140609677",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 73558.72129603794,
+            "unit": "ns",
+            "range": "± 409.53967280185697",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 81775.929460798,
+            "unit": "ns",
+            "range": "± 113.11657703515672",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 74527.68518066406,
+            "unit": "ns",
+            "range": "± 229.57250154062905",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "7195375309d55be461c53596b06f135f5656207f",
+          "message": "build(deps): upgrade Scalar.AspNetCore to 3.6.0 (#1100)",
+          "timestamp": "2027-01-01T21:24:36Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/7195375309d55be461c53596b06f135f5656207f"
+        },
+        "date": 1798839773092,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 318615483.77,
+            "unit": "ns",
+            "range": "± 9241641.173286842",
+            "bytesAllocated": 2625832
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 239599546.1,
+            "unit": "ns",
+            "range": "± 7763573.409008241",
+            "bytesAllocated": 2423360
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 215944730.06,
+            "unit": "ns",
+            "range": "± 6086120.9202381605",
+            "bytesAllocated": 1271424
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 314232342.91,
+            "unit": "ns",
+            "range": "± 11044098.75862702",
+            "bytesAllocated": 2652600
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 236956761.05,
+            "unit": "ns",
+            "range": "± 7849621.390631831",
+            "bytesAllocated": 2355016
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 215060919.88,
+            "unit": "ns",
+            "range": "± 6484439.530824086",
+            "bytesAllocated": 1317928
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 412891331.18,
+            "unit": "ns",
+            "range": "± 9767000.854063444",
+            "bytesAllocated": 4725224
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 344478765.41,
+            "unit": "ns",
+            "range": "± 11860440.417945769",
+            "bytesAllocated": 4436264
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 320302507.44,
+            "unit": "ns",
+            "range": "± 10745892.871831436",
+            "bytesAllocated": 3392736
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 271981082.19,
+            "unit": "ns",
+            "range": "± 8619659.840280434",
+            "bytesAllocated": 2215448
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 193649618.69,
+            "unit": "ns",
+            "range": "± 5742182.713656852",
+            "bytesAllocated": 1840584
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 200380956.7,
+            "unit": "ns",
+            "range": "± 5770358.918397291",
+            "bytesAllocated": 1421008
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 175395157.95,
+            "unit": "ns",
+            "range": "± 5806440.627248546",
+            "bytesAllocated": 858520
           }
         ]
       }
