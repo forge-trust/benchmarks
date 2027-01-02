@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798852647986,
+  "lastUpdated": 1798852794042,
   "repoUrl": "https://github.com/forge-trust/AppSurface",
   "entries": {
     "AppSurface": [
@@ -177371,6 +177371,531 @@
             "unit": "ns",
             "range": "± 1725318.1125931568",
             "bytesAllocated": 872616
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d85da5c2c323c6f78aaa6681cbcdbea1e2a7c846",
+          "message": "ci: update Codecov Action to 7.2.0 (#1103)",
+          "timestamp": "2027-01-02T00:59:39Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d85da5c2c323c6f78aaa6681cbcdbea1e2a7c846"
+        },
+        "date": 1798852794042,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthDisabled[AppSurface.Web.HealthAB]",
+            "value": 229025534.57,
+            "unit": "ns",
+            "range": "± 6168907.911897593",
+            "bytesAllocated": 1961128
+          },
+          {
+            "name": "Web.WebHealthColdStartBenchmarks.HealthEnabled[AppSurface.Web.HealthAB]",
+            "value": 239088657.3,
+            "unit": "ns",
+            "range": "± 3111923.9808026636",
+            "bytesAllocated": 1945480
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d85da5c2c323c6f78aaa6681cbcdbea1e2a7c846",
+          "message": "ci: update Codecov Action to 7.2.0 (#1103)",
+          "timestamp": "2027-01-02T00:59:39Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d85da5c2c323c6f78aaa6681cbcdbea1e2a7c846"
+        },
+        "date": 1798852794042,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 10)[Flow]",
+            "value": 1112.6917057037354,
+            "unit": "ns",
+            "range": "± 11.35608917264527",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 10)[Flow]",
+            "value": 1601.03267121315,
+            "unit": "ns",
+            "range": "± 12.607705318320034",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 10)[Flow]",
+            "value": 1065.3836402893066,
+            "unit": "ns",
+            "range": "± 15.33557884245063",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 100)[Flow]",
+            "value": 9739.599281311035,
+            "unit": "ns",
+            "range": "± 75.49629194890535",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 100)[Flow]",
+            "value": 11248.74150276184,
+            "unit": "ns",
+            "range": "± 114.76589224448598",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 100)[Flow]",
+            "value": 9888.292556762695,
+            "unit": "ns",
+            "range": "± 62.830734112907095",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeSync(StepCount: 1000)[Flow]",
+            "value": 98916.12365722656,
+            "unit": "ns",
+            "range": "± 1194.54875581075",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelSingleNodeAsyncCompleted(StepCount: 1000)[Flow]",
+            "value": 117168.97996520996,
+            "unit": "ns",
+            "range": "± 1763.5956694197846",
+            "bytesAllocated": 168272
+          },
+          {
+            "name": "Flow.FlowRunnerShapeBenchmarks.LowLevelTwoNodeSync(StepCount: 1000)[Flow]",
+            "value": 93062.74091448102,
+            "unit": "ns",
+            "range": "± 613.8909835067448",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d85da5c2c323c6f78aaa6681cbcdbea1e2a7c846",
+          "message": "ci: update Codecov Action to 7.2.0 (#1103)",
+          "timestamp": "2027-01-02T00:59:39Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d85da5c2c323c6f78aaa6681cbcdbea1e2a7c846"
+        },
+        "date": 1798852794042,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 10)[Flow]",
+            "value": 3.35668461676687,
+            "unit": "ns",
+            "range": "± 0.0747566212397761",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 10)[Flow]",
+            "value": 1114.9335098266602,
+            "unit": "ns",
+            "range": "± 5.961473982701337",
+            "bytesAllocated": 1952
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 100)[Flow]",
+            "value": 38.74908296763897,
+            "unit": "ns",
+            "range": "± 0.05618740190072974",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 100)[Flow]",
+            "value": 9654.647659301758,
+            "unit": "ns",
+            "range": "± 68.5849930025729",
+            "bytesAllocated": 17072
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.DirectStateMachine(StepCount: 1000)[Flow]",
+            "value": 322.3183070421219,
+            "unit": "ns",
+            "range": "± 3.6341822329276177",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "Flow.FlowRunnerBenchmarks.FlowInMemoryRunner(StepCount: 1000)[Flow]",
+            "value": 97511.36085728237,
+            "unit": "ns",
+            "range": "± 843.2647582343639",
+            "bytesAllocated": 168272
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d85da5c2c323c6f78aaa6681cbcdbea1e2a7c846",
+          "message": "ci: update Codecov Action to 7.2.0 (#1103)",
+          "timestamp": "2027-01-02T00:59:39Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d85da5c2c323c6f78aaa6681cbcdbea1e2a7c846"
+        },
+        "date": 1798852794042,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[ABP]",
+            "value": 374122833.51,
+            "unit": "ns",
+            "range": "± 7514002.6043411065",
+            "bytesAllocated": 2640832
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[AppSurface.Web]",
+            "value": 276852654.99,
+            "unit": "ns",
+            "range": "± 5521639.976795595",
+            "bytesAllocated": 2306120
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Controllers[Native]",
+            "value": 256968809.81,
+            "unit": "ns",
+            "range": "± 5134416.881308782",
+            "bytesAllocated": 1289520
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[ABP]",
+            "value": 373625264.64,
+            "unit": "ns",
+            "range": "± 5629741.281368215",
+            "bytesAllocated": 2654568
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[AppSurface.Web]",
+            "value": 277203594.7,
+            "unit": "ns",
+            "range": "± 3736305.859755851",
+            "bytesAllocated": 2377000
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.DependencyInjection[Native]",
+            "value": 256862764.99,
+            "unit": "ns",
+            "range": "± 4137611.568854381",
+            "bytesAllocated": 1316184
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[ABP]",
+            "value": 492622123.15,
+            "unit": "ns",
+            "range": "± 9448605.516295936",
+            "bytesAllocated": 4720800
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[AppSurface.Web]",
+            "value": 400397674.27,
+            "unit": "ns",
+            "range": "± 7735640.706805612",
+            "bytesAllocated": 4423000
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.ManyDependencyInjection[Native]",
+            "value": 379070638.48,
+            "unit": "ns",
+            "range": "± 6957879.1072242055",
+            "bytesAllocated": 3397504
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[ABP]",
+            "value": 316968903.31,
+            "unit": "ns",
+            "range": "± 6290353.243991711",
+            "bytesAllocated": 2199800
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[AppSurface.Web]",
+            "value": 228473211.52,
+            "unit": "ns",
+            "range": "± 4151387.22944922",
+            "bytesAllocated": 1823680
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Carter]",
+            "value": 238648717.24,
+            "unit": "ns",
+            "range": "± 3936414.173554142",
+            "bytesAllocated": 1430304
+          },
+          {
+            "name": "Web.WebColdStartBenchmarks.Minimal[Native]",
+            "value": 204910221.93,
+            "unit": "ns",
+            "range": "± 3025249.680476261",
+            "bytesAllocated": 859016
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d85da5c2c323c6f78aaa6681cbcdbea1e2a7c846",
+          "message": "ci: update Codecov Action to 7.2.0 (#1103)",
+          "timestamp": "2027-01-02T00:59:39Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d85da5c2c323c6f78aaa6681cbcdbea1e2a7c846"
+        },
+        "date": 1798852794042,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 10)[Flow]",
+            "value": 108.96507848799229,
+            "unit": "ns",
+            "range": "± 2.043662742783591",
+            "bytesAllocated": 344
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 10)[Flow]",
+            "value": 116.0055563300848,
+            "unit": "ns",
+            "range": "± 1.566263354110483",
+            "bytesAllocated": 368
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 100)[Flow]",
+            "value": 1064.6267523765564,
+            "unit": "ns",
+            "range": "± 12.057926169878451",
+            "bytesAllocated": 3224
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 100)[Flow]",
+            "value": 1022.582049369812,
+            "unit": "ns",
+            "range": "± 24.445231300337",
+            "bytesAllocated": 3248
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 10288.149267196655,
+            "unit": "ns",
+            "range": "± 65.60845523924876",
+            "bytesAllocated": 32024
+          },
+          {
+            "name": "Flow.FlowOutcomeAllocationBenchmarks.CreateNextAndCompleteOutcomes(StepCount: 1000)[Flow]",
+            "value": 10688.538190841675,
+            "unit": "ns",
+            "range": "± 114.00388582648404",
+            "bytesAllocated": 32048
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d85da5c2c323c6f78aaa6681cbcdbea1e2a7c846",
+          "message": "ci: update Codecov Action to 7.2.0 (#1103)",
+          "timestamp": "2027-01-02T00:59:39Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d85da5c2c323c6f78aaa6681cbcdbea1e2a7c846"
+        },
+        "date": 1798852794042,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 10)[Flow]",
+            "value": 97.11957429988044,
+            "unit": "ns",
+            "range": "± 0.5898658258655801",
+            "bytesAllocated": 264
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 10)[Flow]",
+            "value": 115.43478325435093,
+            "unit": "ns",
+            "range": "± 1.3116089344688806",
+            "bytesAllocated": 424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 100)[Flow]",
+            "value": 960.1241319179535,
+            "unit": "ns",
+            "range": "± 14.98349763566892",
+            "bytesAllocated": 2424
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 100)[Flow]",
+            "value": 1210.783608675003,
+            "unit": "ns",
+            "range": "± 27.123898630028314",
+            "bytesAllocated": 4024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedNextOutcomes(StepCount: 1000)[Flow]",
+            "value": 9390.774991989136,
+            "unit": "ns",
+            "range": "± 223.6685824608828",
+            "bytesAllocated": 24024
+          },
+          {
+            "name": "Flow.FlowGeneratedFactoryAllocationBenchmarks.CreateGeneratedEnvelopes(StepCount: 1000)[Flow]",
+            "value": 10891.460535049438,
+            "unit": "ns",
+            "range": "± 180.6317174346162",
+            "bytesAllocated": 40024
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "akrock"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d85da5c2c323c6f78aaa6681cbcdbea1e2a7c846",
+          "message": "ci: update Codecov Action to 7.2.0 (#1103)",
+          "timestamp": "2027-01-02T00:59:39Z",
+          "url": "https://github.com/forge-trust/AppSurface/commit/d85da5c2c323c6f78aaa6681cbcdbea1e2a7c846"
+        },
+        "date": 1798852794042,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "10.0.405",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.16 (10.0.16, 10.0.1626.57010)"
+          }
+        },
+        "benches": [
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 10)[Flow]",
+            "value": 1444.79083609581,
+            "unit": "ns",
+            "range": "± 12.577729906970664",
+            "bytesAllocated": 2696
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 100)[Flow]",
+            "value": 12616.855922154018,
+            "unit": "ns",
+            "range": "± 79.32882269522104",
+            "bytesAllocated": 23576
+          },
+          {
+            "name": "Flow.FlowGeneratedAuthoringBenchmarks.GeneratedAuthoringSingleNode(StepCount: 1000)[Flow]",
+            "value": 125556.59420776367,
+            "unit": "ns",
+            "range": "± 1625.59769622871",
+            "bytesAllocated": 232376
           }
         ]
       }
